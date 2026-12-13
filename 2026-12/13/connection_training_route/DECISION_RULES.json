@@ -1,0 +1,16 @@
+{
+  "updates_all": 80000,
+  "wall_seconds": 86400,
+  "epochs_max": 3,
+  "primary": "sum exact dev low/medium/high /384",
+  "gate": "delta >=8, >=2 levels nondecreasing, worst >=-2, each D F1 delta >=-.02, all validity checks",
+  "eval": "1500,3000, then every 3000 and epoch boundaries; complete short pair before any decision",
+  "epoch": "ceil(N*epoch/4), last floor(3*N/4) to respect hard cap",
+  "stop": "before epoch 1 two consecutive R deltas <= -3pp; after coverage last 2 G and new R in last 3 at boundary, plateau after 3 without new R",
+  "choice": "eligible G only, exact sum then mean D F1 then earliest. C failure -> step0",
+  "attribution": "unique dev parents across noise with missed truth orbit and strictly higher same-port mutually exclusive wrong candidate; vs above threshold D block without such competitor or limit. Exclude all images of any true edge under whole-fragment automorphisms. Ambiguous partial matches abstain. Nonzero max wins; tie R. Neither -> stop.",
+  "R": "mean molecule mean softplus(negative-positive), top4 descending, stable candidate id, zero if none, 0.1, G and +4 exact vs matched control",
+  "Dplus": "beam 32 edge sets, add/skip/single replacement; DFS reassign templates, sum(s+z-max U z), stable descending s,z then index, lexical ties; each proposed state + each template visit costs one unit, 4096 per assignment / 32768 per input. G vs D.",
+  "pairing": "regenerate from actual seeds, compare all hashes, fallback fresh BC on first mismatch. Cache exact CPU h and RNG for matched R when possible.",
+  "reserve": "short pair 6000 steps and 5400s incl eval, long reserve 900s at evaluation, 180s final report"
+}

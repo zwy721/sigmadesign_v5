@@ -1,0 +1,20 @@
+{
+  "reference": "baseline",
+  "C_stop": "3k 未通过续训条件",
+  "choice": "R",
+  "C_arms": [
+    "Bnew",
+    "C"
+  ],
+  "ranking": 89,
+  "rank_selected": 72,
+  "block": 40,
+  "miss_below": 84,
+  "missing": 0,
+  "joint": 106,
+  "limit": 2,
+  "ambiguous": 89,
+  "configuration": "mean molecule mean softplus(negative-positive), top4 descending, stable candidate id, zero if none, 0.1, G and +4 exact vs matched control",
+  "criterion": "unique dev parents across noise with missed truth orbit and strictly higher same-port mutually exclusive wrong candidate; vs above threshold D block without such competitor or limit. Exclude all images of any true edge under whole-fragment automorphisms. Ambiguous partial matches abstain. Nonzero max wins; tie R. Neither -> stop.",
+  "reuse_C": true
+}

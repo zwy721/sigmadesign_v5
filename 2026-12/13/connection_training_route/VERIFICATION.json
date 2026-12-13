@@ -1,0 +1,124 @@
+{
+  "arms": {
+    "Bnew": 3000,
+    "C": 3000,
+    "R": 3000
+  },
+  "budget_spent": 9000,
+  "totals": {
+    "C": {
+      "steps": 3000,
+      "unique": 12000,
+      "visits": 12000,
+      "parents": 4694,
+      "pairs_verified": 3000,
+      "journal": "b959a4fd9a7ad42216feced337f58abb0e20be34f5fd793d2249cb2db4f221b3",
+      "positives": 47048,
+      "negatives": 816365,
+      "no_candidate": 10,
+      "missing_template": 0,
+      "valid_templates": 47048,
+      "learnable": 44555
+    },
+    "R": {
+      "steps": 3000,
+      "unique": 12000,
+      "visits": 12000,
+      "parents": 4694,
+      "pairs_verified": 3000,
+      "journal": "63fa40ab174acc6b4c8efc106a4717c4996e0784a576e9cafad0565217776fa5",
+      "positives": 47048,
+      "negatives": 816365,
+      "no_candidate": 10,
+      "missing_template": 0,
+      "valid_templates": 47048,
+      "learnable": 44555,
+      "pairs": 151821,
+      "molecules_with_pairs": 10941
+    }
+  },
+  "results": {
+    "A": {
+      "dev": 96,
+      "seal": "84966006a5bb23c5a1d3e22f4fbcc13c4b14e7b844c206a73b2d87972e4c90d4"
+    },
+    "B": {
+      "dev": 93,
+      "seal": "916b7765f042f8b9b8c08ba72a96366f7eed284f7586f403b78c251aa3c9a0b5"
+    },
+    "Bnew_001500": {
+      "dev": 97,
+      "seal": "73655772e6ffb6e0c6304b40c904227f81b28d5382c4e627da94d489dddabe84",
+      "unchanged": {
+        "shared": 0,
+        "edge": 0,
+        "template": 0
+      },
+      "steps": 1500,
+      "checkpoint": "7ada6769ef3e8b802425b85b20aeb4c0f2b23de25e8ce5c455f9f5aa312f808a"
+    },
+    "Bnew_003000": {
+      "dev": 93,
+      "seal": "0ebe7ee03aa48486b96174090aaf6ddee930c454f94cd9fe9b97e0d7add14171",
+      "unchanged": {
+        "shared": 0,
+        "edge": 0,
+        "template": 0
+      },
+      "steps": 3000,
+      "checkpoint": "54090f38e4444f63ef47db8cf73a158f3d26878316dcd4ec0d00cfeeb5e02c5d"
+    },
+    "C_001500": {
+      "dev": 103,
+      "seal": "222e62e82ea90f68e7bd0aea39a8db224ba1d8ad09e24ad4bf19ba2b12f126c6",
+      "unchanged": {
+        "shared": 80,
+        "edge": 0,
+        "template": 0
+      },
+      "steps": 1500,
+      "checkpoint": "a67185517e18ad8acf038a60d2a7db41074a0b7c92c798c25390f6b46ca918da"
+    },
+    "C_003000": {
+      "dev": 92,
+      "seal": "487ad70e7d8f555904777e5df0fc164e8915a0d891a9850c66302834a17e5ba1",
+      "unchanged": {
+        "shared": 80,
+        "edge": 0,
+        "template": 0
+      },
+      "steps": 3000,
+      "checkpoint": "d392eb5e7d6c6dfffb1a24cec14bd81527af6752622eec96e977742cd705fd04"
+    },
+    "R_001500": {
+      "dev": 103,
+      "seal": "c470fdd74be7b8610c095ae267545c9c108b004f9129304d3ea91d58a61e9727",
+      "unchanged": {
+        "shared": 80,
+        "edge": 0,
+        "template": 0
+      },
+      "steps": 1500,
+      "checkpoint": "d27958f8ba995ad4353a6cc5d74975d5d753054fbd022c8d3ce1148fe43297fe"
+    },
+    "R_003000": {
+      "dev": 93,
+      "seal": "116bbfc30e1593ec6adf4e769552de7ff3670aa6fd7fe1e21a418fc266abc23b",
+      "unchanged": {
+        "shared": 80,
+        "edge": 0,
+        "template": 0
+      },
+      "steps": 3000,
+      "checkpoint": "e834b0d2a1176fe9cdac3d5cb46392501f8bae044028373c5aa32d87d9abcc12"
+    },
+    "baseline": {
+      "dev": 92,
+      "seal": "54e12df688b09ae0eb90c71121010bed293ea18eb90f6df90f20687a1545fc03"
+    }
+  },
+  "verified": true,
+  "script": "6be2ac5aa67593c86c4f93338cbfc42268651954c03bed0d9f484684386132b4",
+  "selection": "bf992a78f593e04b38b3be2f5cc3576e8b77d2a8e7dc46f52e6e782bd8b7e65f",
+  "elapsed": 3010.4307250976562
+}
