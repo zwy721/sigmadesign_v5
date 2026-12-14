@@ -1,0 +1,28 @@
+{
+  "path": "${HOME}/dock/sigmadesign_v5/2026-12/14/native_condition_joint_retest",
+  "files": {
+    "CONFIG_FROZEN.yaml": "3e27e305e06bf2a13ddd6471868b3619d0a6068388ec9aa688cc7bb9656b444c",
+    "ASSETS.json": "79423cd9d7ea95cec1004518bbfe35f5c731b6904b5710fdc0d573fedfd92ecb",
+    "INPUT_MANIFEST.csv": "6e6eccee8d9e952c7dbdc32cce9b35c1c9bda5aa18cf4d92105a928c65710d2b",
+    "REPORT_ZH.md": "6bdecc0f222d81a2584bb8c389a1ef0dd60904627a4ae11e1433d10e77fb1a10",
+    "NATIVE_CONDITION_CONTRACT.md": "84387dcfcff6e59cb8a930d71dcc2f2ff6fa88099c7524a74d620c4f9b81f028",
+    "PER_TRAJECTORY_RESULTS.csv": "2eeaf104dfd1a599b2cf92c93631b05a03caa5753c8d5bd2fca995e4de869d9d",
+    "RUNTIME_LOCK.json": "63d6a73b1d441c98de59640a859aab9f1c05fddf758a047c0b339d1522b6609e",
+    "FROZEN.json": "1f6fde37161e0dabf1ce95c4bb403e87fe765822a5e6c7cadfce9c6ef6b8fe82",
+    "ARTIFACTS.sha256": "342ce4624b85345136190f264d42562cf3f86fc725f4f6ae653ce052274f1d2a",
+    "SOURCE_COMPARISON.csv": "891d9d000a748b2a266336f304c21d41f9008561de84c41151f6687bda3d8014"
+  },
+  "scripts": {
+    "schedule.py": "fa59929549a7c2b51b2bedf1a2c7df5bb940abdfda5dc7cf448c33fc9326386c",
+    "move.py": "d4b17d5f35c77976afd1b9e60dcb63ab975b179a22c8513c3185a56dc46ca706",
+    "assess.py": "44e714c6c6507e72a4d9fb1596f967c26ea24af2ca31fe3b464c1bc323045f68",
+    "postprocess.py": "4a94e392c17f6b4cf9c2fc5f8525712b9e8024f345d939cb48b162d4f200be2b",
+    "accept.py": "595f6ad33af40e0dc3ee183d03863dabebccd65483e890be512992b3f45d96a8",
+    "native.py": "fe818ea63d96d7ecc8d0437c4512b9e832b2ce5fa564003f5d72be77a7e031f2",
+    "core.py": "8f5e8a1f6457af2a7219c374e6582c5595bbc67a0dcd3c9ab69ba7afae67a102",
+    "trajectory.py": "bf220f6f6cacf3206f8d5576f3ec15aecc344de6d7ff1e08e7ef767935bb530e",
+    "freeze.py": "249e4f81829b6452a9295cae32a686070e02d2c57e713db040cd926e78582c3c",
+    "device.py": "14bcb6fb5e6d765f8961c30711d55e690cd646e6a2f8bbd1c13324808c2f5ca7",
+    "run.sh": "ff92d60795f4cc12195187418c3ca1b20ea19f182cf617595c9cd2922ca60342"
+  }
+}

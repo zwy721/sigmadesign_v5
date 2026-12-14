@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "triples": 222,
+  "shared_two_steps": 221,
+  "logical_dock": 11212,
+  "logical_connector": 4569,
+  "events": 11878,
+  "invariant_steps": 7514,
+  "zero_displacement_builds": 4167,
+  "complete": 658,
+  "restricted_checked": 442,
+  "verified_rematches": 1768,
+  "improved": 789,
+  "no_improvement": 824,
+  "budget_keep": 35,
+  "empty": 120,
+  "shared_failure_k0": 1,
+  "condition_error": 8,
+  "paired_intervals_confirmed": 8,
+  "paired_examples": 3,
+  "raw_sdf": 24,
+  "offline_code": {
+    "verify_results.py": "fd37fe6526512594b5586f7b676a0555992a5014cc09d577d9248505ff7e7542",
+    "examples.py": "4bed9e3389f40a257d79421e8c68674a004a87d79dfcbfd4e29dfab296a475b2",
+    "results.py": "c2b59d73ce5c47bc004689fe79fef0add73ed0bee93b82b8e5befe8e5fd593e1"
+  }
+}

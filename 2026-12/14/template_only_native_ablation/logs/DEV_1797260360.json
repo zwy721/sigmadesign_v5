@@ -1,0 +1,43 @@
+{
+ "tag": "DEV",
+ "workers": 4,
+ "batch": 4,
+ "group": 2,
+ "processes": [
+  [
+   "ready",
+   987416,
+   "cuda:0",
+   "cuda:0"
+  ],
+  [
+   "ready",
+   987418,
+   "cuda:0",
+   "cuda:0"
+  ],
+  [
+   "ready",
+   987417,
+   "cuda:0",
+   "cuda:0"
+  ],
+  [
+   "ready",
+   987415,
+   "cuda:0",
+   "cuda:0"
+  ]
+ ],
+ "start": 1797260360.102668,
+ "end": 1797260447.7879875,
+ "seconds": 87.68531560897827,
+ "count": 90,
+ "per_minute": 61.583857713195975,
+ "peak_device_MiB": 17931,
+ "errors": 0,
+ "oom": 0,
+ "detail": [],
+ "physical_docking": 1223,
+ "physical_connector": 488
+}

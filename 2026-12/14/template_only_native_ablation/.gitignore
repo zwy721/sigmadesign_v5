@@ -1,0 +1,5 @@
+/igso_cache/
+/tmp/
+/shards/
+__pycache__/
+*.pyc
