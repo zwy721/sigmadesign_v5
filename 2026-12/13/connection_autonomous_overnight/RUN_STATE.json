@@ -1,0 +1,50 @@
+{
+  "start": "2026-12-14T00:05:09+08:00",
+  "started": 1797177909.9404833,
+  "deadline": 1797206709.9404833,
+  "deadline_iso": "2026-12-14T08:05:09.940483+08:00",
+  "updates": 3000,
+  "status": "completed",
+  "phase": "done",
+  "next": null,
+  "retries": {
+    "preflight": 1,
+    "A": 1
+  },
+  "steps": {
+    "H": 1500,
+    "Hslow": 1500
+  },
+  "done": [
+    "prepare",
+    "A",
+    "B",
+    "short",
+    "final"
+  ],
+  "reason": "完成预留长测",
+  "gpu": 7,
+  "updated": "2026-12-14T01:06:51+08:00",
+  "remaining_s": 25098.134841442108,
+  "remaining_updates": 57000,
+  "supervisor_pid": 691849,
+  "activity": "measured 920005 base D [45, 28, 27, 22, 23, 19]",
+  "worker_pid": 702217,
+  "inflight": null,
+  "coverage": {
+    "sampler": 3000,
+    "visits": 12000,
+    "unique": 12000,
+    "parents": 4694,
+    "excluded": 0
+  },
+  "final_seeds": [
+    920001,
+    920002,
+    920003,
+    920004,
+    920005
+  ],
+  "outcome": "completed",
+  "ended": "2026-12-14T01:06:51+08:00"
+}

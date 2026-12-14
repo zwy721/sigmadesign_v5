@@ -1,0 +1,24 @@
+{
+  "frozen": {
+    "encoder_parameter": "c2f1478acd71446a79c79689e80b5070408af58548bd6011e4238a2b843e4867",
+    "encoder_buffer": "a514c93575f0a78f713d6eec3b76bab5939f6afa6acd64b0b2cdeadbffc10f62",
+    "constant_buffers": "3590e9c03818b450940a00d416f72563e09fe838a613619e9b0dba59c3db32e8"
+  },
+  "inputs": "e412f6d29b268f284a747ba9dc94f9c5337502ef71d674fc7cfeab37a7f35029",
+  "manifest": "8780a5cc33132ac7c2c53ed1172d1a31fd38296809dbfd4472d3c7e2835051ff",
+  "label": "9a89dc6f2966350f4182ce8bf0dfefdb88c9679332655da1f7d03fc4be6f26f9",
+  "library": "r7.2-port-repaired",
+  "train": {
+    "bodies.pt": "3b4f6ec2351063f57f205adf5b98184ded4f50c1e860bc792618bb60fd8b9ab5",
+    "official.sqlite": "2efd72c6400faf79923f3302ff91c2b2f1bec747ed68e8326390b92c6b7197e2",
+    "../../../../../11/crossdocked2020_30000/runs/data/train/official.sqlite": "d610bb9bf02b75557a829de5aabcdd3e89ec014e1e73818d5137ab1daa4ed37a"
+  },
+  "test": {
+    "bodies.pt": "3b4f6ec2351063f57f205adf5b98184ded4f50c1e860bc792618bb60fd8b9ab5",
+    "official.sqlite": "9aa389ddcaa1471cefbb54ccf115816a5377c35ec0935fa69eede71ab426f184",
+    "../../../../post_training_audit/runs/prepared/test/official.sqlite": "463d921b9e887500eb02033d1169aa0023fb9c22835f7086058119b6d9fb63d5"
+  },
+  "sampler": "987b1ea417ccf045671857ea9037179203343cb82a7d84eeb0633f0c15c2a8d8",
+  "history": "a1ea2a1d87298f8a2c93d25884845f036bf2dbafb52427f7a4158b6726fb3269",
+  "archive": "68b769faf57670a435c6467e9e91f0716b8dda8a5e832b48950aa619f9cf2b91"
+}

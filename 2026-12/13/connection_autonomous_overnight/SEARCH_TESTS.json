@@ -1,0 +1,7 @@
+{
+  "fallback": true,
+  "tie_D": true,
+  "swap": true,
+  "record_consistency": true,
+  "budget": true
+}

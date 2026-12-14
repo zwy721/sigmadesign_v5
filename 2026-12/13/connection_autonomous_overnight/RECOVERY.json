@@ -1,0 +1,44 @@
+{
+  "retry": 1,
+  "phase": "preflight",
+  "pid": 693999,
+  "reason": "原 sigmadock_1 目录已移走。使用原始归档的同哈希权重，改用现存同参数 IGSO3 缓存。两处已有缓存内容逐张量相同。仅修正工作进程的路径和预检阶段标记。",
+  "modified": [
+    "assess.py",
+    "worker.py"
+  ],
+  "code": {
+    "supervisor.py": "315d47b3e39e25e2a252d40c61a2e7fdc8320155a7b7fd8448659e7267a54797",
+    "search_plus.py": "6570c330cad26d8270a75cbb65cf2f7517eaacae1ddae1c2d7ff827fa3541b53",
+    "assess.py": "183cd406a65531fd2d5d22c3443d2a0862d517f0bc841f73ee9b00703cee7966",
+    "training.py": "f352798876c9b4a6c015483f8504454665d6c7a572fcd5c823d9ee2fc42c2568",
+    "worker.py": "23eb4b304e23bef793964147eb5e2dd0a50f352b15f015413589a11463e53557",
+    "decision.py": "f68eaff2c74bf70e5bb941275625c9ceafb6f8f73462ccede887c6b329d9d71a",
+    "control.py": "945eca8f8f57b016f619ecb17ceadc5de3490ed79c8e77e3ac174f4453dea0a5",
+    "runner.sh": "b483dab80ae2f4d7e6d097dbdffa4233ea6622971c7a5b4548082283c3fd59be",
+    "summarize.py": "82b6c7e3c8aa5f8e671cb46a07da0a25b5e3a05b3cb2d6521dfd5fcffe735cfb"
+  },
+  "cache": {
+    "cdf_vals.pt": "9401ba48578cb9e9e42c1a123658d605c0988558a2de2acc455e94706e6c5730",
+    "pdf_vals.pt": "b0374d13a27810148f8074aac5a23f85ed98c5830be78eea00175f358c6a6dca",
+    "score_norms.pt": "ae6509b2d8e221eb6021572a206c3fbdc1b07fc765940bc8978ea447c3ed5dfe"
+  },
+  "cache_source": "sigmadesign_v4/runs/repair_representation/history_cache",
+  "native": "${ARCHIVE_ROOT}/dock_artifacts_20261022/checkpoints/sigmadock_1/checkpoint/sample_checkpoint_0.ckpt",
+  "native_sha256": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "second_retry": {
+    "phase": "A",
+    "reason": "诊断集中无输入条目的 supervised_joint 是空字符串。按原 joint_eval 仅将 '1' 计作可表示，保留未命中条目。直接读取先前合法封存，未调整搜索或门槛。",
+    "code": {
+      "supervisor.py": "315d47b3e39e25e2a252d40c61a2e7fdc8320155a7b7fd8448659e7267a54797",
+      "search_plus.py": "6570c330cad26d8270a75cbb65cf2f7517eaacae1ddae1c2d7ff827fa3541b53",
+      "assess.py": "8f04dc6f84755e6242bc37bea090520082082d3b61ceff86c42f4d9626a4249b",
+      "training.py": "f352798876c9b4a6c015483f8504454665d6c7a572fcd5c823d9ee2fc42c2568",
+      "worker.py": "23eb4b304e23bef793964147eb5e2dd0a50f352b15f015413589a11463e53557",
+      "decision.py": "f68eaff2c74bf70e5bb941275625c9ceafb6f8f73462ccede887c6b329d9d71a",
+      "control.py": "945eca8f8f57b016f619ecb17ceadc5de3490ed79c8e77e3ac174f4453dea0a5",
+      "runner.sh": "b483dab80ae2f4d7e6d097dbdffa4233ea6622971c7a5b4548082283c3fd59be",
+      "summarize.py": "82b6c7e3c8aa5f8e671cb46a07da0a25b5e3a05b3cb2d6521dfd5fcffe735cfb"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "prompt_sha256": "c39e4f2760e753e66403e96203a1d7b4c126380eccc12c94d3cb1250561630a3",
+  "Q": "dev exact / (384 * seed count)",
+  "G": "vs base_D, Q >= +.02; 2/3 nonnegative; worst >= -2 per seed; each level mean F1 >= ref-.02, paired valid",
+  "GD": "same weight D+ vs D >=.01, same safeguards; both fixed and 3 new seeds for G and GD",
+  "training_evidence": "C passes both G plus >=.01 vs same decoder both panels",
+  "eligible": "base_D always, base_plus if GD, C adopted decoder if G. Order new Q, fixed Q, new F1, prefer D then base",
+  "branch": "1 C winner with evidence or 3 baseline winner => short; 2 other winner => final",
+  "short": "C1500 optimizer and RNG + 500/1000/1500 paired. G at +1000,+1500 fixed and +1500 new, both endpoints vs C >=-.01 with safeguards. ties prefer slow after Qnew Qfixed F1new",
+  "long": "first pass every 1500 and boundary, second every 3000 and boundary; stop 2 G failures; pass2 if last2 G and last3 new Q, stop after 3 stale; best G by fixed Q,F1,earlier. one reconfirmation vs BEST_CONFIRMED",
+  "plus": "s>=0 stable, sum(s+z-max z), beam32 skip/add/single swap, stable s,z and lexical edge set. each outer proposal and inner template visit charged 32768 per input, 4096 per assignment. D computed separately and preferred within 1e-10",
+  "final": "freeze before evaluation. ordered five seeds, same candidate runs once. no retuning. no independent generalization claim",
+  "failure": "1 recoverable retry per phase, 2 total, then skip to legal final. 8h absolute timeout, final reserve 90min, finish report starts at least 5min before deadline."
+}

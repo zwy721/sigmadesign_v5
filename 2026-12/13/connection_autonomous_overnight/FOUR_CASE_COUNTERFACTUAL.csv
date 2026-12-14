@@ -1,0 +1,17 @@
+id,noise,tag,case,edges,templates,score,limited,status,nodes
+80939,medium,calibration_check_80939_medium,old_reoptimized,"[0, 8, 18, 25, 29]","{29: 0, 8: 8, 0: 12, 18: 62, 25: 189}",18.282197952270508,True,最佳已找到,4096
+80939,medium,calibration_check_80939_medium,D,"[0, 8, 10, 25, 29]","{29: 9, 8: 10, 0: 19, 10: 92, 25: 195}",18.432698100805283,False,原始输出,67
+80939,medium,calibration_check_80939_medium,D_reoptimized,"[0, 8, 10, 25, 29]","{29: 9, 8: 10, 0: 19, 10: 92, 25: 195}",18.432698100805283,True,最佳已找到,4096
+80939,medium,calibration_check_80939_medium,Dplus,"[0, 8, 10, 25, 29]","{29: 9, 8: 10, 0: 19, 10: 92, 25: 195}",18.432698100805283,True,最佳已找到,32768
+35088,low,calibration_check_35088_low,old_reoptimized,"[2, 3, 12, 21, 33]","{2: 0, 21: 20, 12: 60, 3: 12, 33: 21}",14.843018174171448,True,最佳已找到,4096
+35088,low,calibration_check_35088_low,D,"[2, 3, 12, 21, 41]","{2: 0, 21: 23, 12: 60, 3: 12, 41: 8}",14.33265196532011,False,原始输出,111
+35088,low,calibration_check_35088_low,D_reoptimized,"[2, 3, 12, 21, 41]","{2: 0, 3: 12, 12: 60, 41: 129, 21: 13}",14.939442031085491,True,最佳已找到,4096
+35088,low,calibration_check_35088_low,Dplus,"[2, 3, 12, 21]","{2: 0, 3: 12, 12: 60, 21: 23}",15.100292921066284,True,最佳已找到,32768
+58941,medium,calibration_check_58941_medium,old_reoptimized,"[2, 34, 53]","{2: 0, 34: 1, 53: 0}",2.160432443022728,False,固定边集最优,13
+58941,medium,calibration_check_58941_medium,D,"[2, 46, 53]","{53: 0, 2: 2, 46: 0}",2.389651373028755,False,原始输出,0
+58941,medium,calibration_check_58941_medium,D_reoptimized,"[2, 46, 53]","{53: 0, 2: 2, 46: 0}",2.389651373028755,False,固定边集最优,1
+58941,medium,calibration_check_58941_medium,Dplus,"[2, 46, 53]","{53: 0, 2: 2, 46: 0}",2.389651373028755,False,最佳已找到,28101
+40493,high,calibration_check_40493_high,old_reoptimized,"[9, 20]","{20: 2, 9: 8}",2.2341232299804688,False,固定边集最优,1
+40493,high,calibration_check_40493_high,D,"[6, 20]","{20: 0, 6: 9}",2.08319553732872,False,原始输出,2
+40493,high,calibration_check_40493_high,D_reoptimized,"[6, 20]","{20: 0, 6: 9}",2.08319553732872,False,固定边集最优,25
+40493,high,calibration_check_40493_high,Dplus,"[9, 20]","{20: 2, 9: 8}",2.2341232299804688,True,最佳已找到,32768

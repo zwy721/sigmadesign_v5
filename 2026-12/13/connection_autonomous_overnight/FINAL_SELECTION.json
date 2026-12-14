@@ -1,0 +1,79 @@
+{
+  "winner": "base_D",
+  "weight": "base",
+  "decoder": "D",
+  "checkpoint": "${PROJECT_ROOT}/experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt",
+  "sha256": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+  "baseline": {
+    "checkpoint": "${PROJECT_ROOT}/experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt",
+    "sha256": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "weights": "f114dd272ed203df8fae9c175b8d699ab88954a87189477606a2d73477772fc5",
+    "archived": "${PROJECT_ROOT}/experiments/2026-12/13/connection_training_route/runs/baseline",
+    "seal": {
+      "step": 0,
+      "score_sha256": "58cc9e1a66b7307f400692f47ece697e92eaceb87a4f1c86e71d45e0a1678335",
+      "prediction_sha256": "25329d25aeedb5f7d19c2e083123a9e44818597987eb606462c232659252742d",
+      "encoder_sha256": "c808ca8f690d927509314d1be496b20e63326fe6b0495c0cd4f9b72267d75e1a",
+      "input_sha256": "e412f6d29b268f284a747ba9dc94f9c5337502ef71d674fc7cfeab37a7f35029",
+      "forward_select_s": 116.37038660049438
+    }
+  },
+  "source": {
+    "winner": "base_D",
+    "ranking": [
+      0.2690972222222222,
+      0.23958333333333334,
+      0.43503727760640143,
+      true,
+      true
+    ],
+    "fixed": {
+      "name": "base_D",
+      "n": [
+        39,
+        26,
+        27
+      ],
+      "q": 0.23958333333333334,
+      "exact": 92,
+      "f1": [
+        0.5279383429672447,
+        0.33696729435084244,
+        0.35538005923000987
+      ],
+      "mean_f1": 0.4067618988493657,
+      "seeds": [
+        0
+      ]
+    },
+    "new": {
+      "name": "base_D",
+      "n": [
+        136,
+        89,
+        85
+      ],
+      "q": 0.2690972222222222,
+      "exact": 310,
+      "f1": [
+        0.586306541563212,
+        0.351841992375251,
+        0.36696329888074125
+      ],
+      "mean_f1": 0.43503727760640143,
+      "seeds": [
+        910001,
+        910002,
+        910003
+      ]
+    }
+  },
+  "protocol": "55d5ef8f601b52c53421657be1e158f38be5797b7514b0e0fcdb8f5564d516a3",
+  "seeds": [
+    920001,
+    920002,
+    920003,
+    920004,
+    920005
+  ]
+}

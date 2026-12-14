@@ -1,0 +1,11 @@
+{
+  "weights": "f114dd272ed203df8fae9c175b8d699ab88954a87189477606a2d73477772fc5",
+  "inputs": "c808ca8f690d927509314d1be496b20e63326fe6b0495c0cd4f9b72267d75e1a",
+  "scores": "58cc9e1a66b7307f400692f47ece697e92eaceb87a4f1c86e71d45e0a1678335",
+  "predictions": "cd35621bf771720d4b1263de36ab5546c5a8d3063a7d4edc78bb15b40d7a4e7e",
+  "selection_s": 68.82866837829351,
+  "method": [
+    "D",
+    "plus"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "upstream": "${PROJECT_ROOT}/experiments/2026-12/13/connection_training_route/runs",
+  "new_dev": [
+    910001,
+    910002,
+    910003
+  ],
+  "final": [
+    920001,
+    920002,
+    920003,
+    920004,
+    920005
+  ],
+  "levels": [
+    [
+      0.01,
+      0.3333333333333333
+    ],
+    [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    [
+      0.6666666666666666,
+      1.0
+    ]
+  ],
+  "seed": "base + 10007 * official_id + 1009 * level_index + (2000000000 if diagnostic else 0)",
+  "gpu": 7,
+  "batch": 4,
+  "weight_decay": 0.0001,
+  "clip": 1.0,
+  "lr": {
+    "shared": 0,
+    "H": 0.0001,
+    "Hslow": 3e-05
+  },
+  "optimizer": "AdamW",
+  "scaler": null,
+  "objective": "edge CE + rms-soft-ce-v1, tau 0.43945141729210935; no template gradient to S",
+  "train_n": 91146,
+  "parents": 8200,
+  "precision": "FP32, deterministic decoder",
+  "inference": "archived fixed, singleton recomputed for fresh inputs",
+  "budget": {
+    "seconds": 28800,
+    "updates": 60000,
+    "reserve_final": 5400,
+    "reserve_report": 300
+  }
+}

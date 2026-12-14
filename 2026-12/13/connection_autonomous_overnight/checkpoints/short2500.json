@@ -1,0 +1,26 @@
+{
+  "i": 2500,
+  "coverage": {
+    "sampler": 2500,
+    "visits": 10000,
+    "unique": 10000,
+    "parents": 4295,
+    "excluded": 0
+  },
+  "arms": {
+    "H": {
+      "name": "H2500",
+      "path": "${PROJECT_ROOT}/experiments/2026-12/13/connection_autonomous_overnight/runs/checkpoints/H2500.pt",
+      "sha256": "d7c2593692ab3b1a00da6ccaf83bb9ae52620c418010fbdc1e36dec05002cff1",
+      "weights": "e52443950747c4749377f15a34cb7da9563b65ddebc6d31e642cf13eb80b0333",
+      "lr": 0.0001
+    },
+    "Hslow": {
+      "name": "Hslow2500",
+      "path": "${PROJECT_ROOT}/experiments/2026-12/13/connection_autonomous_overnight/runs/checkpoints/Hslow2500.pt",
+      "sha256": "b734c877b321eb1d222ea73f6b0a3306614228a6b3c2a0e1356356f540159da8",
+      "weights": "08ad6f4375e0ce5fe2cec5c52ea212d38acaa1ceaee7942fc78db041ae6cb054",
+      "lr": 3e-05
+    }
+  }
+}

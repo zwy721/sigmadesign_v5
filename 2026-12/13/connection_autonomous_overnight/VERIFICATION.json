@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "paired_train_steps": 1500,
+  "updates": 3000,
+  "additional_unique": 6000,
+  "additional_parents": 3303,
+  "route_coverage": {
+    "sampler": 3000,
+    "visits": 12000,
+    "unique": 12000,
+    "parents": 4694,
+    "excluded": 0
+  },
+  "H_equals_C3_optimizer_and_decoder": true,
+  "restored_C1500_optimizer": true,
+  "shared_unchanged": true,
+  "unique_noise_seeds": 4572,
+  "geometry_feature_files": 4167,
+  "sealed_score_sets": 25,
+  "case_rows": 15372,
+  "metric_rows": 126,
+  "consistent_mapping_verified": 15372,
+  "objective_non_decrease": true,
+  "protocol": "55d5ef8f601b52c53421657be1e158f38be5797b7514b0e0fcdb8f5564d516a3",
+  "selection": "a09b8b7d820f8f5870a1746bcb878e8235ff8289ad9748af00d13a11e2cb9be6",
+  "stage_A_reused_seal": true,
+  "final_Q": 0.2625
+}

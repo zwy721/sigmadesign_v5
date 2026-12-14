@@ -1,0 +1,29 @@
+{
+  "records": 12236,
+  "physical_ports": 22407,
+  "accepts_histogram": {
+    "1": 22407
+  },
+  "multi_accepts": 0,
+  "false_capacity_pairs": 0,
+  "alias_records": 19,
+  "keys": 3578,
+  "multi_on_atom": 1456,
+  "joint_patterns": 21742,
+  "direction_entries": 42204,
+  "duplicate_id_patterns": 0,
+  "rule": "Every port of every loaded core has a single signature. Each mapped record emits once per slot; clustering may merge but cannot split one slot within a record. No use of representative origins.",
+  "changed": false,
+  "adapter": {
+    "bodies.pt": "3b4f6ec2351063f57f205adf5b98184ded4f50c1e860bc792618bb60fd8b9ab5",
+    "aliases.json": "1c3ea9822017fe4e1d309c811b2ce401e1cfa2f16659ef8608c072f2fbfa4f8e",
+    "excluded_sources.json": "b9326b9234d197c29bd4f6094f7fdbd99124115a9806c720b9a98a56d9efb959",
+    "old_to_new.json": "42fcb5cb1e9f1c57f73c056655a10dd15742cedf02a74c89d1fe84258a340354",
+    "adapted_refs.json": "d9484cd2981cb02439ab4d1cb6a5a1909f7f2c948e860782c3a0712219b53a57",
+    "conditions.json": "f6d931aa38bd28b8d789fac34d7ca0df895c5ea31e3e9c99ad047db37d221a7a",
+    "partitions.jsonl.gz": "1c4e3249d10bf348c8b82230dd46643c31b54a65e10c9aeba63ed7fb484ecfee",
+    "published.jsonl.gz": "fb25e62224bd31646679434d3033a9fb79296d47f82b9b3700df56d5389ceaa1",
+    "release.json": "451590e9a21682a05caddd23f8524745e7787cecbbc1f7f838d933a682333813"
+  },
+  "build_core": "f5dc0e0add5ce1660e15b3b511e55969504344af665eb9856830c50d953fd0f0"
+}
