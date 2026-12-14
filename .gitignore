@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.sqlite*
+/runs/
+/experiments/**/runs/
