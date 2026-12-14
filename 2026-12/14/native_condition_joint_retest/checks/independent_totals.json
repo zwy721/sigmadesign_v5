@@ -1,0 +1,21 @@
+{
+  "events": {
+    "motions": 11229,
+    "final": 659,
+    "aborted": 7
+  },
+  "planned": 666,
+  "main_multi": 180,
+  "parents": 58,
+  "fixed_dynamic_oracle": [
+    75,
+    71,
+    55
+  ],
+  "bootstrap_95_pp": [
+    -10.734463276836157,
+    5.8201058201058204
+  ],
+  "verified_links": true,
+  "verified_sources": true
+}

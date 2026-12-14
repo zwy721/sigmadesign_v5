@@ -1,0 +1,17 @@
+{
+  "tag": "DEV",
+  "workers": 4,
+  "batch": 4,
+  "group": 2,
+  "start": 1797254308.230373,
+  "end": 1797254398.1773398,
+  "seconds": 89.94696092605591,
+  "count": 90,
+  "per_minute": 60.03538023301601,
+  "peak_device_MiB": 18939,
+  "errors": 0,
+  "oom": 0,
+  "detail": [],
+  "physical_docking": 1452,
+  "physical_connector": 330
+}

@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>原生条件 · 三组配对检查点</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.5 system-ui,sans-serif;color:#142737;background:#f5f7f8;max-width:1450px;padding:16px;margin:auto}
+header,nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:14px}header{justify-content:space-between}h1{font-size:24px;margin:.4em 0}
+small{color:#52697b}button,select{padding:8px 12px;border:1px solid #bbcad4;background:white;border-radius:5px;color:#173950}button:hover{cursor:pointer;background:#eaf2f8}
+section{display:grid;grid-template-columns:repeat(3,minmax(245px,1fr));gap:12px;margin:16px 0}
+article{background:white;border:1px solid #dce5ea;border-radius:12px;overflow:hidden}h2{font-size:16px;margin:12px 14px 4px}
+canvas{display:block;width:100%;aspect-ratio:1/1;touch-action:none;cursor:grab}table{width:100%;font:13px system-ui;border-collapse:collapse}
+td,th{text-align:right;padding:5px 9px;border-bottom:1px solid #eef2f6;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}
+p{margin:8px 0}.note{margin:8px 14px;font-size:13px}.rows{max-height:210px;overflow:auto}
+@media(max-width:825px){section{grid-template-columns:1fr}}
+</style>
+<header><h1 id="title"></h1><small>口袋局部坐标 · 长度单位 Å · 拖动任一视图同步旋转</small></header>
+<nav><button id="prev">上一步</button><select id="step"></select><button id="next">下一步</button>
+<label><input type="checkbox" id="tri">三角化边</label><label><input type="checkbox" id="atoms">原子编号</label>
+<label><input type="checkbox" id="pock">口袋</label><label>缩放 <input type="range" id="zoom" min="50" max="270" value="100"></label>
+<button id="reset">复位</button></nav>
+<p>同片段实原子同色，空心菱形是 dummy，灰色表示被掩蔽。实线为片段内键，粗线为暂定跨片段键，虚线为 anchor 与对侧 dummy 的对应关系。<b style="color:#138560">绿</b>、<b style="color:#c27906">橙</b>、<b style="color:#c23d4d">红</b>分别显示偏差 ≤0.35、≤1 和 &gt;1 Å，仅用于可视化。</p>
+<section id="views"></section>
+<small>k=0 为真实采样先验。k=2、8、16 显示运动前的条件，末两帧在相同终态坐标下对照最后运动条件与终态共同读出。Oracle 始终展示条件图。表格按类型与无向端点去重，实际网络保留原生重复有向边。索引从 0 开始。图中省略 virtual，右上方状态由终态五项联合检查给出。</small>
+<script>
+const data=/*DATA*/;
+const get=id=>document.getElementById(id), arms=Object.keys(data.arms);
+get('title').textContent='复合物 '+data.id+'  /  种子 '+data.seed;
+const step=get('step');data.arms[arms[2]].frames.forEach((f,i)=>step.add(new Option(f.title,i)));step.value=0;
+let ax=.36,ay=.3,drag;
+const palette=['#195991','#aa417c','#087e80','#cf7322','#6555ab','#617327','#806341','#315f52','#8f4128'];
+const edgeTag={3:'扭转',4:'三角',5:'对应'};
+let radius=Math.max(5,...arms.flatMap(a=>data.arms[a].frames.flatMap(f=>f.real_A.map(p=>Math.hypot(...p)))));
+arms.forEach((a,i)=>{
+ const el=document.createElement('article');el.innerHTML='<h2>'+a+'<span style="float:right">'+(data.arms[a].success?'通过':'未通过')+'</span></h2><div class="note" id="status'+i+'"></div><canvas width="880" height="880" id="c'+i+'"></canvas><div class="rows"><table><thead><tr><th>边</th><th>端点</th><th>当前</th><th>目标</th><th>偏差</th></tr></thead><tbody id="e'+i+'"></tbody></table></div>';
+ get('views').append(el);const c=get('c'+i);
+ c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+ c.onpointermove=e=>{if(drag){ax+=(e.clientY-drag[1])*.01;ay+=(e.clientX-drag[0])*.01;drag=[e.clientX,e.clientY];show()}};
+ c.onpointerup=c.onpointercancel=()=>drag=null;
+});
+function project(p){
+ const [x,y,z]=p,u=Math.cos(ay)*x+Math.sin(ay)*z,v=-Math.sin(ay)*x+Math.cos(ay)*z;
+ const k=380/radius*+get('zoom').value/100;
+ return [440+k*u,440-k*(Math.cos(ax)*y-Math.sin(ax)*v),Math.sin(ax)*y+Math.cos(ax)*v]
+}
+function color(x){return x<=.35?'#138560':x<=1?'#c27906':'#c23d4d'}
+function show(){arms.forEach((a,i)=>{
+ const f=data.arms[a].frames[+step.value],ctx=get('c'+i).getContext('2d'),pp=f.real_A.concat(f.dummy_A).map(project);
+ get('status'+i).textContent=(i===0&&+step.value===5?'终态 · 条件复核':f.title)+'  ·  '+Object.keys(f.graph).length+' 条跨片段边  ·  '+f.dummy_map.filter(v=>v.active).length+'/'+f.dummy_A.length+' 个有效 dummy';
+ ctx.clearRect(0,0,880,880);
+ if(get('pock').checked)data.pocket_A.map(project).forEach(([x,y])=>{ctx.fillStyle='#d6dfe7';ctx.beginPath();ctx.arc(x,y,5,0,7);ctx.fill()});
+ function line(u,v,w,col,dash=[]){ctx.beginPath();ctx.setLineDash(dash);ctx.moveTo(...pp[u].slice(0,2));ctx.lineTo(...pp[v].slice(0,2));ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke();ctx.setLineDash([])}
+ data.inside.forEach(([u,v])=>line(u,v,5,'#8b9aab'));f.dummy_map.forEach(d=>line(d.anchor,d.id,3,d.active?'#53637a':'#ddd',[5,5]));
+ const seen=new Set();let rows=[];
+ f.edges.forEach(([u,v],j)=>{
+ const kind=f.edge_types[j],dist=f.current_A[j],target=f.target_A[j],dev=f.deviation_A[j],key=kind+'/'+Math.min(u,v)+'/'+Math.max(u,v);
+ if(seen.has(key))return;seen.add(key);
+ if(kind===4&&!get('tri').checked)return;
+ line(u,v,kind===3?8:kind===4?2:5,color(dev),kind===3?[]:[9,6]);
+ rows.push('<tr><td>'+edgeTag[kind]+'</td><td>'+u+'–'+v+'</td><td>'+dist.toFixed(2)+'</td><td>'+target.toFixed(2)+'</td><td style="color:'+color(dev)+'">'+dev.toFixed(2)+'</td></tr>')});
+ get('e'+i).innerHTML=rows.join('');
+ pp.map((p,j)=>[...p,j]).sort((a,b)=>a[2]-b[2]).forEach(([x,y,z,j])=>{
+ const d=j>=data.atoms.length,dm=d&&f.dummy_map.find(v=>v.id===j);ctx.beginPath();
+ if(!d){ctx.arc(x,y,14,0,7);ctx.fillStyle=palette[data.frag[j]%palette.length];ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=1;ctx.stroke();ctx.font='bold 18px sans-serif';ctx.textAlign='center';ctx.fillStyle='white';ctx.fillText(data.atoms[j],x,y+6)}
+ else{ctx.moveTo(x,y-14);ctx.lineTo(x+14,y);ctx.lineTo(x,y+14);ctx.lineTo(x-14,y);ctx.closePath();ctx.strokeStyle=dm.active?'#151b2e':'#b6c0ce';ctx.lineWidth=4;ctx.stroke()}
+ if(get('atoms').checked){ctx.font='20px sans-serif';ctx.fillStyle='#263c58';ctx.fillText(String(j),x+16,y-14)}
+ })
+})}
+['step','pock','tri','atoms','zoom'].forEach(id=>get(id).oninput=show);
+get('prev').onclick=()=>{step.value=Math.max(0,+step.value-1);show()};
+get('next').onclick=()=>{step.value=Math.min(5,+step.value+1);show()};
+get('reset').onclick=()=>{ax=.36;ay=.3;get('zoom').value=100;show()};show();
+</script></html>

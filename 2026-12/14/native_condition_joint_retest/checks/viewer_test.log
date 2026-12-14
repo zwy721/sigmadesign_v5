@@ -1,0 +1,5 @@
+dynamic_win_004_46703 6078 projection and tables OK
+dynamic_loss_011_46703 6687 projection and tables OK
+both_failed_011_14317 6687 projection and tables OK
+both_succeeded_004_14317 6078 projection and tables OK
+24 views with 3 arms passed simulated controls

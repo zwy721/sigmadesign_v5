@@ -1,0 +1,30 @@
+{
+  "tag": "MAIN",
+  "workers": 4,
+  "batch": 4,
+  "group": 2,
+  "start": 1797254398.2246609,
+  "end": 1797254942.0266526,
+  "seconds": 543.8019859790802,
+  "count": 576,
+  "per_minute": 63.55254465975692,
+  "peak_device_MiB": 25557,
+  "errors": 7,
+  "oom": 0,
+  "detail": [
+    [
+      "condition_error",
+      "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/chem/fragmentation.py\", line 215, in fragment_on_bonds_with_mapping\n    Chem.SanitizeMol(fragmented)\nrdkit.Chem.rdchem.AtomKekulizeException: non-ring atom 0 marked aromatic\n"
+    ],
+    [
+      "condition_error",
+      "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/chem/fragmentation.py\", line 215, in fragment_on_bonds_with_mapping\n    Chem.SanitizeMol(fragmented)\nrdkit.Chem.rdchem.AtomKekulizeException: non-ring atom 0 marked aromatic\n"
+    ],
+    [
+      "condition_error",
+      "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/chem/fragmentation.py\", line 215, in fragment_on_bonds_with_mapping\n    Chem.SanitizeMol(fragmented)\nrdkit.Chem.rdchem.AtomKekulizeException: non-ring atom 0 marked aromatic\n"
+    ]
+  ],
+  "physical_docking": 8673,
+  "physical_connector": 1938
+}

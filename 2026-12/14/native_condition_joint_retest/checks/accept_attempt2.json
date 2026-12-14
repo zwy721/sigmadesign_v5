@@ -1,0 +1,70 @@
+{
+  "passed": false,
+  "device": "cuda:0",
+  "backbone": "cuda:0",
+  "head": "cuda:0",
+  "relative_distance": true,
+  "cutoffs": [
+    4.0,
+    15,
+    -1
+  ],
+  "aligned": {
+    "case": 43,
+    "fields": [
+      "x",
+      "edge_index",
+      "edge_attr",
+      "node_entity",
+      "edge_entity",
+      "frag_idx_map",
+      "mask",
+      "frag_atom_idx",
+      "frag_counter"
+    ],
+    "pre_fixture_radius_difference_A": 0.0,
+    "calibrated_fixture_only": true,
+    "original": "SigmaDataset.fragment_and_annotate with fixed cut; stock compute_edge_embedding and dynamics",
+    "max_abs_errors": {
+      "target": 1.7881393432617188e-07,
+      "delta": 1.7881393432617188e-07,
+      "embedding": 1.080334186553955e-06,
+      "force": 8.225440979003906e-06,
+      "T": 1.5422701835632324e-06,
+      "R": 1.1920928955078125e-07
+    },
+    "max_gap_A": 6.004464626312256,
+    "nodes": 224,
+    "edges": 1022
+  },
+  "swap": {
+    "case": 13,
+    "old": {
+      "0": 0
+    },
+    "new": {
+      "1": 0
+    },
+    "non_equivalent": true,
+    "core_shift_A": 0.0,
+    "fresh_rebuild_equal": true,
+    "input": [
+      "09ad83c1b1b356cc54d0dd308aded88df10adff1af47779ab2d92bc2085c4a98",
+      "c6826fb5a9ec547cb74b296c238d45d001f8c9344a77ec98ff786e039512a832"
+    ],
+    "edge_embedding": [
+      "892531113d349fe280d9a61f64a3f372c844b95c47ecb442d7aa7ebde9eccc8d",
+      "024dd3f299ca197056a4aefbd3a36a9fbc2c779277cb99fe3d630c4999b2da95"
+    ],
+    "changed_boundary": true,
+    "force_sha": [
+      "37557f1096cad2c0e03f2992cd9ef06307b90fbf9e154257de947f4b2d58c201",
+      "1ea9df69821622c2eb8ba1b424262cb1acb674a61c49908a12acd63dba0cb065"
+    ],
+    "motion_max_delta": [
+      0.7218180894851685,
+      0.12110722064971924
+    ]
+  },
+  "error": "Traceback (most recent call last):\n  File \"${HOME}/dock/sigmadesign_v5/2026-12/14/native_condition_joint_retest/scripts/accept.py\", line 135, in main\n    result[fn.__name__]=fn();print(fn.__name__,'PASS',flush=True)\n                        ^^^^\n  File \"${HOME}/dock/sigmadesign_v5/2026-12/14/native_condition_joint_retest/scripts/accept.py\", line 110, in cycle\n    assert max(max(a[x].values()) for x in ['repeat_fp32_max','substitution_fp32_max'])<=tol\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

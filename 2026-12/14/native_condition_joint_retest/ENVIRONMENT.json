@@ -1,0 +1,86 @@
+{
+  "commit": null,
+  "git_error": "fatal: not a git repository (or any of the parent directories): .git\n",
+  "time": 1797253389.4764307,
+  "root": "${HOME}/dock/sigmadesign_v5",
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+  "dependency_paths": {
+    "checkpoint": "${ARTIFACT_ROOT}/dock_artifacts_20261022/checkpoints/sigmadock_1/checkpoint/sample_checkpoint_0.ckpt",
+    "cache": "${HOME}/dock/sigmadesign_v5/2026-12/14/native_condition_joint_retest/igso_cache",
+    "library": "${HOME}/dock/sigmadesign_fragment_library/releases/r7.2-port-repaired",
+    "dpdiff": "${HOME}/dock/sigmadesign_v4/DPDiff",
+    "prior_python": "${HOME}/dock/sigmadesign_v4/.venv/bin/python",
+    "data": "${HOME}/denovo/Voxbind-main/voxbind/dataset/data/crossdocked_pocket10",
+    "split": "${ARTIFACT_ROOT}/split_by_name.pt"
+  },
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "torch-geometric": "2.8.0",
+    "rdkit": "2026.3.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1"
+  },
+  "allocation": {
+    "utc": 1797253301.3666043,
+    "physical": 7,
+    "logical": "cuda:0",
+    "uuid": "GPU-REDACTED",
+    "torch": "2.11.0+cu128",
+    "hardware": "index, name, uuid, memory.total [MiB], memory.free [MiB], mig.mode.current, utilization.gpu [%]\n7, NVIDIA A100-SXM4-80GB, GPU-REDACTED, 81920 MiB, 80629 MiB, Disabled, 0 %\n",
+    "python": "${HOME}/anaconda3/envs/sigmadock/bin/python",
+    "free": 84545372160,
+    "total": 85095874560,
+    "cuda": "12.8",
+    "note": "synchronized tensor probe only",
+    "logical_cpus": 152
+  },
+  "assets": {
+    "experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "${ARTIFACT_ROOT}/dock_artifacts_20261022/checkpoints/sigmadock_1/checkpoint/sample_checkpoint_0.ckpt": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "experiments/2026-12/12/library_label_fix/runs/bodies.pt": "3b4f6ec2351063f57f205adf5b98184ded4f50c1e860bc792618bb60fd8b9ab5",
+    "experiments/2026-12/12/library_label_fix/runs/adapted_refs.json": "d9484cd2981cb02439ab4d1cb6a5a1909f7f2c948e860782c3a0712219b53a57",
+    "experiments/2026-12/12/library_label_fix/runs/data/test/manifest.json": "54bf8704973eafef03f0f41cb4e103b8c0de3ed0d312f8145f7ba0f7a5f7214d",
+    "experiments/2026-12/13/connection_training_route/runs/PARENT_HISTORY.csv": "a1ea2a1d87298f8a2c93d25884845f036bf2dbafb52427f7a4158b6726fb3269",
+    "experiments/2026-12/13/connection_autonomous_overnight/runs/FINAL_SELECTION.json": "a09b8b7d820f8f5870a1746bcb878e8235ff8289ad9748af00d13a11e2cb9be6",
+    "experiments/2026-12/14/independent_system_audit/freeze.sha256": "42d700d22ed2ef79b39a4503f2d85945b346632754ebd4dd34a0c682bc9d33f0",
+    "experiments/2026-12/14/independent_system_audit/shared.py": "ef18d6746a580fee06de46cf5649c7a01ffa39e46e45ddc822d031f099e0b869",
+    "experiments/2026-12/14/independent_system_audit/design.json": "849c60e1c080dce7e65172d59caf1b416bde4cee84689199fea068caf3f512db",
+    "experiments/2026-12/13/edge_score_calibration/scripts/logit_d.py": "f204c638d84d0e566c29603e5d478452187c5bc2ec92519d5609e5ae7845b035",
+    "${HOME}/dock/sigmadesign_fragment_library/releases/r7.2-port-repaired/manifest.json": "40eb3b283d92c3046a2acd885c1639eecf6a32acca5cac0dfaf2cc92351e77e3",
+    "2026-12/14/joint_docking_connection_validation/INPUT_MANIFEST.csv": "1f3d0902fed0f3f4d141bddccfebe6026246b9d815af99d5125b4020a9f8fd45"
+  },
+  "library": "r7.2-port-repaired",
+  "key": "3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87",
+  "model": "SigmaDock EMA + base_D decoder step_000000",
+  "source_version": {
+    "git_status": "HEAD unavailable, no Git metadata exposed",
+    "local_additions": "WORKTREE.diff",
+    "patch_sha256": "b1448b370afc485aafb59ad8cbfbe449aa189aace10dd915a747c350cb7e2994",
+    "prior_source_comparison": "SOURCE_COMPARISON.csv",
+    "verified_prior_files": 303,
+    "runtime_lock_sha256": "63d6a73b1d441c98de59640a859aab9f1c05fddf758a047c0b339d1522b6609e",
+    "frozen_files": {
+      "CONFIG_FROZEN.yaml": "3e27e305e06bf2a13ddd6471868b3619d0a6068388ec9aa688cc7bb9656b444c",
+      "ASSETS.json": "79423cd9d7ea95cec1004518bbfe35f5c731b6904b5710fdc0d573fedfd92ecb",
+      "INPUT_MANIFEST.csv": "6e6eccee8d9e952c7dbdc32cce9b35c1c9bda5aa18cf4d92105a928c65710d2b",
+      "TASKS.csv": "59439febbc1d493f118257878aa8262bd6f9da733ddd87040640e752c413151a",
+      "SOURCE_COMPARISON.csv": "891d9d000a748b2a266336f304c21d41f9008561de84c41151f6687bda3d8014"
+    }
+  },
+  "formal_gpu": {
+    "entry": "bash 2026-12/14/native_condition_joint_retest/run.sh run",
+    "schedule": "4x4",
+    "proof": "INTERFACE_CHECK.json",
+    "fp32": true,
+    "tf32": false,
+    "deterministic_algorithms": true,
+    "cublas_workspace_config": ":4096:8",
+    "actual_process_log": "checks/gpu_during_main.csv",
+    "command_history": "logs/commands.log",
+    "measurements": [
+      "logs/DEV_1797254308.json",
+      "logs/MAIN_1797254398.json"
+    ]
+  },
+  "publication": "Server hashes in source_version, FROZEN.json and RUNTIME_LOCK.json refer to original files. See SHA256SUMS for the public version. Host paths, UUID and process IDs have been omitted or replaced."
+}

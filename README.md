@@ -1,5 +1,9 @@
 # SigmaDesign v5
 
+[12 月 14 日原生条件反馈验证](2026-12/14/native_condition_joint_retest/REPORT_ZH.md) · [复核数据与配对轨迹](2026-12/14/native_condition_joint_retest/README.md)
+
+已知片段、真实采样先验下，固定预测组装成功 75/180，动态刷新 71/180。动态减固定为 −2.22 个百分点，按父分子聚类的 95% 区间为 −10.73 至 +5.82。
+
 给定蛋白口袋、片段身份和片段刚体位姿，模型为跨片段位点对打分，并在合法的两端虚拟点模板中预测连接方式。当前归档实验固定片段数量和加噪位姿，使用 NoBond / Single 候选。
 
 [连接解码器](sigmadesign5/net/connection_decoder.py) · [冻结编码器](sigmadesign5/net/model.py) · [过夜实验报告](2026-12/13/connection_autonomous_overnight/REPORT_ZH.md) · [训练路线对照](2026-12/13/connection_training_route/README.md) · [模板梯度对照](report.md)

@@ -1,0 +1,1926 @@
+diff --git a/2026-12/14/native_condition_joint_retest/run.sh b/2026-12/14/native_condition_joint_retest/run.sh
+new file mode 100755
+index 0000000..70b3f5b
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/run.sh
+@@ -0,0 +1,29 @@
++#!/usr/bin/env bash
++set -euo pipefail
++cd "$(dirname "$0")/../../.."
++export OUT="$PWD/2026-12/14/native_condition_joint_retest"
++export SIGMADESIGN_ROOT="$(realpath ../sigmadesign_v4)"
++export SIGMADOCK_CHECKPOINT="${SIGMADOCK_CHECKPOINT:?set SIGMADOCK_CHECKPOINT to the frozen SigmaDock EMA checkpoint}"
++export SIGMADOCK_CACHE=$OUT/igso_cache PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR=$OUT/tmp/mpl TMPDIR=$OUT/tmp XDG_CACHE_HOME=$OUT/tmp
++export CUBLAS_WORKSPACE_CONFIG=:4096:8
++export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
++export PYTHONPATH="$OUT/scripts:$PWD/experiments/2026-12/14/independent_system_audit:$PWD:$SIGMADESIGN_ROOT/upstream/SigmaDock/src:$SIGMADESIGN_ROOT:$PWD/experiments/2026-12/13/edge_score_calibration/scripts"
++P="$HOME/anaconda3/envs/sigmadock/bin/python"
++case "${1:-}" in
++  freeze|cpu-check|report|verify) export CUDA_VISIBLE_DEVICES="" ;;
++  probe|accept|bench|run|resume)
++    export CUDA_DEVICE_ORDER=PCI_BUS_ID
++    export CUDA_VISIBLE_DEVICES="$(nvidia-smi -i 7 --query-gpu=uuid --format=csv,noheader)"
++    [[ "$CUDA_VISIBLE_DEVICES" == "${SIGMADESIGN_GPU7_UUID:?provide approved GPU 7 UUID}" ]] || exit 7 ;;
++  *) echo "usage: run.sh freeze|cpu-check|probe|accept|bench|run|resume|report|verify" >&2;exit 2 ;;
++esac
++exec 9>"$OUT/tmp/lock"
++flock -n 9 || exit 8
++printf '%s bash 2026-12/14/native_condition_joint_retest/run.sh %s\n' "$(date -Is)" "$1" >> "$OUT/logs/commands.log"
++case "$1" in
++ probe) "$P" -B "$OUT/scripts/device.py" ;;
++ freeze) "$P" -B "$OUT/scripts/freeze.py" ;;
++ cpu-check|accept) "$P" -B "$OUT/scripts/accept.py" "$1" ;;
++ bench|run|resume) "$P" -B "$OUT/scripts/schedule.py" "$1" ;;
++ report|verify) "$P" -B "$OUT/scripts/report.py" "$1" ;;
++esac
+diff --git a/2026-12/14/native_condition_joint_retest/CONFIG_FROZEN.yaml b/2026-12/14/native_condition_joint_retest/CONFIG_FROZEN.yaml
+new file mode 100644
+index 0000000..2df32a8
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/CONFIG_FROZEN.yaml
+@@ -0,0 +1,96 @@
++{
++  "seeds": [
++    14317,
++    28109,
++    46703
++  ],
++  "development": [
++    43,
++    55,
++    13,
++    29,
++    38,
++    9,
++    37,
++    1,
++    2,
++    81
++  ],
++  "sampler": "SigmaDock sample_ref, Euler power grid linspace(1,0.001,18)^3, quadratic noise linspace(sqrt(0.1),0,18)^2, Å per native unit 2.7",
++  "final": {
++    "threshold": 0.5,
++    "per_conflict_nodes": 4096,
++    "per_input_nodes": 32768,
++    "single_only": true
++  },
++  "precision": "FP32, no autocast, TF32 disabled",
++  "metrics_v1": {
++    "chemistry": "RDKit SanitizeMol on all capped bodies joined by output single bonds after consuming replaceable H. No repair.",
++    "connected": "all bodies in single component, no dropped atoms",
++    "geometry": "proper rigid transforms, all predicted single endpoints 1.1..2.0 A, |d-target|<=0.35 A, direction cosine >=0.35 at rank>=2 endpoints",
++    "collision": "min cross nonbonded >=1.6 A, min heavy pocket >=1.5 A, min all cross >=1.1 A",
++    "region": "each COM within R+1 A and each fragment within 5 A of some pocket atom",
++    "primary": "all five conditions on raw terminal; failures count zero",
++    "CI": "paired bootstrap over canonical parent clusters, 10000 draws, seed 81271; one cluster includes all seeds and duplicate complexes"
++  },
++  "version": "native-retest-1",
++  "arms": [
++    "ORACLE_NATIVE",
++    "PRED_FIXED",
++    "PRED_DYNAMIC"
++  ],
++  "init_mode": "REAL_START",
++  "refresh_steps": [
++    0,
++    2,
++    4,
++    6,
++    8,
++    10,
++    12,
++    14,
++    16
++  ],
++  "provisional": {
++    "join_logit_floor": -4.59511985,
++    "within_component_floor": 0.0,
++    "policy": "decreasing Pair-NoBond. Intercomponent prior log(99). No edge quota. Capacity from capped internal chemistry. Decoder D joint repair uses adjusted margin.",
++    "per_conflict_nodes": 4096,
++    "per_input_nodes": 32768
++  },
++  "oracle": "true single endpoints only, rank options by length mismatch, minimize summed mismatch in bounded conflict search. No fitted pose.",
++  "targets": "mean of two local port radii, anchor-dummy zero, triangles via neighbor-local template dummy",
++  "sampling": "native Euler 17 moves. No wall, no added force. FP32. Reduce rank deficient inertia in observable space only.",
++  "examples": "first numeric main multi-fragment ID and seed per dynamic win, loss, both fail and both succeed. Include three arms.",
++  "bench": {
++    "ids": [
++      43,
++      2,
++      1,
++      81
++    ],
++    "seed": 14317,
++    "configs": [
++      [
++        1,
++        1
++      ],
++      [
++        1,
++        4
++      ],
++      [
++        2,
++        4
++      ],
++      [
++        4,
++        4
++      ]
++    ],
++    "max_nodes": 3600,
++    "max_edges": 30000,
++    "reserved_fraction": 0.2,
++    "cpu_pool": 4
++  }
++}
+\ No newline at end of file
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/accept.py b/2026-12/14/native_condition_joint_retest/scripts/accept.py
+new file mode 100644
+index 0000000..5e91acc
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/accept.py
+@@ -0,0 +1,141 @@
++"""Gate for semantic equivalence, state isolation, rewiring, pairing and native feedback."""
++from move import *
++import assess
++from device import verify_gpu
++from scipy.spatial.transform import Rotation
++import traceback
++def diff(x,y):
++    return float((x-y).abs().max()) if x.numel() else 0.
++def aligned():
++    import sigmadock.data as ds
++    # Construct an exactly realizable two-body unit fixture from the closest matching reciprocal radii.
++    s=copy.copy(sample(43));s.l=copy.copy(s.l);s.l.tips=s.l.tips.clone()
++    idx=int((s.lengths[s.opt[:,0]]-s.lengths[s.opt[:,1]]).abs().argmin())
++    e=int(s.col[idx]);k=idx-int(s.off[e]);u,v=s.opt[idx,:2].tolist();a,b=s.atoms[e].tolist()
++    da,db=unit(s.l.tips[[u,v]]-s.l.q[[a,b]])
++    mismatch=float(abs(s.lengths[u]-s.lengths[v]))
++    s.l.tips[[u,v]]=s.l.q[[a,b]]+s.target[idx]*torch.stack([da,db])
++    rb=torch.tensor(Rotation.align_vectors(-da.numpy(),db.numpy())[0].as_matrix(),dtype=torch.float32)
++    world=s.l.q.clone()
++    world[s.f==1]=(world[s.f==1]-s.l.q[b])@rb.T+s.l.tips[u]
++    sel={e:k};mol=compose(s,sel,world);Chem.SanitizeMol(mol)
++    cut=mol.GetBondBetweenAtoms(a,b).GetIdx()
++    def cut_only(mol,**kwargs):return fr.fragment_on_bonds_with_mapping(mol,[cut],False)
++    params=SimpleNamespace(fragmentation_strategy='fixed-test-cut',ignore_conjugated_torsion=False,verbose=False,triangulate_dummies=False)
++    with patch.object(ds,'fragment_molecule',cut_only):
++        frag,ann,extra=ds.SigmaDataset.fragment_and_annotate(params,mol,0)
++    lg=get_global_ligand_graph(frag,**ann,**extra)
++    original=Data(**get_global_interaction_graph(s.pk.graph,lg))
++    h=build(s,sel)
++    keys=['x','edge_index','edge_attr','node_entity','edge_entity','frag_idx_map','mask','frag_atom_idx','frag_counter']
++    for key in keys:assert torch.equal(original[key],h.g[key]),key
++    T,R=start(43,14317)
++    t=SimpleNamespace(i=43,seed=14317,h=h,T=T,R=R)
++    got,new=advance([t],0,capture=True)
++    exp,old=advance([t],0,capture=True,direct=original)
++    errs={key:diff(new[key],old[key]) for key in ['target','delta','embedding','force']}
++    errs.update(T=diff(got[0][0],exp[0][0]),R=diff(got[0][1],exp[0][1]))
++    print('native errors',errs,flush=True)
++    assert errs['target']<2e-5 and errs['embedding']<2e-4 and max(errs.values())<.003
++    assert new['delta'].max()>.01
++    return dict(case=43,fields=keys,pre_fixture_radius_difference_A=mismatch,
++        calibrated_fixture_only=True,original='SigmaDataset.fragment_and_annotate with fixed cut; stock compute_edge_embedding and dynamics',
++        max_abs_errors=errs,max_gap_A=float(new['delta'].max()*SCALE),nodes=len(h.g.x),edges=len(h.g.edge_entity))
++def swap_case():
++    for i in [13,29,1,2,55,43]:
++        s=sample(i)
++        for a,b in combinations(range(len(s.atoms)),2):
++            if graph_recovered(s.l,edges(s.l,[a]),edges(s.l,[b])):continue
++            return i,{a:0},{b:0}
++    raise AssertionError('no asymmetric case')
++def swap():
++    i,a,b=swap_case();s=sample(i)
++    t=state(i,14317,a)
++    T,R=t.T.clone(),t.R.clone()
++    x=pose(s,T,R,0).core_pos.clone()
++    first,old=advance([t],0,capture=True)
++    h=t.h;t.h=build(s,b)
++    after,new=advance([t],0,capture=True)
++    fresh=state(i,14317,b,T,R);_,gold=advance([fresh],0,capture=True)
++    assert new['inputs']==gold['inputs']!=old['inputs']
++    assert torch.equal(x,rigid(t.h.q,t.h.f,t.T,t.R)[:len(x)])
++    assert torch.equal(T,t.T) and torch.equal(R,t.R)
++    assert h.dummy!=t.h.dummy and all(d['edge'] in b for d in t.h.dummy)
++    assert not torch.equal(old['boundaries'],new['boundaries'])
++    change=[diff(x,y) for x,y in zip(first[0],after[0])]
++    assert max(change)>1e-5 and hash_t(old['embedding'])!=hash_t(new['embedding'])
++    return dict(case=i,old=a,new=b,non_equivalent=True,core_shift_A=0.,fresh_rebuild_equal=True,
++        input=[old['inputs'],new['inputs']],edge_embedding=[hash_t(z['embedding']) for z in (old,new)],
++        changed_boundary=True,force_sha=[hash_t(z['force']) for z in (old,new)],motion_max_delta=change)
++def cycle():
++    i=13;s=sample(i);seed=14317
++    continuous=[]
++    def run():
++        T,R=start(i,seed)
++        t=SimpleNamespace(i=i,seed=seed,T=T,R=R)
++        z=predict([t],0)[0]
++        sel,info=select(s,z);assert sel,info
++        t.h=build(s,sel)
++        pre=hash_t(T,R);out0,debug=advance([t],0,capture=True)
++        mark=hash_t(*out0[0])
++        t.T,t.R=out0[0]
++        t.T,t.R=advance([t],1)[0][0]
++        before=hash_t(t.T,t.R);old=t.h
++        val=predict([t],2)[0];sel2,detail=select(s,val)
++        t.h=build(s,sel2);assert hash_t(t.T,t.R)==before
++        out2,second=advance([t],2,capture=True)
++        continuous.append(dict(T1=out0[0][0],R1=out0[0][1],T2=t.T,R2=t.R,T3=out2[0][0],R3=out2[0][1],
++            bond0=torch.tensor(z[0]),template0=torch.tensor(np.concatenate(z[1])),bond2=torch.tensor(val[0]),
++            template2=torch.tensor(np.concatenate(val[1])),force0=debug['force']))
++        hit=assess.compare(s,sel,dict(valid=1,connected=0,success=0))['truth']
++        return dict(initial=pre,first=info,first_graph=old.stats,second=detail,second_graph=t.h.stats,
++                    network_input=[debug['inputs'],second['inputs']],output=[mark,hash_t(*out2[0])],
++                    endpoints_motion_before=snapshot(old,T,R),endpoints_motion_after=snapshot(old,t.T,t.R),
++                    device=debug['device'],rigid_device=debug['motion_device'],eval_count=hit,
++                    logits=[hash_t(torch.tensor(x[0]),torch.tensor(np.concatenate(x[1]))) for x in (z,val)],
++                    reverse_keys=[rng(i,seed,k,'reverse') for k in range(3)])
++    a=run();unmodified=run()
++    with patch.object(assess,'reference',return_value=(s.keys,{})):b=run()
++    old,new=a.pop('eval_count'),b.pop('eval_count')
++    print('isolation',old,new,a['first_graph'],a['second_graph'],flush=True)
++    def max_change(j):return {name:diff(x,continuous[j][name]) for name,x in continuous[0].items()}
++    a['repeat_fp32_max']=max_change(1);a['substitution_fp32_max']=max_change(2)
++    print('no intervention vs intervention',a['repeat_fp32_max'],a['substitution_fp32_max'],flush=True)
++    assert old>0 and new==0
++    for other in (unmodified,b):
++        assert a['initial']==other['initial'] and a['network_input'][0]==other['network_input'][0]
++        assert a['first_graph']==other['first_graph'] and a['second_graph']==other['second_graph']
++        assert a['reverse_keys']==other['reverse_keys']
++    tol=.003 if c.dev.type=='cuda' else 0.
++    assert max(max(a[x].values()) for x in ['repeat_fp32_max','substitution_fp32_max'])<=tol
++    a['absolute_tolerance']=tol
++    a['bitwise_identical']=a['output']==b['output'] and a['logits']==b['logits']
++    return dict(**a,reference_replaced=[old,new],fixed_dynamic_initial_equal=True)
++def isolation():
++    pack=[state(i,14317,{}) for i in [2,43]]
++    pack[1].h=build(sample(43),{0:0})
++    batch,db=advance(pack,0,capture=True)
++    single=[advance([t],0)[0][0] for t in pack]
++    error=max(diff(a,b) for x,y in zip(single,batch) for a,b in zip(x,y))
++    print('batch vs single',error,flush=True)
++    assert error<.02 and 1 in db['mass'] and db['null_axes']
++    return dict(cases=[2,43],ranks=[sample(t.i).rank.tolist() for t in pack],cross_edges=0,
++        null_axes=db['null_axes'],mass=db['mass'],output_max_delta=error,finite=True,empty_explicit_test_only=True)
++@torch.no_grad()
++def main():
++    cuda=sys.argv[1]=='accept'
++    dest=out/('INTERFACE_CHECK.json' if cuda else 'checks/cpu.json')
++    result=dict(passed=False,device='cuda:0' if cuda else 'cpu')
++    try:
++        if cuda:verify_gpu()
++        setup(result['device'])
++        result.update(backbone=str(next(c.enc.parameters()).device),head=str(next(c.dec.parameters()).device),
++            relative_distance=bool(c.d.model.rel_distance),cutoffs=[c.d.cutoff_complex_interactions,c.d.cutoff_complex_virtual,c.d.cutoff_fragment_interactions])
++        for fn in (aligned,swap,cycle,isolation):
++            result[fn.__name__]=fn();print(fn.__name__,'PASS',flush=True)
++        if cuda:torch.cuda.synchronize()
++        result.update(passed=True,config=sha(out/'FROZEN.json'),sources={p.name:sha(p) for p in Path(__file__).parent.glob('*.py') if p.stem in ('core','native','move','assess','accept')})
++    except Exception:
++        result['error']=traceback.format_exc();raise
++    finally:save(dest,result)
++if __name__=='__main__':main()
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/assess.py b/2026-12/14/native_condition_joint_retest/scripts/assess.py
+new file mode 100644
+index 0000000..3248f45
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/assess.py
+@@ -0,0 +1,84 @@
++from core import *
++from sigmadesign5.evaluation import graph_recovered
++rdBase.DisableLog('rdApp.error')
++audit=base/'14/independent_system_audit'
++def signature(sel):return {int(e):int(k) for e,k in sel.items()}
++def final(s,r):
++ score=r['diff'].numpy()
++ z=[x.numpy() for x in r['z'].split(s.count)] if len(score) else []
++ if not np.isfinite(score).all() or not np.isfinite(r['z'].numpy()).all():raise ValueError('nonfinite logits')
++ p=problem(s.l,score,z)
++ assert p.order==sorted(np.flatnonzero(score>=0).tolist(),key=lambda i:-score[i])
++ sel,ev=decode(p,pol);occupancy(p,sel)
++ return signature(sel),int(sum(x['limited'] for x in ev)),len(p.order)
++def compose(s,sel,x):
++ mol=Chem.RWMol(s.mol)
++ for e in sel:
++  a,b=s.atoms[e].tolist()
++  for j in (a,b):
++   atom=mol.GetAtomWithIdx(j)
++   if atom.GetNumExplicitHs():atom.SetNumExplicitHs(atom.GetNumExplicitHs()-1)
++  mol.AddBond(a,b,Chem.BondType.SINGLE)
++ conf=Chem.Conformer(len(x))
++ for j,xyz in enumerate(x.tolist()):conf.SetAtomPosition(j,xyz)
++ mol.AddConformer(conf)
++ return mol
++def quality(s,T,R,sel,ob):
++ x,y=ob.core_pos,ob.tips
++ mol=compose(s,sel,x)
++ counts=Counter(atom for e in sel for atom in s.atoms[e].tolist())
++ excess=sum(max(0,v-int(s.cap[j])) for j,v in counts.items())
++ # Sanitization never drops an invalid component or adds a missing bond.
++ status=str(Chem.SanitizeMol(mol,catchErrors=True))
++ components=len(Chem.GetMolFrags(mol))
++ valid=int(status=='SANITIZE_NONE' and not excess and mol.GetNumAtoms()==len(x))
++ connected=int(components==1)
++ cross=norm(x[s.ii]-x[s.jj])
++ adj=torch.zeros(len(x),len(x),dtype=torch.bool)
++ if sel:
++  idx=torch.tensor([int(s.off[e])+k for e,k in sel.items()])
++  dist,target,ca,cb=params(s,idx,x,y)
++  a,b=s.atoms[list(sel)].T;adj[a,b]=adj[b,a]=True
++  err=(dist-target).abs()
++  ab=(ca<.35)&(s.rank[s.f[a]]>=2)
++  ba=(cb<.35)&(s.rank[s.f[b]]>=2)
++  bad_direction=int((ab|ba).sum())
++ else:
++  bad_direction=0;dist=err=target=torch.empty(0)
++ short=int((dist<1.10).sum());long=int((dist>2.).sum())
++ bad_len=int(((dist<1.10)|(dist>2.)|(err>.35)).sum())
++ nonbond=cross[~adj[s.ii,s.jj]]
++ c1=int((nonbond<1.60).sum());c0=int((cross<1.10).sum())
++ prot=norm(x[:,None]-s.p[None]);c2=int((prot<1.50).sum())
++ collision=int(not (c0 or c1 or c2))
++ radial=norm(T*SCALE-s.center)
++ near=torch.stack([prot[s.f==i].min() for i in range(s.n)])
++ escaped=int(((radial>s.radius+1)|(near>5)).sum())
++ det=(torch.linalg.det(R)-1).abs().max()
++ ortho=(R.mT@R-torch.eye(3)).abs().max()
++ rigid=int(det<1e-3 and ortho<1e-3 and torch.isfinite(x).all())
++ geo=int(rigid and not (bad_len or bad_direction))
++ joint=int(valid and connected and geo and collision and not escaped)
++ return dict(success=joint,valid=valid,sanitize=status,excess=excess,connected=connected,components=components,geometry=geo,rigid=rigid,short=short,long=long,
++   bad_length=bad_len,bad_direction=bad_direction,pred_min=float(dist.min()) if len(dist) else None,pred_max=float(dist.max()) if len(dist) else None,
++   pred_MAE=float(err.mean()) if len(err) else None,bond_lengths_A=json.dumps([round(float(z),4) for z in dist]),
++   collision_ok=collision,hard_overlaps=c0,nonbond_clashes=c1,pocket_clashes=c2,min_nonbond_A=float(nonbond.min()) if len(nonbond) else None,
++   min_pocket_A=float(prot.min()),region_ok=int(not escaped),escaped=escaped,wall_radius_A=s.radius,max_radius_A=float(radial.max()),max_nearest_pocket_A=float(near.max()),
++   det_error=float(det),ortho_error=float(ortho))
++@lru_cache(6)
++def reference(i):
++ v=load(audit/'layouts'/f'{i}.pt')
++ return v['keys'],{(min(a,b),max(a,b)):z for a,b,z in v['links']}
++def compare(s,sel,q):
++ keys,ref=reference(s.i);assert tuple(keys)==s.keys
++ pred={tuple(s.atoms[e].tolist()):'SINGLE' for e in sel}
++ true=set(ref);est=set(pred);tp=len(true&est);typed=sum(ref[e]==pred[e] for e in true&est)
++ # Expand sites to all physical atoms so unreachable positives remain in the denominator.
++ l=SimpleNamespace(bodies=[dict(key=b['key'],site=torch.arange(len(b['q'])),permutations=b['permutations']) for b in s.l.bodies],
++  ends=[(i,a) for i,b in enumerate(s.l.bodies) for a in range(len(b['q']))])
++ def code(p,typed):return {(u,v,t if typed else 1) for (u,v),t in p.items()}
++ sym=graph_recovered(l,code(ref,False),code(pred,False))
++ exact=graph_recovered(l,code(ref,True),code(pred,True))
++ return dict(truth=len(ref),pred=len(pred),tp=tp,fp=len(pred)-tp,fn=len(ref)-tp,correct_type=typed,precision=tp/len(pred) if pred else None,recall=tp/len(ref) if ref else None,
++  edge_F1=2*tp/(len(ref)+len(pred)) if (ref or pred) else None,type_acc=typed/tp if tp else None,exact_index=int(pred==ref),exact_sym=int(exact),connectivity_exact_sym=int(sym),
++  novel_valid_connected=int(q['valid'] and q['connected'] and not sym),novel_success=int(q['success'] and not sym),reference_success=int(q['success'] and exact))
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/core.py b/2026-12/14/native_condition_joint_retest/scripts/core.py
+new file mode 100644
+index 0000000..57bd0b6
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/core.py
+@@ -0,0 +1,135 @@
++"""Read-only, real-atom connector view. No label or reference geometry inputs."""
++from shared import *
++from sigmadesign5.connection_input import HPARAMS,Observation
++import sigmadesign5.net.model as equiv
++from sigmadock.diff import so3_utils as so
++from logit_d import occupancy,greedy
++from rdkit import Chem,rdBase
++from functools import lru_cache
++from types import SimpleNamespace
++import hashlib,time,math,copy,sys
++from scipy.special import expit
++rdBase.DisableLog('rdApp.warning')
++torch.set_num_threads(1)
++torch.use_deterministic_algorithms(True)
++torch.backends.cuda.matmul.allow_tf32=False
++torch.backends.cudnn.allow_tf32=False
++archive=Path('2026-12/14/joint_docking_connection_validation')
++cfg=read(out/'CONFIG_FROZEN.yaml')
++rows={int(x['id']):x for x in csv.DictReader(open(out/'INPUT_MANIFEST.csv'))}
++ts=torch.linspace(1.,.001,18)**3
++ns=torch.linspace(.1**.5,0.,18)**2
++assert SCALE==2.7 and pol=={k:cfg['final'][k] for k in pol}
++def load(path):return torch.load(path,weights_only=True,map_location='cpu')
++def sid(i,mode,seed,k,stream):
++ return int.from_bytes(hashlib.sha256(f'v1/{i}/{mode}/{seed}/{k}/{stream}'.encode()).digest()[:4],'little')
++def hash_t(*tensors):
++ h=hashlib.sha256()
++ for x in tensors:h.update(x.detach().cpu().contiguous().numpy().tobytes())
++ return h.hexdigest()
++def setup(device='cpu',net=True):
++ global enc,dec,d,layouts,refs,dev
++ dev=torch.device(device)
++ assert all(sha(out/k)==v for k,v in read(out/'FROZEN.json').items())
++ env=read(out/'ASSETS.json')
++ for p in [ck,paths()['checkpoint'],fix/'bodies.pt',fix/'adapted_refs.json']:assert sha(p)==env['assets'][str(p)]
++ layouts=Layouts(load(fix/'bodies.pt'));refs=read(fix/'adapted_refs.json')
++ if net:
++  enc,dec=models();dec.requires_grad_(False);d=enc.native
++  enc.to(dev);dec.to(dev)
++  if dev.type=='cuda':d.diffuser._so3_diffuser.set_device(dev)
++  assert not any(p.requires_grad for m in [enc,dec] for p in m.parameters())
++  assert not any(m.training for m in [enc,dec])
++  assert d.model.rel_distance
++  print('runtime',device,d.rot_score_method,d.rot_score_scaling,d.reverse_rotations,SCALE,flush=True)
++def combined(keys):
++ mol=Chem.Mol(bytes.fromhex(refs[keys[0]]))
++ for k in keys[1:]:mol=Chem.CombineMols(mol,Chem.Mol(bytes.fromhex(refs[k])))
++ mol.RemoveAllConformers();mol.UpdatePropertyCache(strict=True)
++ return mol
++def norm(x):return torch.linalg.vector_norm(x,dim=-1)
++def unit(x):return x/norm(x).clamp_min(1.e-6)[...,None]
++@lru_cache(5)
++def sample(i):
++ fp=archive/'inputs'/f'{i}.pt'
++ assert sha(fp)==rows[i]['input_sha']
++ r=load(fp);assert set(r)=={'keys','graph','element'}
++ keys=tuple(r['keys']);l=layouts.get(keys);n=len(keys);f=l.atom_fragment
++ assert torch.equal(f[l.edge[0]],f[l.edge[1]])
++ assert not len(l.pairs) or l.allowed[:,:2].all() and not l.allowed[:,2:].any()
++ pk=SimpleNamespace(graph=r['graph'],xyz=r['graph']['pos'])
++ p=pk.xyz[(r['element']>1)&pk.graph['mask']&(pk.graph['node_entity']==HPARAMS.get_node_idx('protein_atom'))]
++ center=p.mean(0);radius=.85*float((p-center).square().sum(1).mean().sqrt())
++ mol=combined(keys);assert mol.GetNumAtoms()==len(f)
++ cap=np.array([a.GetTotalNumHs() for a in mol.GetAtoms()])
++ a=l.site_atom[l.pairs]
++ opts=torch.cat(l.options) if l.options else torch.empty(0,3,dtype=torch.long)
++ count=[len(x) for x in l.options];off=np.r_[0,np.cumsum(count)].astype(int)
++ col=torch.repeat_interleave(torch.arange(len(count)),torch.tensor(count,dtype=torch.long))
++ lengths=norm(l.tips-l.q[l.site_atom[l.candidate_site]])
++ target=lengths[opts[:,:2]].mean(1)
++ ai,aj=torch.triu_indices(len(f),len(f),offset=1)
++ cross=f[ai]!=f[aj];ii=ai[cross];jj=aj[cross]
++ assert float(torch.stack([b['q'].mean(0).norm() for b in l.bodies]).max())<.0001
++ st=place(l,pk,torch.eye(3).expand(n,-1,-1),torch.zeros(n,3),ts[0]).graph
++ assert (st.frag_idx_map[:len(pk.xyz)]==-1).all() and torch.equal(st.frag_idx_map[len(pk.xyz):],f)
++ assert not torch.isin(st.edge_entity,torch.tensor(HPARAMS.get_edge_group_indices('boundary'))).any()
++ return SimpleNamespace(i=i,l=l,keys=keys,f=f,n=n,atoms=a,opt=opts,off=off,count=count,col=col,lengths=lengths,
++  target=target,cap=cap,mol=mol,pk=pk,p=p,center=center,radius=radius,ii=ii,jj=jj,
++  static=st,tipf=f[l.site_atom[l.candidate_site]],rank=torch.tensor([b['rank'] for b in l.bodies]))
++def pose(s,T,R,k):
++ def xyz(q,f):return (R[f]@q.unsqueeze(-1)).squeeze(-1)+SCALE*T[f]
++ x=xyz(s.l.q,s.f);tips=xyz(s.l.tips,s.tipf)
++ # Reuse only constant local edges and descriptors. Refresh ref_pos AND pos_0/pos_t.
++ g=copy.copy(s.static);g.ref_pos=torch.cat((s.pk.xyz,x))
++ return Observation(s.l,g,x,tips,s.pk.xyz,ts[k])
++def connector_features(batch,stream,k):
++ # Match the original random edge-frame initialization per graph, independent of batch order.
++ b=enc.graph(batch)
++ src,dst=b.edge_index
++ assert (b.batch[src]==b.batch[dst]).all()
++ assert torch.equal(b.pos_t,b.pos_0) and torch.equal(b.ref_pos/SCALE,b.pos_t)
++ groups=b.batch[src[b.mask[src]&b.mask[dst]]]
++ splits=[torch.where(groups==i)[0].to(dev) for i in range(len(batch))]
++ base_init=equiv.init_edge_rot_mat
++ def frame(x):
++  out=x.new_empty((len(x),3,3))
++  for ix,seed in zip(splits,stream):
++   torch.manual_seed(seed)
++   out[ix]=base_init(x[ix])
++  return out
++ equiv.init_edge_rot_mat=frame
++ h=[]
++ def hook(m,args,y):h.append(y[:,0,:])
++ assert len(d.model.lmax_list)==1
++ handle=d.model.norm.register_forward_hook(hook)
++ try:
++  times=ts[k].expand(len(batch)).to(dev)
++  y,idx=d._compute_forces(b.to(dev),times)
++ finally:
++  handle.remove();equiv.init_edge_rot_mat=base_init
++ assert torch.isfinite(y).all()
++ sizes=[len(o.core_pos) for o in batch]
++ expected=[];offset=0
++ for ob in batch:
++  offset+=len(ob.pocket_pos);expected.extend(range(offset,offset+len(ob.core_pos)));offset+=len(ob.core_pos)
++ assert torch.equal(idx.cpu(),torch.tensor(expected))
++ return list(zip(y.cpu().split(sizes),h[0].split([len(o.graph.x) for o in batch])))
++def heads(s,ob,h):
++ if not len(s.atoms):return np.empty(0,np.float32),[]
++ ctx,=dec([ob],[h]);b=dec.predict_bonds(ctx)[:,:2]
++ diff=b[:,1]-b[:,0]
++ # Vectorized v5 template heads, canonical edge and option order.
++ blocks=torch.cat((s.l.pairs[s.col],s.opt),1).to(dev)
++ scores=[]
++ for block in blocks.split(8192):
++  a,v,i,j,t=block.T
++  scores.append(.5*(dec._template_score(ctx,a,v,i,j,t)+dec._template_score(ctx,v,a,j,i,t)))
++ z=torch.cat(scores)
++ both=torch.cat((diff,z)).cpu().numpy()
++ if not np.isfinite(both).all():raise ValueError('nonfinite logits')
++ return both[:len(b)],np.split(both[len(b):],s.off[1:-1])
++def params(s,ids,x,y):
++ a,b=s.atoms[s.col[ids]].T;u,v=s.opt[ids,:2].T
++ dx=x[b]-x[a];dir=unit(dx)
++ return norm(dx),s.target[ids],(dir*unit(y[u]-x[a])).sum(1),(-dir*unit(y[v]-x[b])).sum(1)
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/device.py b/2026-12/14/native_condition_joint_retest/scripts/device.py
+new file mode 100644
+index 0000000..70a83a9
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/device.py
+@@ -0,0 +1,23 @@
++import os,sys,json,subprocess,time
++from pathlib import Path
++import torch
++out=Path(os.environ['OUT'])
++def verify_gpu():
++    assert torch.cuda.device_count()==1,torch.cuda.device_count()
++    prop=torch.cuda.get_device_properties(0)
++    assert str(prop.uuid).lower().removeprefix('gpu-')==os.environ['CUDA_VISIBLE_DEVICES'].lower().removeprefix('gpu-')
++    t=torch.arange(5,device='cuda:0')
++    assert int(t.square().sum())==30
++    torch.cuda.synchronize()
++    return torch.cuda.mem_get_info()
++def check():
++    free,total=verify_gpu()
++    def query(q):return subprocess.check_output(['nvidia-smi','-i','7',q,'--format=csv'],text=True)
++    r=dict(utc=time.time(),physical=7,logical='cuda:0',uuid=os.environ['CUDA_VISIBLE_DEVICES'],torch=torch.__version__,
++           hardware=query('--query-gpu=index,name,uuid,memory.total,memory.free,mig.mode.current,utilization.gpu'),
++           processes=query('--query-compute-apps=pid,process_name,used_memory'),python=sys.executable,
++           free=free,total=total,affinity=sorted(os.sched_getaffinity(0)),cuda=torch.version.cuda,
++           note='synchronized tensor probe only')
++    (out/'checks/device.json').write_text(json.dumps(r,indent=2))
++    print(r['hardware'],r['processes'],r['logical'],r['free'])
++if __name__=='__main__':check()
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/freeze.py b/2026-12/14/native_condition_joint_retest/scripts/freeze.py
+new file mode 100644
+index 0000000..9f8eecf
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/freeze.py
+@@ -0,0 +1,43 @@
++from shared import *
++import sys,platform,importlib.metadata as md,subprocess,shutil,time,hashlib
++archive=Path('2026-12/14/joint_docking_connection_validation')
++audit=base/'14/independent_system_audit'
++cfg=read(out/'CONFIG_FROZEN.yaml')
++assert not (out/'FROZEN.json').exists()
++env=read(archive/'ENVIRONMENT.json')
++for k,v in read(archive/'FROZEN.json').items():assert sha(archive/k)==v
++for p,h in env['assets'].items():assert sha(p)==h,p
++rs=[v for v in csv.DictReader(open(archive/'INPUT_MANIFEST.csv')) if v['dev']=='1' or v['real']=='1']
++for r in rs:
++ i=int(r['id']);r.pop('mid');r.pop('mid_sha')
++ r['split']='DEV' if int(r['dev']) else 'MAIN'
++ assert sha(archive/'inputs'/f'{i}.pt')==r['input_sha']
++ r['eval_sha']=sha(audit/'layouts'/f'{i}.pt')
++ assert int(r['real'])+int(r['dev'])==1
++main=[v for v in rs if v['split']=='MAIN'];dev=[v for v in rs if v['split']=='DEV']
++assert len(main)==64 and sum(int(v['N'])>1 for v in main)==60 and len(dev)==10
++assert set(cfg['development'])=={int(r['id']) for r in dev if int(r['N'])>1}
++assert not {v['parent'] for v in main}&{v['parent'] for v in dev}
++csvout(out/'INPUT_MANIFEST.csv',rs)
++csvout(out/'TASKS.csv',[dict(split=r['split'],id=r['id'],seed=seed,arm=a) for r in rs for seed in cfg['seeds'] for a in cfg['arms']])
++assets=env['assets']|{str(archive/'INPUT_MANIFEST.csv'):sha(archive/'INPUT_MANIFEST.csv')}
++save(out/'ASSETS.json',dict(assets=assets,library=env['release'],key=env['release_key'],model=env['actual_model']))
++def git(args):
++ p=subprocess.run(['git']+args,capture_output=True,text=True)
++ return p.returncode,p.stdout,p.stderr
++commit=git(['rev-parse','HEAD'])
++patch=git(['diff','--binary','HEAD'])
++(out/'WORKTREE.diff').write_text(patch[1] or patch[2])
++changes=[]
++for line in (audit/'freeze.sha256').read_text().splitlines():
++ h,p=line.split('  ',1)
++ if p.endswith('.py'):
++  current=sha(p) if Path(p).is_file() else 'missing'
++  changes.append(dict(file=p,baseline=h,actual=current,changed=int(h!=current)))
++csvout(out/'SOURCE_COMPARISON.csv',changes)
++assert not any(r['changed'] for r in changes)
++save(out/'ENVIRONMENT.json',dict(commit=commit[1].strip() or None,git_error=commit[2],time=time.time(),root=os.getcwd(),python=sys.version,host=platform.node(),
++      dependency_paths={k:str(v) for k,v in paths().items()},versions={k:md.version(k) for k in ['torch','torch-geometric','rdkit','numpy','scipy']},
++      allocation=read(out/'checks/device.json'),**read(out/'ASSETS.json')))
++save(out/'FROZEN.json',{k:sha(out/k) for k in ('CONFIG_FROZEN.yaml','ASSETS.json','INPUT_MANIFEST.csv','TASKS.csv','SOURCE_COMPARISON.csv')})
++print(len(changes),'archived source files verified',len(main),len(dev))
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/move.py b/2026-12/14/native_condition_joint_retest/scripts/move.py
+new file mode 100644
+index 0000000..e2f3296
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/move.py
+@@ -0,0 +1,122 @@
++"""SigmaDock backbone, power Euler and native rigid mechanics. No auxiliary potential."""
++from native import *
++from contextlib import ExitStack
++from unittest.mock import patch
++
++def rng(i,seed,k,stream):return sid(i,cfg['init_mode'],seed,k,stream)
++@torch.no_grad()
++def start(i,seed):
++    torch.manual_seed(rng(i,seed,0,'prior'))
++    T,R=c.d.diffuser.sample_ref(sample(i).n,c.dev)
++    return T.float().cpu(),R.float().cpu()
++
++@torch.no_grad()
++def predict(tasks,k):
++    obs=[pose(sample(t.i),t.T,t.R,k) for t in tasks]
++    feat=connector_features(obs,[rng(t.i,t.seed,k,'connection_frame') for t in tasks],k)
++    return [heads(sample(t.i),o,h) for t,o,(_,h) in zip(tasks,obs,feat)]
++
++def make_batch(states,k,direct=None):
++    graphs=[t.h.g for t in states] if direct is None else [direct]
++    b=Batch.from_data_list(graphs)
++    arrays=[]
++    for t in states:
++        s=sample(t.i)
++        x=rigid(t.h.q,t.h.f,t.T,t.R)
++        assert torch.allclose(x[:len(s.f)],pose(s,t.T,t.R,k).core_pos,atol=1e-6,rtol=1e-6)
++        arrays.extend([s.pk.xyz,x])
++    b=c.d._update_batch(b,b.ref_pos/SCALE,torch.cat(arrays)/SCALE)
++    a,j=b.edge_index
++    assert torch.equal(b.batch[a],b.batch[j])
++    keep=b.mask[a]&b.mask[j]
++    chosen=keep&torch.isin(b.edge_entity,boundary)
++    expected=torch.cat([t.h.ends+t.h.offset+int(b.ptr[i]) for i,t in enumerate(states)])
++    assert torch.equal(b.edge_index[:,chosen].T,expected)
++    assert torch.equal(b.edge_entity[chosen],torch.cat([t.h.types for t in states]))
++    groups=b.batch[a[keep]]
++    splits=[torch.where(groups==i)[0].to(c.dev) for i in range(len(states))]
++    target=torch.cat([t.h.target for t in states])
++    if direct is not None:
++        target=norm(b.pos_0[a[chosen]]-b.pos_0[j[chosen]])
++    diff=(norm(b.pos_t[a[chosen]]-b.pos_t[j[chosen]])-target).abs()
++    by_type={key:diff[b.edge_entity[chosen]==EID(key)].to(c.dev) for key in names}
++    return b,splits,by_type,target
++
++@torch.no_grad()
++def advance(states,k,*,direct=None,capture=False):
++    d,dev=c.d,c.dev
++    b,splits,delta,target=make_batch(states,k,direct)
++    mass,I=d.get_fragment_mass_inertia(b.pos_t,b)
++    assert torch.equal(mass.long(),torch.cat([t.h.mass for t in states]))
++    flat=d.get_flat_fragment_index(b).to(dev)
++    shifts=torch.cat([t.h.delta for t in states]).to(dev)
++    T=torch.cat([t.T for t in states]).to(dev)
++    R=torch.cat([t.R for t in states]).to(dev)
++    Tnative=T+(R@shifts[:,:,None]).squeeze(-1)
++    part=[len(t.T) for t in states]
++    # Retain native mass and inertia. Resolve only unobservable rotation directions.
++    w,U=torch.linalg.eigh(I)
++    null=w<=(1e-6*w[:,-1:]).clamp_min(1e-10)
++    P=(U*null[:,None,:].float())@U.mT
++    base=equiv.init_edge_rot_mat
++    def frame(v):
++        r=v.new_empty(len(v),3,3)
++        for t,ix in zip(states,splits):
++            torch.manual_seed(rng(t.i,t.seed,k,'native_frame'))
++            r[ix]=base(v[ix])
++        return r
++    received={};debug={}
++    def replace(name):
++        def call(module,args):
++            assert delta[name].shape==args[0].shape
++            received[name]=len(args[0])
++            return (delta[name],)
++        return call
++    b=b.to(dev)
++    with ExitStack() as context:
++        context.enter_context(patch.object(equiv,'init_edge_rot_mat',frame))
++        if direct is None:
++            for name in names:
++                h=d.model.distance_encoders[name].register_forward_pre_hook(replace(name))
++                context.callback(h.remove)
++        if capture:
++            base_emb=d.model.compute_edge_embedding
++            def check(*args,**kwargs):
++                z=base_emb(*args,**kwargs);debug['embedding']=z.detach().cpu();return z
++            context.enter_context(patch.object(d.model,'compute_edge_embedding',check))
++        force,idx=d._compute_forces(b,ts[k].expand(len(states)).to(dev))
++    if direct is None:assert all(received.get(key,0)==len(x) for key,x in delta.items())
++    assert len(force)==int(mass.sum())
++    if direct is not None:
++        dyn=d._compute_fragment_dynamics(b,R,R,Tnative,force,idx)
++    else:
++        ff,tor=d.linear_mechanics(b.pos_t[idx],force,flat[idx],Tnative)
++        if null.any():
++            tor=tor-(P.to(dev)@tor[:,:,None]).squeeze(-1)
++            I=I+P
++        dyn=(ff,tor,mass.to(dev),I.to(dev))
++    update=d._predict_fragment_updates(*dyn)
++    t=ts[k].to(dev);dt=(ts[k]-ts[k+1]).to(dev)
++    sc=d._compute_scores(dict(T_t=Tnative,R_t=R),update,t.expand(len(T)))
++    pos=[];rot=[]
++    for task,tx,rx,st,sr in zip(states,Tnative.split(part),R.split(part),sc['pred_T_score'].split(part),sc['pred_R_score'].split(part)):
++        torch.manual_seed(rng(task.i,task.seed,k,'reverse'))
++        tt,rr=d.diffuser.reverse(tx,rx,st,sr,t,dt,noise_scale=ns[k].to(dev))
++        pos.append(tt);rot.append(rr)
++    R2=torch.cat(rot);T2=torch.cat(pos)-(R2@shifts[:,:,None]).squeeze(-1)
++    if capture:
++        debug.update(target=target,delta=torch.cat(list(delta.values())).cpu(),force=force.cpu(),
++          inputs=hash_t(b.x,b.edge_index,b.edge_attr,b.edge_entity,b.node_entity,b.frag_idx_map,b.mask,b.pos_t,b.pos_0,target),
++          boundaries=b.edge_index[:,torch.isin(b.edge_entity,boundary.to(dev))].cpu(),
++          device=str(b.x.device),motion_device=str(T2.device),mass=mass.tolist(),null_axes=int(null.sum()))
++    T2,R2=T2.cpu(),R2.cpu()
++    if not torch.isfinite(T2).all() or not torch.isfinite(R2).all():raise ValueError('nonfinite_rigid_update')
++    return list(zip(T2.split(part),R2.split(part))),debug
++
++def state(i,seed,sel,T=None,R=None):
++    if T is None:T,R=start(i,seed)
++    return SimpleNamespace(i=i,seed=seed,T=T,R=R,h=build(sample(i),sel))
++
++def motion(a,b,r,q):
++    angle=((r.mT@q).diagonal(dim1=-2,dim2=-1).sum(-1)-1)*.5
++    return dict(translation_A=float(norm(a-b).mean()*SCALE),rotation_rad=float(torch.acos(angle.clamp(-1,1)).mean()))
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/native.py b/2026-12/14/native_condition_joint_retest/scripts/native.py
+new file mode 100644
+index 0000000..5e71702
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/native.py
+@@ -0,0 +1,175 @@
++"""One compiler for all arms. No lookup of a ligand, pose or evaluation cache."""
++import core as c
++from core import *
++from logit_d import repair
++from sigmadock.chem import fragmentation as fr
++from sigmadock.chem.processing import get_global_interaction_graph,get_global_ligand_graph
++from torch_geometric.data import Batch,Data
++from assess import compose
++EID=HPARAMS.get_edge_idx
++NID=HPARAMS.get_node_idx
++names=('ligand_torsional_bond','ligand_anchor_dummy','fragment_triangulation')
++boundary=torch.tensor([EID(n) for n in names])
++
++def components(s,edges):
++    g=nx.Graph();g.add_nodes_from(range(s.n))
++    g.add_edges_from(s.f[s.atoms[j]].tolist() for j in edges)
++    return nx.number_connected_components(g)
++
++def options(s,sel):
++    used=defaultdict(set);taken=Counter()
++    for e,k in sel.items():
++        for atom,opt in zip(s.atoms[e].tolist(),s.l.options[e][k,:2].tolist()):
++            f=int(s.f[atom]);slot=opt-s.l.candidate_offsets[f]
++            assert slot not in used[f] and int(s.l.site_atom[s.l.candidate_site[opt]])==atom
++            used[f].add(slot);taken[atom]+=1
++    assert all(n<=s.cap[a] for a,n in taken.items())
++    return {f:next(j for j,row in enumerate(s.l.bodies[f]['patterns']) if active<=set(row)) for f,active in used.items()}
++
++def select(s,values=None,*,oracle_pairs=None):
++    """Only the oracle call receives endpoint pairs. No graph or coordinates in either call."""
++    oracle=oracle_pairs is not None
++    assert oracle!=(values is not None)
++    n=len(s.atoms);reject=Counter()
++    if oracle:
++        lookup={tuple(x):j for j,x in enumerate(s.atoms.tolist())}
++        order=[]
++        for pair,t in sorted(oracle_pairs.items()):
++            if t!='SINGLE':reject['unsupported_type']+=1
++            elif pair not in lookup:reject['unsupported_sites']+=1
++            else:order.append(lookup[pair])
++        score=np.full(n,-1.,np.float32);score[order]=100.
++        z=[-np.abs(s.lengths[a[:,0]].numpy()-s.lengths[a[:,1]].numpy()) for a in s.l.options]
++    else:
++        score,z=values
++        assert np.isfinite(score).all()
++        floor=cfg['provisional']['join_logit_floor']
++        order=np.argsort(-score,kind='stable').tolist()
++        order=[e for e in order if score[e]>=floor]
++    # The D problem object only materializes options for nonnegative priorities.
++    priority=np.full(n,-1.,np.float32);priority[order]=1.
++    p=problem(s.l,priority,z);sel={};avail={};cap=s.cap.copy()
++    graph=nx.Graph();graph.add_nodes_from(range(s.n))
++    spent=0
++    for e in order:
++        u,v=s.atoms[e].tolist();a,b=int(s.f[u]),int(s.f[v])
++        join=not nx.has_path(graph,a,b)
++        if not oracle and not join and score[e]<0:continue
++        if min(cap[u],cap[v])<=0:reject['capacity']+=1;continue
++        p.score[e]=max(0.,float(score[e])-(floor if join and not oracle else 0.))
++        k=greedy(p,e,avail)
++        if k is None:
++            limit=min(pol['per_conflict_nodes'],pol['per_input_nodes']-spent)
++            changed,event=repair(p,sel,e,limit);spent+=event['nodes']
++            if changed is None:reject['budget' if event['limited'] else 'incompatible']+=1;continue
++            sel.update(changed)
++        else:sel[e]=int(k)
++        avail=occupancy(p,sel);cap[u]-=1;cap[v]-=1;graph.add_edge(a,b)
++    sel={int(e):int(sel[e]) for e in sorted(sel)}
++    patterns=options(s,sel);cc=nx.number_connected_components(graph)
++    if s.n==1:status='single'
++    elif not sel:status='no_condition'
++    elif cc>1 or (oracle and len(sel)!=len(oracle_pairs)):status='partial'
++    else:status='connected'
++    info=dict(status=status,components=cc,selected=len(sel),joint_patterns=patterns,search_nodes=spent,rejections=dict(reject),
++              weak_edges=sum(float(score[j])<0 for j in sel),candidates=n,
++              support_components=components(s,range(n)))
++    if not oracle:
++        info.update(above_half=int((score>=0).sum()),max_logit=float(score.max()) if n else None,
++           selected_logits={e:float(score[e]) for e in sel},template_logits={e:float(z[e][v]) for e,v in sel.items()})
++    return sel,info
++
++def rigid(q,f,T,R):return (R[f]@q.unsqueeze(-1)).squeeze(-1)+SCALE*T[f]
++def graph_id(sel):return hashlib.sha256(repr(sorted(sel.items())).encode()).hexdigest()[:20]
++
++def build(s,sel):
++    options(s,sel)
++    m=len(s.f)
++    # Unique temporary RDKit coordinates serve ONLY to identify copied dummy endpoints.
++    # The chemistry builder tests coordinate equality to locate the mate. Never pass these to the GNN.
++    index_xyz=torch.arange(m,dtype=torch.float32)[:,None]*torch.tensor([[2.,3.,5.]])
++    whole=compose(s,sel,index_xyz)
++    Chem.SanitizeMol(whole)
++    cuts=[whole.GetBondBetweenAtoms(*s.atoms[e].tolist()).GetIdx() for e in sel]
++    frag=fr.fragment_on_bonds_with_mapping(whole,cuts,ignore_conjugated=False)
++    links=fr.get_fragment_map(frag)['torsional_bonds']
++    pairs=[tuple(b['bond']) for b in links]
++    assert pairs==[tuple(s.atoms[e].tolist()) for e in sel]
++    anchors,dummies=map(np.array,fr.get_fragmented_anchors_dummies(frag))
++    mask=np.ones(frag.GetNumAtoms(),dtype=bool)
++    over={a for b in links for a,x in zip(b['bond'],b['dofs']) if x==1}
++    for a,j in zip(anchors,dummies):
++        if a in over:mask[j]=False
++    pieces=fr.get_fragments_as_mols(frag,asMols=False)
++    assert len(pieces)==s.n and all(int(s.f[j])==i for i,ids in enumerate(pieces) for j in ids if j<m)
++    # Dummy IDs are assigned from their actual covalent neighbor and copied partner, never assumed by order.
++    xyz=frag.GetConformer().GetPositions()
++    q=torch.empty((len(mask),3));q[:m]=s.l.q
++    tip={};matches={};dummy_rows=[]
++    for a,j in zip(anchors.tolist(),dummies.tolist()):
++        mate=int(xyz[j,0]/2)
++        assert np.array_equal(xyz[j],xyz[mate])
++        tip[a,mate]=j
++    for e,k in sel.items():
++        a,b=s.atoms[e].tolist()
++        for u,v,direction in zip((a,b),(b,a),s.l.options[e][k,:2].tolist()):
++            j=tip[u,v];q[j]=s.l.tips[direction]
++            matches[v,u]=(j,e,k)
++            dummy_rows.append(dict(id=j,owner=int(s.f[u]),anchor=u,mate=v,direction=direction,edge=e,active=bool(mask[j])))
++    assert len(tip)==len(dummy_rows)==2*len(sel)
++    # Virtual nodes use true *local template* coordinates, with native atom mass and mask conventions.
++    loc=Chem.Mol(frag)
++    for j,p in enumerate(q.tolist()):loc.GetConformer().SetAtomPosition(j,p)
++    virt=fr.get_all_virtual_nodes_per_fragment(loc,pieces,atom_mask=mask)
++    tri=fr.get_triangle_equality_mapping(frag,fr.get_torsional_neighbors(pairs))
++    kw=dict(anchors=torch.tensor(anchors,dtype=torch.long),dummies=torch.tensor(dummies,dtype=torch.long),
++         frag_atom_idx=torch.tensor(np.concatenate(pieces),dtype=torch.long),
++         frag_counter=torch.repeat_interleave(torch.arange(len(pieces)),torch.tensor(list(map(len,pieces)))),
++         virtual_nodes=virt,triangulation_indexes=[tri],mask=torch.from_numpy(mask))
++    lg=get_global_ligand_graph(frag,**kw)
++    lg['pos'][:len(q)]=q
++    g=Data(**get_global_interaction_graph(s.pk.graph,lg))
++    f=lg['frag_idx_map'];x=lg['pos'];assert torch.equal(f[:m],s.f)
++    valid=lg['mask']&(lg['node_entity']!=NID('ligand_virtual'))
++    mass=torch.bincount(f[valid],minlength=s.n)
++    delta=torch.zeros(s.n,3).index_add_(0,f[valid],x[valid])/mass[:,None]/SCALE
++    # Predict per-edge targets in precisely the traversal used by the native builder.
++    targets=[];order=[];kind=[]
++    def add(a,b,name,length):
++        order.extend([(a,b),(b,a)]);kind.extend([EID(name)]*2);targets.extend([float(length)]*2)
++    for src,ms in tri.items():
++        for mapping in ms:
++            u=mapping['neighbor'];dummy,e,k=matches[src,u]
++            for v in mapping['linked_atoms']:
++                assert f[v]==f[u]
++                add(src,v,names[2],norm(x[dummy]-x[v]))
++            add(src,u,names[0],s.target[s.off[e]+k])
++            add(src,dummy,names[1],0.)
++    hits=torch.isin(lg['edge_entity'],boundary)
++    assert lg['edge_index'][:,hits].T.tolist()==[list(t) for t in order]
++    assert lg['edge_entity'][hits].tolist()==kind
++    ends=torch.tensor(order,dtype=torch.long).reshape(-1,2)
++    keep=lg['mask'][ends].all(1)
++    ends=ends[keep];types=torch.tensor(kind,dtype=torch.long)[keep]
++    target=torch.tensor(targets,dtype=torch.float32)[keep]/SCALE
++    stats={name:int((types==EID(name)).sum()) for name in names}
++    stats.update(dummy=len(dummy_rows),dummy_active=sum(v['active'] for v in dummy_rows),
++        virtual=int((lg['node_entity']==NID('ligand_virtual')).sum()),anchor=int((lg['node_entity']==NID('ligand_anchor')).sum()),
++        mass=mass.tolist(),nodes=len(g.x),global_edges=len(g.edge_entity),condition_hash=graph_id(sel))
++    assert not sel or stats[names[0]]>0
++    return SimpleNamespace(g=g,q=x,f=f,delta=delta,mass=mass,sel=sel,ends=ends,types=types,target=target,stats=stats,
++                           dummy=dummy_rows,valid=valid,m=m,offset=len(s.pk.xyz))
++
++def snapshot(h,T,R,full=False):
++    x=rigid(h.q,h.f,T,R)
++    r=norm(x[h.ends[:,0]]-x[h.ends[:,1]])
++    gap=(r-h.target*SCALE).abs()
++    info={}
++    for name,label in zip(names,['bond','dummy','tri']):
++        v=gap[h.types==EID(name)]
++        info[label+'_mae_A']=float(v.mean()) if len(v) else None
++    if full:
++        info.update(real_A=x[:h.m].tolist(),dummy_A=x[h.m:h.m+len(h.dummy)].tolist(),dummy_map=h.dummy,
++             edges=h.ends.tolist(),edge_types=h.types.tolist(),target_A=(h.target*SCALE).tolist(),
++             current_A=r.tolist(),deviation_A=gap.tolist(),T_A=(T*SCALE).tolist(),R=R.tolist())
++    return info
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/postprocess.py b/2026-12/14/native_condition_joint_retest/scripts/postprocess.py
+new file mode 100644
+index 0000000..be278a2
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/postprocess.py
+@@ -0,0 +1,136 @@
++"""Evaluation-side processing and dedicated truth endpoint provider for ORACLE_NATIVE."""
++from trajectory import *
++import assess
++def oracle(i):
++    s=sample(i);keys,truth=assess.reference(i)
++    assert tuple(keys)==s.keys
++    return select(s,oracle_pairs=truth)
++def clean(obj):
++    if isinstance(obj,dict):return {str(k):clean(v) for k,v in obj.items()}
++    if isinstance(obj,list):return [clean(x) for x in obj]
++    if torch.is_tensor(obj):return obj.tolist()
++    if isinstance(obj,np.generic):return obj.item()
++    return obj
++def store_json(path,obj):
++    tmp=path.with_suffix('.json.tmp');save(tmp,clean(obj));tmp.replace(path)
++def init_post():setup(net=False)
++def header(i,seed,arm):
++    r=rows[i];return dict(split=r['split'],id=i,seed=seed,arm=arm,N=int(r['N']),Nbin=r['Nbin'],parent=r['parent'],seen=int(r['seen']),mono=int(r['mono']),low_rank=int(r['low_rank']),
++       status='unfinished',success=0,error='',readout='condition_only' if arm=='ORACLE_NATIVE' else 'terminal_D')
++def avg(a,k):
++    vals=[v[k] for v in a if v.get(k) is not None]
++    return float(np.mean(vals)) if vals else None
++def change(old,new):
++    x=set(new)-set(old);y=set(old)-set(new);z=set(old)&set(new)
++    return dict(added=len(x),removed=len(y),replaced=min(len(x),len(y)),
++                swaps=sum(old[e]!=new[e] for e in z),jaccard=len(z)/len(set(new)|set(old)) if new or old else 1.)
++def evaluate_one(r):
++    tic=time.perf_counter();i=r['i'];v=header(i,r['seed'],r['arm'])
++    v.update(initial_sha=r['init'],first_sha=r['first'],NFE=r['nfe'],head_calls=r['heads'],connector_backbone=r['connector_nfe'],
++             noise_sha=hashlib.sha256(str(r['noise']).encode()).hexdigest(),sampling_s=r['clock'])
++    trace=[]
++    try:
++        if r['error']:
++            v.update(status=r['status'],error=r['error']);return v,trace
++        v['status']='evaluation_error'
++        s=sample(i);truth=assess.reference(i)[1]
++        pred=r['arm']!='ORACLE_NATIVE';last=r['last']
++        pos={e for e,p in enumerate(s.atoms.tolist()) if tuple(p) in truth}
++        v.update(candidate_pairs=len(s.atoms),support_components=components(s,range(len(s.atoms))),
++                 truth_n=len(truth),supported=len(pos),terminal_sha=hash_t(r['T'],r['R']),last=json.dumps(last))
++        def add_eval(event,sel,score=None,ztop=None):
++            event.update(tp=len(pos&sel.keys()),fp=len(sel.keys()-pos),missing=len(truth)-len(pos&sel.keys()))
++            if score is not None:
++                event.update(above_half=int((score>=0).sum()),true_positive_threshold=sum(float(score[e])>=0 for e in pos),
++                    true_score=float(score[sorted(pos)].mean()) if pos else None,
++                    highest_template_on_true=float(ztop[sorted(pos)].mean()) if pos else None,
++                    truth_prob=float(score[sorted(pos)].sigmoid().mean()) if pos else None,
++                    truth_max_template_logits={e:float(ztop[e]) for e in pos},
++                    selected_pair_logits={e:float(score[e]) for e in sel})
++        prev=None;corr=lost=newwrong=fixedwrong=0
++        switched=[]
++        for raw in r['trace']:
++            a=raw.copy();sel=a['selected']
++            b=a.pop('condition').copy()
++            b['condition_count']=b.pop('selected')
++            logits=b.pop('pair_logit',None);ztop=b.pop('template_top',None)
++            a.update(b);a.update(id=i,arm=r['arm'],seed=r['seed'],split=v['split'])
++            if pred:
++                add_eval(a,sel,logits,ztop)
++                if a['refreshed'] and prev is not None:
++                    ch=change(prev,sel);switched.append(ch);a.update(ch)
++                    plus=sel.keys()-prev.keys();minus=prev.keys()-sel.keys()
++                    corr+=len(plus&pos);lost+=len(minus&pos)
++                    newwrong+=len(plus-pos);fixedwrong+=len(minus-pos)
++                prev=sel
++            trace.append(a)
++        v['status']='decode_error'
++        if pred:
++            t=time.perf_counter();sel,limited,passed=assess.final(s,r['logits'])
++            v.update(decode_s=time.perf_counter()-t,limited=limited,threshold_pass=passed)
++        else:sel=last;v['decode_s']=0.
++        v['status']='geometry_error'
++        obs=pose(s,r['T'],r['R'],17)
++        q=assess.quality(s,r['T'],r['R'],sel,obs)
++        q0=assess.quality(s,r['T'],r['R'],last,obs)
++        v.update({f'last_{k}':val for k,val in q0.items()})
++        v.update(q);v.update(output=json.dumps(sel),output_n=len(sel),last_n=len(last),graph_changed=int(set(sel)!=set(last)),
++            assignment_changed=int(sel!=last),all_atoms=int(len(s.f)==s.mol.GetNumAtoms()),
++            final_bad='|'.join(k for k in ['valid','connected','geometry','collision_ok','region_ok'] if not q[k]))
++        v.update({'readout_'+k:x for k,x in change(last,sel).items()})
++        v['status']='evaluation_error'
++        if pred:
++            v.update(assess.compare(s,sel,q))
++            v.update({'last_'+k:value for k,value in assess.compare(s,last,q0).items()})
++        else:
++            v.update(oracle_complete=int(len(last)==len(truth)),unrepresented=len(truth)-len(last))
++        startv,endv=trace[0],trace[-1]
++        for a in ['dummy','dummy_active','virtual','anchor',*names,'translation_A','rotation_rad','bond_mae_A','dummy_mae_A','tri_mae_A']:
++            v['mean_'+a]=avg(trace,a)
++        for a in ['bond_mae_A','dummy_mae_A','tri_mae_A']:
++            delta=[z['post_same_edges'][a]-z[a] for z in trace if z[a] is not None]
++            v['same_'+a+'_change']=float(np.mean(delta)) if delta else None
++            v['same_'+a+'_steps']=len(delta)
++        v.update(first_n=startv['condition_count'],first_connected=int(startv['components']==1),
++            first_status=startv['status'],last_status=endv['status'],
++            connected_steps=sum(z['components']==1 for z in trace),
++            empty_steps=sum(z['condition_count']==0 for z in trace),
++            partial_steps=sum(z['status']=='partial' for z in trace),
++            masked_steps=sum(z['dummy_active']<z['dummy'] for z in trace),
++            incompatible_steps=sum('incompatible' in z['rejections'] for z in trace),
++            budget_steps=sum('budget' in z['rejections'] for z in trace),
++            actual_refreshes=sum(z['refreshed'] for z in trace),
++            weak_steps=sum(z['weak_edges']>0 for z in trace))
++        if pred:
++            v.update(added_true=corr,lost_true=lost,added_wrong=newwrong,removed_wrong=fixedwrong,
++                stability=avg(switched,'jaccard'),first_tp=startv['tp'],last_condition_tp=endv['tp'],
++                first_truth_prob=startv['truth_prob'],last_condition_truth_prob=endv['truth_prob'],
++                wrong_survived=len((set(trace[0]['selected'])&set(last))-pos),
++                first_template_logit=startv['highest_template_on_true'],last_template_logit=endv['highest_template_on_true'])
++            for k in ('added','removed','replaced','swaps'):v[k]=sum(z[k] for z in switched)
++        ev=dict(id=i,seed=r['seed'],arm=r['arm'],split=v['split'],k=17,readout=v['readout'],selected=sel,
++                before=last,geometry=q,geometry_last=q0)
++        if pred:
++            z=r['logits']['z'];top=torch.tensor([x.max() for x in z.split(s.count)]) if len(z) else z
++            add_eval(ev,sel,r['logits']['diff'],top)
++            v.update(terminal_truth_prob=ev['truth_prob'],terminal_template_logit=ev['highest_template_on_true'])
++            ev['selected_templates']={e:float(z[int(s.off[e])+k]) for e,k in sel.items()}
++        trace.append(ev);v['status']='ok'
++    except Exception:
++        v.update(success=0,error=traceback.format_exc())
++    finally:v['total_s']=r['clock']+time.perf_counter()-tic
++    return v,trace
++
++def post(paths):
++    fp,jp=paths
++    raw=load(fp)
++    data=[];events=[]
++    for r in raw:
++        v,tr=evaluate_one(r);data.append(v);events.extend(tr)
++    if all(v['status']=='ok' for v in data):
++        assert len({v['initial_sha'] for v in data})==len({v['noise_sha'] for v in data})==1
++        assert data[1]['first_sha']==data[2]['first_sha']
++        assert all(v['NFE']==17 for v in data)
++        assert raw[1]['trace'][2]['state']==raw[2]['trace'][2]['state']
++    store_json(jp,dict(results=data,trace=events))
++    return [(v['status'],v['error'][-300:]) for v in data if v['status']!='ok']
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/report.py b/2026-12/14/native_condition_joint_retest/scripts/report.py
+new file mode 100644
+index 0000000..f046440
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/report.py
+@@ -0,0 +1,343 @@
++"""Reconstruct the complete denominator, paired uncertainty, trajectories and timing."""
++from postprocess import *
++from datetime import datetime,timezone,timedelta
++from pathlib import Path
++import statistics
++A,F,D=cfg['arms']
++def db(path):
++    with open(path,newline='') as f:return list(csv.DictReader(f))
++def num(a,k):return sum((r.get(k) or 0) for r in a)
++def div(a,b):return a/b if b else None
++def resample(g,vals):
++    q=defaultdict(list)
++    for r,v in zip(g,vals):q[r['parent']].append(v)
++    a=[q[k] for k in sorted(q)];n=len(a)
++    if n<2:return None,None
++    idx=np.random.default_rng(81271).integers(n,size=(10000,n))
++    arr=np.array([sum(z) for z in a])[idx].sum(1)/np.array(list(map(len,a)))[idx].sum(1)
++    return list(map(float,np.percentile(arr,[2.5,97.5])))
++def pctl(g,k,p):
++    a=[r[k] for r in g if r.get(k) is not None]
++    return float(np.percentile(a,p)) if a else None
++def common(g,axis,label):
++    return dict(split=g[0]['split'],stratum=axis,value=label,n=len(g),ids=len({r['id'] for r in g}),parents=len({r['parent'] for r in g}))
++def summarize(g,axis,label):
++    arm=g[0]['arm'];n=len(g)
++    ok=[r for r in g if r['status']=='ok']
++    v=common(g,axis,label)
++    v.update(arm=arm,readout=g[0]['readout'],completed=len(ok),errors=n-len(ok),successes=num(g,'success'),rate=num(g,'success')/n)
++    v['lo95'],v['hi95']=resample(g,[r['success'] for r in g])
++    for k in ['valid','connected','all_atoms','geometry','rigid','collision_ok','region_ok','last_success','last_valid','last_connected',
++              'last_geometry','last_collision_ok','last_region_ok','graph_changed','assignment_changed','first_connected']:
++        v[k]=num(ok,k)
++    for k in ['nonbond_clashes','pocket_clashes','short','long','bad_length','bad_direction','empty_steps','partial_steps',
++              'incompatible_steps','budget_steps','weak_steps','masked_steps']:
++        v['any_'+k]=sum(r[k]>0 for r in ok)
++    v['no_output_edges']=sum(r['output_n']==0 for r in ok)
++    v['connected_geometry']=sum(r['connected'] and r['geometry'] for r in ok)
++    v['connected_geometry_no_clash']=sum(r['connected'] and r['geometry'] and r['collision_ok'] for r in ok)
++    v['disconnected_support']=sum(r['support_components']>1 for r in ok)
++    v['no_start']=sum(r['first_n']==0 for r in ok)
++    v['no_last']=sum(r['last_n']==0 for r in ok)
++    v['all_empty']=sum(r['empty_steps']==17 for r in ok)
++    v['empty_after_start']=sum(r['first_n']>0 and not r['last_n'] for r in ok)
++    v['one_or_more_changes']=sum(bool(r.get('added') or r.get('removed') or r.get('swaps')) for r in ok)
++    v['condition_connected_steps']=num(ok,'connected_steps')
++    v['condition_empty_steps']=num(ok,'empty_steps')
++    v['condition_partial_steps']=num(ok,'partial_steps')
++    v['docking_NFE']=num(g,'NFE');v['connector_calls']=num(g,'head_calls')
++    v['total_NFE']=v['docking_NFE']+num(g,'connector_backbone')
++    for key in ['chem_template_support','full_joint_reference','truth_n','supported']:
++        v['planned_'+key]=num(g,key)
++    for phase in ['initial','motion_last','output']:
++        denom=num(ok,phase+'_template_evaluable')
++        hits=num(ok,phase+'_template_hits')
++        v[phase+'_template_evaluable']=denom
++        v[phase+'_template_hits']=hits
++        v[phase+'_template_accuracy']=div(hits,denom)
++    for k in ['condition_error','inference_error','geometry_error','decode_error','unfinished']:
++        v[k]=sum(r['status']==k for r in g)
++    for k in ['first_n','last_n','output_n','mean_dummy','mean_dummy_active','mean_virtual','mean_anchor',*['mean_'+s for s in names],
++        'mean_translation_A','mean_rotation_rad','same_bond_mae_A_change','same_dummy_mae_A_change','same_tri_mae_A_change',
++        'start_dummy_A','first_after2_dummy_A','first_at_end_dummy_A','first_at_end_bond_A','start_bond_A','start_tri_A','first_at_end_tri_A',
++        'last_pred_MAE','pred_MAE','region_max_A','final_radius_A','sampling_s','total_s','decode_s','stability']:
++        v[k+'_avg']=avg(ok,k)
++    for k in ['decode_s','total_s']:
++        for p in [50,95]:v[k+'_p'+str(p)]=pctl(ok,k,p)
++    if arm==A:
++        v['oracle_complete']=num(ok,'oracle_complete')
++        v['oracle_endpoint_deficit']=num(ok,'unrepresented')
++    else:
++        for k in ['truth','supported','pred','tp','fp','fn','correct_type','exact_index','exact_sym','novel_valid_connected',
++                'novel_success','reference_success','last_pred','last_tp','last_fp','last_fn','last_exact_sym',
++                'added','removed','replaced','swaps','added_true','lost_true','added_wrong','removed_wrong','wrong_survived',
++                'first_tp','last_condition_tp','first_n','last_n','second_tp','second_n','readout_added','readout_removed','readout_swaps']:
++            v[k]=num(ok,k)
++        for k in ['first_truth_prob','second_truth_prob','last_condition_truth_prob','terminal_truth_prob','first_template_logit',
++                  'last_template_logit','terminal_template_logit']:
++            v[k+'_avg']=avg(ok,k)
++        v.update(precision=div(v['tp'],v['pred']),recall=div(v['tp'],v['truth']),F1=div(2*v['tp'],v['pred']+v['truth']),
++            type_acc=div(v['correct_type'],v['tp']),last_F1=div(2*v['last_tp'],v['last_pred']+v['truth']),
++            first_F1=div(2*v['first_tp'],v['first_n']+v['truth']),candidate_recall=div(v['supported'],v['truth']))
++        if arm==D:v['second_F1']=div(2*v['second_tp'],v['second_n']+v['truth'])
++        v['planned_truth']=num(g,'truth_n')
++        v['planned_supported']=num(g,'supported')
++        v['planned_fn']=v['planned_truth']-v['tp']
++        v['recall_including_failures']=div(v['tp'],v['planned_truth'])
++        v['F1_including_failures']=div(2*v['tp'],v['planned_truth']+v['pred'])
++    return v
++def paired(a,b,x,y):
++    key=lambda r:(r['id'],r['seed'])
++    a=sorted(a,key=key);b=sorted(b,key=key)
++    assert list(map(key,a))==list(map(key,b))
++    v=common(a,x,y);n=len(a)
++    delta=[100*(l['success']-r['success']) for l,r in zip(a,b)]
++    v.update(arm='DYNAMIC-FIXED',dynamic_n=num(a,'success'),fixed_n=num(b,'success'),win=delta.count(100),loss=delta.count(-100),tie=delta.count(0),delta_pp=float(np.mean(delta)))
++    v['lo95_pp'],v['hi95_pp']=resample(a,delta)
++    for k in ['connected','geometry','collision_ok','region_ok','last_success','exact_sym','novel_success']:
++        v['delta_'+k+'_pp']=100*(num(a,k)-num(b,k))/n
++    v['same_terminal']=sum(l.get('terminal_sha')==r.get('terminal_sha') for l,r in zip(a,b) if l['status']==r['status']=='ok')
++    v['both_ok']=sum(l['status']==r['status']=='ok' for l,r in zip(a,b))
++    v['both_pass']=sum(l['success'] and r['success'] for l,r in zip(a,b))
++    v['both_fail']=v['tie']-v['both_pass']
++    return v
++def aggregate(allr):
++    for split in ('DEV','MAIN'):
++        g=[r for r in allr if r['split']==split]
++        groups=defaultdict(list)
++        for v in g:
++            groups['all','all'].append(v)
++            if v['N']==1:
++                groups['single','N=1'].append(v);continue
++            groups['multi','N>=2'].append(v)
++            for k in ('Nbin','seed','seen','low_rank','mono','N'):
++                groups[k,str(v[k])].append(v)
++        for (x,y),u in sorted(groups.items()):
++            by={arm:[v for v in u if v['arm']==arm] for arm in cfg['arms']}
++            for arm in cfg['arms']:yield summarize(by[arm],x,y)
++            yield paired(by[D],by[F],x,y)
++        for flag in (0,1):
++            g0=[r for r in g if r['arm']==A and r['N']>1 and r.get('oracle_complete')==flag]
++            if g0:yield summarize(g0,'oracle_complete',str(flag))
++def enrich(s,r,raw,events):
++    # Evaluate the ORIGINAL endpoint and dummy IDs throughout, even if D later removed them.
++    first=raw['frames'][0];t0=raw['trace'][0]['selected']
++    assert first['graph']==t0
++    end=raw['frames'][-1]
++    assert end['graph']==raw['last']
++    assert len(raw['trace'])==17 and len(events)==18
++    assert all(a['position_reset_A']==0. for a in events[:-1])
++    h=build(s,t0)
++    def measure(frame):
++        return snapshot(h,torch.tensor(frame['T_A'])/SCALE,torch.tensor(frame['R']))
++    for label,frame in [('start',first),('first_after2',raw['frames'][1]),('first_at_end',end)]:
++        for kind,val in measure(frame).items():r[label+'_'+kind.replace('_mae','')]=val
++    r['final_radius_A']=float(norm(raw['T']*SCALE-s.center).mean())
++    r['region_max_A']=r['max_radius_A']
++    if r['arm']==D:
++        r['second_tp']=events[2]['tp'];r['second_n']=events[2]['condition_count'];r['second_truth_prob']=events[2]['truth_prob']
++    if r['arm']!=A:
++        assert r['head_calls']==((2 if r['arm']==F else 10) if len(s.atoms) else 0)
++    if r['arm']!=D:assert len({a['condition_hash'] for a in events[:-1]})==1
++    assert all(q['dummy']==2*len(q['selected']) for q in events[:-1])
++    assert r['success']==int(all(r[k] for k in ['valid','connected','geometry','collision_ok','region_ok','all_atoms']))
++def interrupted(s,item,rec):
++    # Restore only observations that really ran. Do not impute a k=17 output.
++    truth=assess.reference(s.i)[1]
++    pos={j for j,a in enumerate(s.atoms.tolist()) if tuple(a) in truth}
++    item.update(truth_n=len(truth),supported=len(pos),candidate_pairs=len(s.atoms),
++                support_components=components(s,range(len(s.atoms))),failure_step=item.get('NFE'),
++                error_type=item['error'].strip().splitlines()[-1] if item.get('error') else item['status'])
++    key={k:item[k] for k in ['id','split','seed','arm']}
++    events=[]
++    for v in rec.get('trace',[]):
++        a=v.copy()
++        b=a.pop('condition').copy()
++        b['condition_count']=b.pop('selected')
++        logits=b.pop('pair_logit',None);tops=b.pop('template_top',None)
++        a.update(b,**key)
++        if item['arm']!=A:
++            sel=a['selected']
++            a.update(tp=len(pos&sel.keys()),fp=len(sel.keys()-pos),missing=len(truth)-len(pos&sel.keys()))
++            if logits is not None:
++                a.update(truth_prob=float(logits[sorted(pos)].sigmoid().mean()) if pos else None,
++                         true_score=float(logits[sorted(pos)].mean()) if pos else None,
++                         highest_template_on_true=float(tops[sorted(pos)].mean()) if pos else None,
++                         truth_max_template_logits={e:float(tops[e]) for e in pos},
++                         selected_pair_logits={e:float(logits[e]) for e in sel})
++        events.append(clean(a))
++    events.append(dict(**key,k=item.get('NFE'),status=item['status'],error=item['error_type'],aborted=True))
++    return events
++def collect(preview=False):
++    g=[];traces=[];checks=0
++    for i,meta in rows.items():
++        s=sample(i)
++        # Offline chemical domains only. No test conformer or template labels enter the sampler.
++        z=load(assess.audit/'layouts'/f'{i}.pt')
++        assert z['keys']==list(s.keys) and torch.equal(z['pairs'],s.l.pairs)
++        assert len(z['options'])==len(s.l.options) and all(torch.equal(x,y) for x,y in zip(z['options'],s.l.options))
++        domains={int(e):set(opts) for e,opts in z['domains'].items()}
++        full=int(z['witness'] is not None and len(z['links'])==len(domains))
++        for seed in cfg['seeds']:
++            fp,jp=paths_for(out/'shards',(i,seed))
++            if not jp.exists():
++                g.extend([header(i,seed,arm) for arm in cfg['arms']]);continue
++            obj=read(jp);data=obj['results']
++            assert len(data)==3 and [q['arm'] for q in data]==cfg['arms']
++            raw=load(fp) if fp.exists() else [{},{},{}]
++            for item,rec in zip(data,raw):
++                if item['status']!='ok':
++                    obj['trace'].extend(interrupted(s,item,rec))
++                    continue
++                evt=[v for v in obj['trace'] if v['arm']==item['arm']]
++                enrich(s,item,rec,evt)
++            for item in data:
++                item.update(chem_template_support=len(domains),full_joint_reference=full)
++                evt=[v for v in obj['trace'] if v['arm']==item['arm'] and not v.get('aborted')]
++                for event in evt:
++                    selected=assess.signature(event['selected'])
++                    event['template_evaluable']=len(selected.keys()&domains.keys())
++                    event['template_hits']=sum(j in domains[e] for e,j in selected.items() if e in domains)
++                if item['status']=='ok':
++                    for phase,j in [('initial',0),('motion_last',16),('output',17)]:
++                        for field in ['template_evaluable','template_hits']:
++                            item[phase+'_'+field]=evt[j][field]
++            if all(rec for rec in raw):
++                assert len({r['initial_sha'] for r in data})==1
++                assert data[1]['first_sha']==data[2]['first_sha']
++                for rec in raw:
++                    assert rec['noise']==[rng(i,seed,k,'reverse') for k in range(rec['nfe'])]
++                if min(len(r['trace']) for r in raw[1:])>2:
++                    assert raw[1]['trace'][2]['state']==raw[2]['trace'][2]['state']
++            if all(r['status']=='ok' for r in data):
++                for k in ('initial_sha','noise_sha'):
++                    assert len({v[k] for v in data})==1
++                assert data[1]['first_sha']==data[2]['first_sha']
++                assert raw[1]['trace'][2]['state']==raw[2]['trace'][2]['state']
++                checks+=1
++            g.extend(data);traces.extend(obj['trace'])
++    assert len(g)==666
++    expected={(r['split'],int(r['id']),int(r['seed']),r['arm']) for r in db(out/'TASKS.csv')}
++    assert {(r['split'],r['id'],r['seed'],r['arm']) for r in g}==expected
++    results=list(aggregate(g))
++    target=out/'tmp' if preview else out
++    csvout(target/'PER_TRAJECTORY_RESULTS.csv',g)
++    csvout(target/'SUMMARY.csv',results)
++    with open(target/'CONDITION_TRACE.jsonl','w') as f:
++        for v in traces:f.write(json.dumps(v,allow_nan=False,separators=(',',':'))+'\n')
++    print('pair checks',checks,'events',len(traces),Counter(v['status'] for v in g))
++    return g,results
++
++def examples(g):
++    cases=defaultdict(dict)
++    for v in g:
++        if v['split']=='MAIN' and v['N']>1:cases[v['id'],v['seed']][v['arm']]=v
++    index={}
++    for pair,label in [((1,0),'dynamic_win'),((0,1),'dynamic_loss'),((0,0),'both_failed'),((1,1),'both_succeeded')]:
++        job=next((j for j,v in sorted(cases.items()) if all(x['status']=='ok' for x in v.values()) and (v[D]['success'],v[F]['success'])==pair),None)
++        if not job:index[label]=None;continue
++        name=label+'_'+key(job);index[label]=name
++        dest=out/'examples'/name;dest.mkdir(exist_ok=True)
++        s=sample(job[0]);raw=load(paths_for(out/'shards',job)[0])
++        atoms=[a.GetSymbol() for a in s.mol.GetAtoms()]
++        bonds=[(b.GetBeginAtomIdx(),b.GetEndAtomIdx()) for b in s.mol.GetBonds()]
++        data=dict(id=job[0],seed=job[1],atoms=atoms,frag=s.f.tolist(),inside=bonds,pocket_A=s.p.tolist(),arms={})
++        with Chem.SDWriter(str(dest/'terminal.sdf')) as writer:
++            writer.SetKekulize(False)
++            for v in raw:
++                namearm=v['arm'];result=cases[job][namearm]
++                sel=assess.signature(json.loads(result['output']))
++                x=pose(s,v['T'],v['R'],17).core_pos
++                frms=v['frames']
++                for a in frms:a['title']='k='+str(a['k']) if a['k']<17 else '终态 · 最后条件'
++                hh=build(s,sel)
++                frms.append(dict(k=17,title='终态 · '+('条件复核' if namearm==A else '共同读出'),graph=sel,**snapshot(hh,v['T'],v['R'],True)))
++                data['arms'][namearm]=dict(frames=frms,success=result['success'],reason=result['final_bad'])
++                for tag,graph in [('last',v['last']),('output',sel)]:
++                    if namearm==A and tag=='output':continue
++                    mol=assess.compose(s,graph,x)
++                    mol.SetProp('_Name',f'{job[0]}_{job[1]}_{namearm}_{tag}')
++                    mol.SetProp('arm',namearm);mol.SetProp('graph',tag)
++                    mol.SetProp('fragments',json.dumps(s.f.tolist()))
++                    mol.SetProp('joint_pass',str(result['last_success' if tag=='last' else 'success']))
++                    writer.write(mol)
++        store_json(dest/'trajectory.json',data)
++        html=(out/'scripts'/'viewer.html').read_text().replace('/*DATA*/',json.dumps(clean(data),ensure_ascii=False,allow_nan=False))
++        (dest/'view.html').write_text(html)
++    save(out/'examples'/'index.json',index)
++    return index
++
++def performance():
++    b=read(out/'BENCHMARK.json');win=b['selected'];base=b['trials'][0]
++    stages=[read(p) for p in sorted((out/'logs').glob('*.json')) if p.name.startswith(('MAIN_','DEV_'))]
++    rows1=[]
++    for job in b['trials']+stages:
++        rows1.append(f"| {job['tag']} | {job['workers']} | {job['batch']} | {job['group']} | {job['count']} | {job['seconds']:.2f} | {job['per_minute']:.2f} | {job['peak_device_MiB']} | {job['errors']} / {job['oom']} |")
++    total=sum(r['seconds'] for r in stages)
++    totalcount=sum(r['count'] for r in stages)
++    details=read(out/'ENVIRONMENT.json')
++    msg=f"""# GPU 运行与并行基准
++
++本轮新入口通过独立执行审批。物理 7，UUID 为 `{details['allocation']['uuid']}`，进程逻辑设备 cuda:0。NVIDIA A100-SXM4-80GB，81920 MiB，MIG 关闭。单独探针中记录的 492 MiB 为探针进程。另见 checks/gpu_during_main.csv 中正式运行时的 4 个计算进程与父进程。INTERFACE_CHECK.json 确认两个网络、条件输入和刚体积分在 cuda:0 上的前向与刷新闭环。CPU 亲和集合含 {len(details['allocation']['affinity'])} 个逻辑核，不保证独占。
++
++| 阶段 | GPU 进程 | 图批上限 | 每项配对包 | 轨迹 | 秒 | 轨迹/分钟 | 设备峰值 MiB | 错误 / OOM |
++|---|---:|---:|---:|---:|---:|---:|---:|---:|
++{chr(10).join(rows1)}
++
++最快观测配置为 {win['workers']} 个常驻 GPU 进程，图批上限 {win['batch']}。相同 12 条完整轨迹比单进程单图节省 {base['seconds']-win['seconds']:.2f} 秒，降幅 {100*(1-win['seconds']/base['seconds']):.1f}%，吞吐为 {base['seconds']/win['seconds']:.2f} 倍。四进程和双进程相差很小，单次短测不足以证明在所有负载上稳定领先。正式采样与评价 {totalcount} 条，阶段用时合计 {total/60:.2f} 分钟，折合 {60*totalcount/total:.2f} 条/分钟。正式阶段实际位姿骨干前向图数 {sum(r['physical_docking'] for r in stages)}，连接视图骨干前向图数 {sum(r['physical_connector'] for r in stages)}。同状态复用按每图计，和逻辑 NFE 分开。未另跑完整单进程基线，不外推整轮节时。
++
++每个基准配置先预热，统一用开发 ID 43、2、1、81，种子 14317，三组均执行 17 步和完整评价。基准 48 条只计时，不混入开发和主分析。表内时间从任务入队到评价落盘，包括构图、CPU/GPU 传输、推断、终态解码、化学检查及结果分片，不含模型冷启动、接口验收及离线汇总。显存取 torch.cuda.mem_get_info 定期采样的全卡占用峰值，短暂峰值可能漏记。每进程另按卡内存余量限制缓存分配，监测 15% 底线，OOM 时先缩批重试。
++
++进程使用 spawn，模型常驻，GPU 计算进程在 CPU 上完成本批 RDKit 条件构造、模板选择、惯性计算和动态图组批，原生 GNN、力矩投影、得分换算与 reverse 在 GPU 上执行。共享 4 个单线程 CPU 后处理进程承担末态解码、RDKit、指标和 JSON 分片。任务队列先按预计节点、边、候选数排序，位姿前向按实际展开图节点和边再次分桶，上限 3600 节点和 30000 静态边。位姿步骤严格串行。每条轨迹记录逻辑骨干 NFE、头调用和分摊同批前向用时。sampling_s 不计排队、模型加载、初始化和逐步日志整理，total_s 加入 CPU 解码及评价，共用前向在各参与轨迹中记账。因此不可将单轨迹秒数相加当作墙钟。FP32、确定性算法、无 TF32 或 BF16，无 torch.compile。
++"""
++    cmp=read(out/'checks/benchmark_differences_vs_1x1.json')[win['tag']]
++    msg+=f"""
++## 数值一致性与运行分母
++
++短测中的 12 条轨迹以 1×1 作对照，所选配置的初态、随机流、首次条件哈希分别有 {cmp['initial_sha']}、{cmp['noise_sha']}、{cmp['first_sha']} 条不同。终态位姿的逐字节哈希有 {cmp['terminal_sha']} 条不同，最后条件分配、读出分配及联合成败分别有 {cmp['last']}、{cmp['output']}、{cmp['success']} 条不同。确定性设置不保证不同批量下浮点归约的逐位一致。正式运行在统一配置下完成，不能把很小的组间差距当成稳健收益。详细差异见 checks/benchmark_differences_vs_1x1.json。
++
++正式阶段表内的轨迹表示提交的计划条数，含中途构图失败。到达完整终态的数量按结果表 status=ok 统计。errors 与 GPU OOM 单列，构图失败也占用墙钟。四进程短测一次只排入 4 个配对包，每个队列项一个包。正式阶段每项两个包。短测与正式吞吐不可直接换算。
++"""
++    (out/'PERFORMANCE.md').write_text(msg)
++def verify():
++    assert read(out/'INTERFACE_CHECK.json')['passed']
++    for f,h in read(out/'RUNTIME_LOCK.json').items():assert sha(out/('scripts/'+f if f!='run.sh' else f))==h
++    for p,v in read(out/'ASSETS.json')['assets'].items():assert sha(p)==v
++    for i,r in rows.items():
++        assert sha(archive/'inputs'/f'{i}.pt')==r['input_sha'] and sha(assess.audit/'layouts'/f'{i}.pt')==r['eval_sha']
++    g=db(out/'PER_TRAJECTORY_RESULTS.csv')
++    expected=db(out/'TASKS.csv')
++    def ident(r):return (r['id'],r['arm'],r['seed'],r['split'])
++    assert Counter(map(ident,g))==Counter(map(ident,expected)) and len(g)==666
++    trace=Counter()
++    for line in open(out/'CONDITION_TRACE.jsonl'):
++        ev=json.loads(line);trace[ev['id'],ev['seed'],ev['arm']]+=1
++    for v in g:
++        count=trace[int(v['id']),int(v['seed']),v['arm']]
++        if v['status']=='ok':assert count==18
++        if v['status']=='condition_error':assert count==int(v['NFE'])+1
++    for item in db(out/'SUMMARY.csv'):
++        if item['arm']=='DYNAMIC-FIXED' or item['stratum']!='multi':continue
++        sub=[v for v in g if v['arm']==item['arm'] and v['split']==item['split'] and int(v['N'])>1]
++        assert len(sub)==int(item['n'])
++        for k in ['success','valid','connected','collision_ok','geometry','region_ok','last_success']:
++            assert sum(int(v[k] or 0) for v in sub)==int(item['successes' if k=='success' else k])
++    for p in (out/'examples').glob('*/trajectory.json'):
++        a=read(p);mols=list(Chem.SDMolSupplier(str(p.with_name('terminal.sdf')),sanitize=False,removeHs=False))
++        assert len(mols)==5
++        for m in mols:
++            arm=m.GetProp('arm');assert m.GetNumAtoms()==len(a['atoms'])
++            f=a['arms'][arm]['frames']
++            assert f[-1]['real_A']==f[-2]['real_A']
++            assert np.abs(m.GetConformer().GetPositions()-f[-1]['real_A']).max()<.0001
++    from verify import checks
++    checks(out)
++    print('PASS',len(g),len(trace),sum(trace.values()),len(list((out/'examples').glob('*/view.html'))))
++if __name__=='__main__':
++    setup(net=False)
++    if sys.argv[1]=='verify':verify()
++    elif sys.argv[1]=='preview':collect(True)
++    else:
++        data,summary=collect()
++        if not any(r['status']=='unfinished' for r in data):
++            examples(data);verify();performance()
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/schedule.py b/2026-12/14/native_condition_joint_retest/scripts/schedule.py
+new file mode 100644
+index 0000000..a944c1f
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/schedule.py
+@@ -0,0 +1,201 @@
++"""Only this endpoint runs the gated experiment. One visible, UUID-checked GPU."""
++import multiprocessing as mp,queue
++from device import verify_gpu
++from postprocess import *
++def gate():
++    proof=read(out/'INTERFACE_CHECK.json')
++    assert proof['passed'] and proof['device']=='cuda:0' and proof['cycle']['rigid_device']=='cuda:0'
++    assert proof['config']==sha(out/'FROZEN.json')
++    for name,value in proof['sources'].items():assert sha(out/'scripts'/name)==value,name
++    for k,v in read(out/'FROZEN.json').items():assert sha(out/k)==v
++    for i,r in rows.items():
++        assert sha(archive/'inputs'/f'{i}.pt')==r['input_sha']
++        assert sha(assess.audit/'layouts'/f'{i}.pt')==r['eval_sha']
++    assert all(sha(p)==h for p,h in read(out/'ASSETS.json')['assets'].items())
++    src={p.name:sha(p) for p in (out/'scripts').glob('*.py') if p.name not in ['report.py','verify.py']}
++    src['run.sh']=sha(out/'run.sh')
++    if (out/'RUNTIME_LOCK.json').exists():assert read(out/'RUNTIME_LOCK.json')==src
++    else:save(out/'RUNTIME_LOCK.json',src)
++    return verify_gpu()
++
++def worker(q,reply,mem):
++    try:
++        verify_gpu()
++        torch.cuda.set_per_process_memory_fraction(mem)
++        setup('cuda:0')
++        with torch.no_grad():
++            t=state(43,14317,{0:0})
++            predict([t],0);advance([t],0)
++        torch.cuda.synchronize()
++        reply.put(('ready',os.getpid(),str(next(c.enc.parameters()).device),str(next(c.dec.parameters()).device)))
++        while True:
++            item=q.get()
++            if item is None:break
++            dest,jobs,batch=item
++            torch.cuda.reset_peak_memory_stats()
++            try:
++                records,cost=simulate(jobs,batch,oracle)
++                torch.cuda.synchronize()
++                for j,group in records.items():
++                    fp,_=paths_for(dest,j)
++                    tmp=fp.with_suffix('.pt.tmp')
++                    torch.save(group,tmp);tmp.replace(fp)
++                reply.put(('done',jobs,cost,torch.cuda.max_memory_reserved()))
++                del records
++            except torch.cuda.OutOfMemoryError:
++                torch.cuda.empty_cache()
++                reply.put(('oom',jobs,batch))
++            except Exception:
++                reply.put(('error',jobs,traceback.format_exc()))
++    except Exception:reply.put(('worker_failed',traceback.format_exc()))
++
++def jobs_for(split):
++    ids=[i for i,r in rows.items() if r['split']==split]
++    def size(i):
++        a=rows[i]
++        return (int(a['pocket_nodes'])+int(a['atoms'])+3*int(a['N']),int(a['pocket_edges']),int(a['pairs']))
++    return [(i,seed) for i in sorted(ids,key=size,reverse=True) for seed in cfg['seeds']]
++
++class Service:
++    def __init__(self,cpu,ctx,n):
++        self.tasks=ctx.Queue();self.response=ctx.Queue();self.work=[];self.cpu=cpu
++        free,total=verify_gpu()
++        cap=(free/total-.20)/n
++        if cap<=0:raise RuntimeError('insufficient reserve')
++        for _ in range(n):
++            p=ctx.Process(target=worker,args=(self.tasks,self.response,cap))
++            p.start();self.work.append(p)
++        self.ready=[]
++        for p in self.work:
++            msg=self.response.get(timeout=320)
++            if msg[0]!='ready':raise RuntimeError(msg)
++            self.ready.append(msg)
++    def finish(self):
++        for _ in self.work:self.tasks.put(None)
++        for p in self.work:p.join()
++    def execute(self,folder,items,batch,tag):
++        folder.mkdir(exist_ok=True,parents=True)
++        n=len(self.work);workers=self.ready;pre=time.time()
++        futures={};errors=[];retries=0;peak=0;computations=[]
++        pending=[];bad=[]
++        for job in items:
++            fp,jp=paths_for(folder,job)
++            if jp.exists():continue
++            if fp.exists():futures[job]=self.cpu.apply_async(post,((fp,jp),))
++            else:pending.append(job)
++        count=len(pending)
++        # One or two paired jobs per queue item. Batch the expanded graphs using exact node/edge budgets.
++        group=2 if batch>1 and len(pending)>=2*n else 1
++        for j in range(0,count,group):self.tasks.put((folder,pending[j:j+group],batch))
++        left=count
++        print('start',tag,n,batch,count,pre,flush=True)
++        while left:
++            try:msg=self.response.get(timeout=.5)
++            except queue.Empty:
++                if any(p.exitcode is not None for p in self.work):raise RuntimeError('GPU worker stopped')
++                msg=None
++            free,total=torch.cuda.mem_get_info();peak=max(peak,total-free)
++            if free<.15*total:raise RuntimeError('insufficient GPU reserve')
++            if not msg:continue
++            if msg[0]=='worker_failed':raise RuntimeError(msg[1])
++            tasks=msg[1]
++            if msg[0]=='oom':
++                retries+=1
++                if len(tasks)==1 and msg[2]==1:raise RuntimeError('GPU OOM at minimum batch')
++                for j in tasks:self.tasks.put((folder,[j],max(1,msg[2]//2)))
++                continue
++            if msg[0]=='error':
++                if len(tasks)>1:
++                    for j in tasks:self.tasks.put((folder,[j],1))
++                    continue
++                job=tasks[0];fp,jp=paths_for(folder,job)
++                err=msg[2];print('ERROR',job,err,flush=True)
++                bad.append((job,err))
++                store_json(jp,dict(results=[header(*job,a)|dict(status='inference_error',error=err) for a in cfg['arms']],trace=[]))
++                left-=1
++                if len(bad)>=2:raise RuntimeError('repeated inference errors, inspect logs')
++                continue
++            left-=len(tasks);computations.append(msg[2])
++            for j in tasks:futures[j]=self.cpu.apply_async(post,(paths_for(folder,j),))
++            elapsed=time.time()-pre
++            print(json.dumps(dict(tag=tag,done=count-left,total=count,elapsed=elapsed,
++                ETA_s=elapsed*left/(count-left),jobs=tasks,reserved=msg[3],**msg[2])),flush=True)
++        for j,f in futures.items():
++            failures=f.get(timeout=300)
++            if failures:print('post issue',j,failures,flush=True)
++            errors.extend(failures)
++        for j in items:
++            for r in read(paths_for(folder,j)[1])['results']:
++                if r['status']!='ok' and not errors:errors.append((r['status'],r['error'][-300:]))
++        elapsed=time.time()-pre
++        report=dict(tag=tag,workers=n,batch=batch,group=group,processes=workers,start=pre,end=time.time(),seconds=elapsed,count=count*3,
++            per_minute=count*180/elapsed,peak_device_MiB=round(peak/2**20),errors=len(errors)+3*len(bad),oom=retries,
++            detail=errors[:3],physical_docking=sum(x['physical_pose'] for x in computations),physical_connector=sum(x['physical_connector'] for x in computations))
++        print('TIME',report,flush=True);return report
++def bench(pool,ctx):
++    root=out/'benchmark'
++    items=[(i,cfg['bench']['seed']) for i in cfg['bench']['ids']]
++    runs=[]
++    for n in (1,2,4):
++        free,total=verify_gpu()
++        if n>1 and (runs[-1]['peak_device_MiB']*2*1024**2>free-.20*total or runs[-1]['oom']):break
++        if n==4 and runs[-1]['per_minute']<.90*runs[-2]['per_minute']:break
++        service=Service(pool,ctx,n)
++        try:
++            for batch in ([1,4] if n==1 else [4]):
++                name=f'{n}x{batch}';folder=root/name;log=root/(name+'.json')
++                if log.exists():
++                    results=read(log)
++                else:
++                    results=service.execute(folder,items,batch,name)
++                    save(log,results)
++                runs.append(results)
++                if results['errors']:raise RuntimeError(results['detail'])
++        finally:service.finish()
++    good=[r for r in runs if not r['errors'] and not r['oom'] and r['count']==3*len(items)]
++    if not good:raise RuntimeError('no stable configuration')
++    choice=min(good,key=lambda r:r['seconds'])
++    save(out/'BENCHMARK.json',dict(trials=runs,selected=choice));print('winner',choice['tag'],flush=True)
++
++def formal(pool,ctx):
++    win=read(out/'BENCHMARK.json')['selected']
++    n,b=win['workers'],win['batch']
++    while True:
++        service=Service(pool,ctx,n)
++        try:
++            for split in ['DEV','MAIN']:
++                items=jobs_for(split)
++                if all(paths_for(out/'shards',j)[1].exists() for j in items):
++                    if split=='DEV':assert (out/'DEVELOPMENT.json').exists()
++                    continue
++                report=service.execute(out/'shards',items,b,split)
++                save(out/'logs'/f'{split}_{int(report["start"])}.json',report)
++                if split=='DEV':
++                    if report['errors']:raise RuntimeError('development error, main gated')
++                    results=sum([read(paths_for(out/'shards',j)[1])['results'] for j in items],[])
++                    assert len(results)==90 and all(v['NFE']==17 for v in results)
++                    assert all(v['first_sha'] for v in results)
++                    save(out/'DEVELOPMENT.json',dict(total=len(results),valid_interface=True,config=sha(out/'FROZEN.json'),
++                        forward_with_conditions=sum(v['empty_steps']<17 for v in results),
++                        projected_main_seconds=576*60/report['per_minute']))
++            return
++        except RuntimeError as exc:
++            if 'OOM' not in str(exc) and 'reserve' not in str(exc):raise
++            if b>1:b=max(1,b//2)
++            elif n>1:n//=2
++            else:raise
++        finally:service.finish()
++
++if __name__=='__main__':
++    import warnings
++    gate()
++    ctx=mp.get_context('spawn')
++    log=(out/'logs'/f'{sys.argv[1]}-{int(time.time())}.log').open('a',buffering=1)
++    sys.stdout=log
++    try:
++        with ctx.Pool(4,init_post) as pool:
++            if sys.argv[1]=='bench':bench(pool,ctx)
++            else:formal(pool,ctx)
++    except Exception:
++        traceback.print_exc(file=log);raise
++    finally:log.close()
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/trajectory.py b/2026-12/14/native_condition_joint_retest/scripts/trajectory.py
+new file mode 100644
+index 0000000..803488e
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/trajectory.py
+@@ -0,0 +1,132 @@
++"""Paired trajectory queue. This module has no reference lookup or loss function."""
++from move import *
++from dataclasses import dataclass,field
++import traceback
++@dataclass
++class PathState:
++    i:int
++    seed:int
++    arm:str
++    T:torch.Tensor
++    R:torch.Tensor
++    init:str
++    h:object=None
++    info:dict=field(default_factory=dict)
++    nfe:int=0
++    heads:int=0
++    connector_nfe:int=0
++    clock:float=0.
++    trace:list=field(default_factory=list)
++    frames:list=field(default_factory=list)
++    error:str=''
++    status:str='ok'
++    logits:object=None
++    first:str=''
++    noise:list=field(default_factory=list)
++    def key(self):return self.i,self.seed
++    def fail(self,status):
++        self.error=traceback.format_exc()
++        self.status=status
++    def raw(self):
++        return {k:v for k,v in vars(self).items() if k!='h'}|dict(last=self.h.sel if self.h else {})
++def key(job):return f'{job[0]:03d}_{job[1]}'
++def paths_for(dest,job):return [Path(dest)/(key(job)+suffix) for suffix in ('.pt','.json')]
++def joint_chunks(groups,batch):
++    pack=[];nodes=edges=0
++    for group in sorted(groups,key=lambda g:(len(g[0].h.g.x)//120,len(g[0].h.g.edge_entity)//600)):
++        h=group[0].h
++        n,e=len(h.g.x),len(h.g.edge_entity)
++        if pack and (nodes+n>cfg['bench']['max_nodes'] or edges+e>cfg['bench']['max_edges'] or len(pack)>=batch):
++            yield pack;pack=[];nodes=edges=0
++        pack.append(group);nodes+=n;edges+=e
++    if pack:yield pack
++def window(t,k):
++    return dict(k=k,**snapshot(t.h,t.T,t.R),**t.h.stats,
++           selected=t.h.sel,condition=t.info,refreshed=(k==0 or (t.arm=='PRED_DYNAMIC' and k in cfg['refresh_steps'])),
++           state=hash_t(t.T,t.R),position_reset_A=0.)
++def record(t,k):
++    t.frames.append(dict(k=k,graph=t.h.sel,**snapshot(t.h,t.T,t.R,full=True)))
++def prepare_condition(group,values,oracle_info,k):
++    t=group[0];s=sample(t.i);stamp=time.perf_counter()
++    try:
++        if oracle_info is not None:sel,info=oracle_info
++        else:
++            sel,info=select(s,values)
++            score,z=values
++            info['pair_logit']=torch.tensor(score)
++            info['template_top']=torch.tensor(np.array([v.max() for v in z],dtype=np.float32))
++        h=build(s,sel)
++        for r in group:
++            before=pose(s,r.T,r.R,k).core_pos
++            after=rigid(h.q,h.f,r.T,r.R)[:len(before)]
++            assert torch.equal(before,after)
++            if r.h is not None and r.h.sel!=h.sel:assert r.h.stats['condition_hash']!=h.stats['condition_hash']
++            r.h=h;r.info=info
++            if not k:r.first=h.stats['condition_hash']
++    except Exception:
++        for r in group:r.fail('condition_error')
++    for r in group:r.clock+=time.perf_counter()-stamp
++def evaluate_connector(groups,k,batch):
++    subset=[g for g in groups if len(sample(g[0].i).atoms)]
++    for group in groups:
++        if not len(sample(group[0].i).atoms):
++            if k==17:
++                for t in group:t.logits=dict(diff=torch.empty(0),z=torch.empty(0))
++            else:prepare_condition(group,(np.empty(0,np.float32),[]),None,k)
++    for j in range(0,len(subset),batch):
++        part=subset[j:j+batch];tic=time.perf_counter()
++        values=predict([g[0] for g in part],k)
++        elapsed=(time.perf_counter()-tic)/len(part)
++        for g,val in zip(part,values):
++            for t in g:
++                t.heads+=1;t.connector_nfe+=1;t.clock+=elapsed
++            if k==17:
++                for t in g:t.logits=dict(diff=torch.tensor(val[0]),z=torch.tensor(np.concatenate(val[1])))
++            else:prepare_condition(g,val,None,k)
++    return len(subset)
++@torch.no_grad()
++def simulate(jobs,batch,oracle_lookup):
++    tic=time.perf_counter();packs={};actual_conn=actual_dock=0
++    for job in jobs:
++        i,seed=job;T,R=start(*job);initial=hash_t(T,R)
++        packs[job]=[PathState(i,seed,a,T,R,initial) for a in cfg['arms']]
++    # Prediction path has no oracle argument. The oracle is added only after both initial hypotheses exist.
++    actual_conn+=evaluate_connector([g[1:] for g in packs.values()],0,batch)
++    for job,g in packs.items():
++        try:
++            stamp=time.perf_counter();given=oracle_lookup(job[0])
++            g[0].clock+=time.perf_counter()-stamp
++            prepare_condition(g[:1],None,given,0)
++        except Exception:g[0].fail('oracle_input_error')
++        assert g[1].first==g[2].first
++    flat=sum(packs.values(),[])
++    for k in range(17):
++        if k>0 and k in cfg['refresh_steps']:
++            actual_conn+=evaluate_connector([[t] for t in flat if not t.error and t.arm=='PRED_DYNAMIC'],k,batch)
++        groups=defaultdict(list)
++        for t in flat:
++            if t.error:continue
++            t.trace.append(window(t,k))
++            if k in (0,2,8,16):record(t,k)
++            groups[t.key(),t.h.stats['condition_hash'],hash_t(t.T,t.R)].append(t)
++        for pack in joint_chunks(list(groups.values()),batch):
++            start_time=time.perf_counter()
++            updates,_=advance([g[0] for g in pack],k)
++            sec=(time.perf_counter()-start_time)/len(pack)
++            actual_dock+=len(pack)
++            for group,(T,R) in zip(pack,updates):
++                for t in group:
++                    t.clock+=sec;t.nfe+=1;t.noise.append(rng(t.i,t.seed,k,'reverse'))
++                    t.trace[-1].update(motion(t.T,T,t.R,R))
++                    t.trace[-1]['post_same_edges']=snapshot(t.h,T,R)
++                    t.T=T;t.R=R
++                    if k==16:record(t,17)
++        if k<2:
++            for g in packs.values():
++                assert all(torch.equal(getattr(g[1],key),getattr(g[2],key)) for key in ('T','R'))
++    preds=[[t] for t in flat if not t.error and t.arm!='ORACLE_NATIVE']
++    actual_conn+=evaluate_connector(preds,17,batch)
++    for g in packs.values():
++        ok=[t for t in g if not t.error]
++        assert len({tuple(t.noise) for t in ok})<=1
++    return {j:[r.raw() for r in g] for j,g in packs.items()},dict(seconds=time.perf_counter()-tic,physical_pose=actual_dock,physical_connector=actual_conn)
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/verify.py b/2026-12/14/native_condition_joint_retest/scripts/verify.py
+new file mode 100644
+index 0000000..b9bd2b4
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/verify.py
+@@ -0,0 +1,104 @@
++"""Offline checks only. Re-read predictions at the original checkpoints with no new network calls."""
++import json, csv
++from pathlib import Path
++from collections import defaultdict,Counter
++import numpy as np
++def checks(out):
++    def write(name,data):
++        (out/'checks'/name).write_text(json.dumps(data,ensure_ascii=False,indent=2,allow_nan=False))
++    def mean(vals):
++        v=[x for x in vals if x is not None]
++        return float(np.mean(v)) if v else None
++    def load(x):return json.loads(x.read_text())
++    def read(root):
++        return {(x['id'],x['seed'],x['arm']):x for p in sorted(root.glob('*.json')) for x in load(p)['results']}
++    bench=out/'benchmark'
++    base=read(bench/'1x1')
++    comparison={}
++    for tag in ('1x1','1x4','2x4','4x4'):
++        other=read(bench/tag)
++        assert base.keys()==other.keys() and len(base)==12
++        comparison[tag]={k:sum(base[j][k]!=other[j][k] for j in base)
++                         for k in ('initial_sha','noise_sha','first_sha','last','terminal_sha','output','success')}
++        assert not any(comparison[tag][k] for k in ('initial_sha','noise_sha'))
++    write('benchmark_differences_vs_1x1.json',comparison)
++    a,f,d='ORACLE_NATIVE','PRED_FIXED','PRED_DYNAMIC'
++    raw=read(out/'shards')
++    def tag(r):return r['id'],r['seed'],r['arm']
++    mult={t:v for t,v in raw.items() if v['split']=='MAIN' and v['N']>1}
++    paired=[t[:2] for t,v in sorted(mult.items()) if t[2]==d and v['status']=='ok' and mult[t[:2]+(f,)]['status']=='ok']
++    events=defaultdict(list)
++    with (out/'CONDITION_TRACE.jsonl').open() as stream:
++        for line in stream:
++            e=json.loads(line)
++            if tag(e) in mult:events[tag(e)].append(e)
++    assert set(events)==set(mult)
++    byphase=[]
++    for arm in [d,f]:
++        for k in (list(range(0,17,2))+[17] if arm==d else [0,17]):
++            es=[events[t+(arm,)][k] for t in paired]
++            assert all(e['k']==k and (k==17 or e['refreshed']) for e in es)
++            pos=sum(e['missing']+e['tp'] for e in es)
++            n=sum(len(e['selected']) for e in es)
++            tp=sum(e['tp'] for e in es)
++            true_threshold=sum(e['true_positive_threshold'] for e in es)
++            above=sum(e['above_half'] for e in es)
++            byphase.append(dict(arm=arm,k=k,n=len(paired),truth=pos,pred=n,tp=tp,fp=n-tp,fn=pos-tp,
++              F1=2*tp/(n+pos),true_score=mean([e['true_score'] for e in es]),
++              true_prob=mean([e['truth_prob'] for e in es]),n_prob=sum(e['truth_prob'] is not None for e in es),
++              top_template_true=mean([e['highest_template_on_true'] for e in es]),above_half=above,
++              template_hits=sum(e['template_hits'] for e in es),template_evaluable=sum(e['template_evaluable'] for e in es),
++              above_half_tp=true_threshold,above_half_F1=2*true_threshold/(pos+above),
++              connected=sum((e.get('components')==1 if k<17 else e['geometry']['connected']) for e in es),
++              joint_correct=sum(e['tp']==len(e['selected']) and not e['missing'] for e in es),
++              empty=sum(not e['selected'] for e in es)))
++    steps=Counter();sites=Counter();gaps=defaultdict(list);rejected=Counter()
++    for t in paired:
++        def score(p,truth):
++            return 2*p['tp']/(truth+len(p['selected']))
++        ef,ed=[events[t+(arm,)] for arm in [f,d]]
++        assert ef[0]['selected']==ed[0]['selected'] and ef[0]['selected_logits']==ed[0]['selected_logits']
++        assert ef[0]['state']==ed[0]['state'] and ef[2]['state']==ed[2]['state']
++        truth=ed[0]['tp']+ed[0]['missing']
++        for k in [2,8,16,17]:
++            delta=score(ed[k],truth)-score(ed[0],truth)
++            steps[f'k{k}_vs_start_'+('win' if delta>0 else 'loss' if delta<0 else 'tie')]+=1
++        true=set(ed[0]['truth_max_template_logits'])
++        first=set(ed[0]['selected']);last=set(ed[16]['selected'])
++        always=set.intersection(*(set(ed[j]['selected']) for j in range(0,17,2)))
++        for case,subset in [('true',true&first),('false',first-true)]:
++            sites[case+'_start']+=len(subset);sites[case+'_last']+=len(subset&last)
++            sites[case+'_always']+=len(subset&always)
++            for e in subset&always:
++                diff=ed[16]['selected_pair_logits'][e]-ed[0]['selected_pair_logits'][e]
++                gaps[case].append(diff)
++                sites[case+'_always_strengthened']+=int(diff>0)
++        for j in range(0,17,2):
++            r=ed[j]
++            rejected.update(r['rejections'])
++            if j>0:
++                old=ed[j-2]['selected']
++                typ='endpoint' if set(r['selected'])!=set(old) else 'option_only' if r['selected']!=old else 'same'
++                steps['change_'+typ]+=1
++    breakdown={}
++    for arm in (a,f,d):
++        row=[r for t,r in mult.items() if t[2]==arm and r['status']=='ok']
++        ev=[e for r in row for e in events[tag(r)][:17]]
++        switches=Counter()
++        for r in row:switches[str(r['last_success'])+'->'+str(r['success'])]+=1
++        breakdown[arm]=dict(step_status=Counter(e['status'] for e in ev),last_to_terminal=switches,
++            checking=len(ev),no_output_geometry_pass=sum(not r['output_n'] and r['geometry'] for r in row),
++            active=sum(e['dummy_active'] for e in ev),dummy=sum(e['dummy'] for e in ev),
++            rejected_at_start=sum(('incompatible' in e['rejections']) for e in ev if e['k']==0),
++            inactive_all_steps=sum(all(e['dummy_active']==0 for e in events[tag(r)][:17]) for r in row),
++            first_connected=sum(r['first_connected'] for r in row),last_connected=sum(r['last_connected'] for r in row),
++            hard_short=sum(r['hard_overlaps']>0 for r in row),
++            changed_indices=sum(bool(r['graph_changed']) for r in row),
++            changed_templates_only=sum(bool(r['assignment_changed'] and not r['graph_changed']) for r in row),
++            n_edge_changes=sum(bool(r.get('added') or r.get('removed')) for r in row),
++            n_option_changes=sum(bool(r.get('swaps')) for r in row),
++            n_endpoints_only_same=sum(not r.get('added') and not r.get('removed') and bool(r.get('swaps')) for r in row),
++            correct_order=Counter(r['final_bad'] for r in row))
++    write('main_diagnostics.json',dict(common_completed=len(paired),by_phase=byphase,steps=steps,
++          held_pairs=sites,mean_logit_change_k16={k:mean(v) for k,v in gaps.items()},rejections_dynamic=rejected,by_arm=breakdown))
++    return comparison
+diff --git a/2026-12/14/native_condition_joint_retest/scripts/viewer.html b/2026-12/14/native_condition_joint_retest/scripts/viewer.html
+new file mode 100644
+index 0000000..b2681fe
+--- /dev/null
++++ b/2026-12/14/native_condition_joint_retest/scripts/viewer.html
+@@ -0,0 +1,71 @@
++<!doctype html><html lang="zh"><meta charset="UTF-8">
++<meta name="viewport" content="width=device-width,initial-scale=1">
++<title>原生条件 · 三组配对检查点</title>
++<style>
++*{box-sizing:border-box}body{font:15px/1.5 system-ui,sans-serif;color:#142737;background:#f5f7f8;max-width:1450px;padding:16px;margin:auto}
++header,nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:14px}header{justify-content:space-between}h1{font-size:24px;margin:.4em 0}
++small{color:#52697b}button,select{padding:8px 12px;border:1px solid #bbcad4;background:white;border-radius:5px;color:#173950}button:hover{cursor:pointer;background:#eaf2f8}
++section{display:grid;grid-template-columns:repeat(3,minmax(245px,1fr));gap:12px;margin:16px 0}
++article{background:white;border:1px solid #dce5ea;border-radius:12px;overflow:hidden}h2{font-size:16px;margin:12px 14px 4px}
++canvas{display:block;width:100%;aspect-ratio:1/1;touch-action:none;cursor:grab}table{width:100%;font:13px system-ui;border-collapse:collapse}
++td,th{text-align:right;padding:5px 9px;border-bottom:1px solid #eef2f6;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}
++p{margin:8px 0}.note{margin:8px 14px;font-size:13px}.rows{max-height:210px;overflow:auto}
++@media(max-width:825px){section{grid-template-columns:1fr}}
++</style>
++<header><h1 id="title"></h1><small>口袋局部坐标 · 长度单位 Å · 拖动任一视图同步旋转</small></header>
++<nav><button id="prev">上一步</button><select id="step"></select><button id="next">下一步</button>
++<label><input type="checkbox" id="tri">三角化边</label><label><input type="checkbox" id="atoms">原子编号</label>
++<label><input type="checkbox" id="pock">口袋</label><label>缩放 <input type="range" id="zoom" min="50" max="270" value="100"></label>
++<button id="reset">复位</button></nav>
++<p>同片段实原子同色，空心菱形是 dummy，灰色表示被掩蔽。实线为片段内键，粗线为暂定跨片段键，虚线为 anchor 与对侧 dummy 的对应关系。<b style="color:#138560">绿</b>、<b style="color:#c27906">橙</b>、<b style="color:#c23d4d">红</b>分别显示偏差 ≤0.35、≤1 和 &gt;1 Å，仅用于可视化。</p>
++<section id="views"></section>
++<small>k=0 为真实采样先验。k=2、8、16 显示运动前的条件，末两帧在相同终态坐标下对照最后运动条件与终态共同读出。Oracle 始终展示条件图。表格按类型与无向端点去重，实际网络保留原生重复有向边。索引从 0 开始。图中省略 virtual，右上方状态由终态五项联合检查给出。</small>
++<script>
++const data=/*DATA*/;
++const get=id=>document.getElementById(id), arms=Object.keys(data.arms);
++get('title').textContent='复合物 '+data.id+'  /  种子 '+data.seed;
++const step=get('step');data.arms[arms[2]].frames.forEach((f,i)=>step.add(new Option(f.title,i)));step.value=0;
++let ax=.36,ay=.3,drag;
++const palette=['#195991','#aa417c','#087e80','#cf7322','#6555ab','#617327','#806341','#315f52','#8f4128'];
++const edgeTag={3:'扭转',4:'三角',5:'对应'};
++let radius=Math.max(5,...arms.flatMap(a=>data.arms[a].frames.flatMap(f=>f.real_A.map(p=>Math.hypot(...p)))));
++arms.forEach((a,i)=>{
++ const el=document.createElement('article');el.innerHTML='<h2>'+a+'<span style="float:right">'+(data.arms[a].success?'通过':'未通过')+'</span></h2><div class="note" id="status'+i+'"></div><canvas width="880" height="880" id="c'+i+'"></canvas><div class="rows"><table><thead><tr><th>边</th><th>端点</th><th>当前</th><th>目标</th><th>偏差</th></tr></thead><tbody id="e'+i+'"></tbody></table></div>';
++ get('views').append(el);const c=get('c'+i);
++ c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
++ c.onpointermove=e=>{if(drag){ax+=(e.clientY-drag[1])*.01;ay+=(e.clientX-drag[0])*.01;drag=[e.clientX,e.clientY];show()}};
++ c.onpointerup=c.onpointercancel=()=>drag=null;
++});
++function project(p){
++ const [x,y,z]=p,u=Math.cos(ay)*x+Math.sin(ay)*z,v=-Math.sin(ay)*x+Math.cos(ay)*z;
++ const k=380/radius*+get('zoom').value/100;
++ return [440+k*u,440-k*(Math.cos(ax)*y-Math.sin(ax)*v),Math.sin(ax)*y+Math.cos(ax)*v]
++}
++function color(x){return x<=.35?'#138560':x<=1?'#c27906':'#c23d4d'}
++function show(){arms.forEach((a,i)=>{
++ const f=data.arms[a].frames[+step.value],ctx=get('c'+i).getContext('2d'),pp=f.real_A.concat(f.dummy_A).map(project);
++ get('status'+i).textContent=(i===0&&+step.value===5?'终态 · 条件复核':f.title)+'  ·  '+Object.keys(f.graph).length+' 条跨片段边  ·  '+f.dummy_map.filter(v=>v.active).length+'/'+f.dummy_A.length+' 个有效 dummy';
++ ctx.clearRect(0,0,880,880);
++ if(get('pock').checked)data.pocket_A.map(project).forEach(([x,y])=>{ctx.fillStyle='#d6dfe7';ctx.beginPath();ctx.arc(x,y,5,0,7);ctx.fill()});
++ function line(u,v,w,col,dash=[]){ctx.beginPath();ctx.setLineDash(dash);ctx.moveTo(...pp[u].slice(0,2));ctx.lineTo(...pp[v].slice(0,2));ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke();ctx.setLineDash([])}
++ data.inside.forEach(([u,v])=>line(u,v,5,'#8b9aab'));f.dummy_map.forEach(d=>line(d.anchor,d.id,3,d.active?'#53637a':'#ddd',[5,5]));
++ const seen=new Set();let rows=[];
++ f.edges.forEach(([u,v],j)=>{
++ const kind=f.edge_types[j],dist=f.current_A[j],target=f.target_A[j],dev=f.deviation_A[j],key=kind+'/'+Math.min(u,v)+'/'+Math.max(u,v);
++ if(seen.has(key))return;seen.add(key);
++ if(kind===4&&!get('tri').checked)return;
++ line(u,v,kind===3?8:kind===4?2:5,color(dev),kind===3?[]:[9,6]);
++ rows.push('<tr><td>'+edgeTag[kind]+'</td><td>'+u+'–'+v+'</td><td>'+dist.toFixed(2)+'</td><td>'+target.toFixed(2)+'</td><td style="color:'+color(dev)+'">'+dev.toFixed(2)+'</td></tr>')});
++ get('e'+i).innerHTML=rows.join('');
++ pp.map((p,j)=>[...p,j]).sort((a,b)=>a[2]-b[2]).forEach(([x,y,z,j])=>{
++ const d=j>=data.atoms.length,dm=d&&f.dummy_map.find(v=>v.id===j);ctx.beginPath();
++ if(!d){ctx.arc(x,y,14,0,7);ctx.fillStyle=palette[data.frag[j]%palette.length];ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=1;ctx.stroke();ctx.font='bold 18px sans-serif';ctx.textAlign='center';ctx.fillStyle='white';ctx.fillText(data.atoms[j],x,y+6)}
++ else{ctx.moveTo(x,y-14);ctx.lineTo(x+14,y);ctx.lineTo(x,y+14);ctx.lineTo(x-14,y);ctx.closePath();ctx.strokeStyle=dm.active?'#151b2e':'#b6c0ce';ctx.lineWidth=4;ctx.stroke()}
++ if(get('atoms').checked){ctx.font='20px sans-serif';ctx.fillStyle='#263c58';ctx.fillText(String(j),x+16,y-14)}
++ })
++})}
++['step','pock','tri','atoms','zoom'].forEach(id=>get(id).oninput=show);
++get('prev').onclick=()=>{step.value=Math.max(0,+step.value-1);show()};
++get('next').onclick=()=>{step.value=Math.min(5,+step.value+1);show()};
++get('reset').onclick=()=>{ax=.36;ay=.3;get('zoom').value=100;show()};show();
++</script></html>
