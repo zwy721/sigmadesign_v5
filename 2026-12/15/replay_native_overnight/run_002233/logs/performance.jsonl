@@ -1,0 +1,26 @@
+{"group": "train_C0", "wall_s": 2487.0925586223602, "n": 2000, "batch": 4, "errors": 64, "peak_worker_MiB": 15954}
+{"group": "training_r0", "n": 3000, "wall_s": 1237.8589160442352}
+{"group": "dev0_C0", "wall_s": 236.3553340435028, "n": 192, "batch": 4, "errors": 12, "peak_worker_MiB": 9696}
+{"group": "dev0_r0_A_03000", "wall_s": 235.0231475830078, "n": 192, "batch": 4, "errors": 10, "peak_worker_MiB": 10498}
+{"group": "dev0_r0_B_03000", "wall_s": 243.47324180603027, "n": 192, "batch": 4, "errors": 10, "peak_worker_MiB": 10498}
+{"group": "offline_r0_pair_03000", "n": 192, "wall_s": 205.43473410606384}
+{"group": "dev1_C0", "wall_s": 239.839275598526, "n": 192, "batch": 4, "errors": 4, "peak_worker_MiB": 11058}
+{"group": "dev1_r0_A_03000", "wall_s": 239.2491488456726, "n": 192, "batch": 4, "errors": 5, "peak_worker_MiB": 11058}
+{"group": "dev1_r0_B_03000", "wall_s": 243.2801229953766, "n": 192, "batch": 4, "errors": 9, "peak_worker_MiB": 11058}
+{"group": "offline_r0_pair_03000", "n": 192, "wall_s": 199.87712740898132}
+{"group": "training_r1", "n": 3000, "wall_s": 843.3648679256439}
+{"group": "dev0_r1_A_03000", "wall_s": 236.7181658744812, "n": 192, "batch": 4, "errors": 10, "peak_worker_MiB": 10904}
+{"group": "dev0_r1_B_03000", "wall_s": 239.5792989730835, "n": 192, "batch": 4, "errors": 10, "peak_worker_MiB": 11194}
+{"group": "dev1_r1_A_03000", "wall_s": 239.3824384212494, "n": 192, "batch": 4, "errors": 5, "peak_worker_MiB": 11626}
+{"group": "dev1_r1_B_03000", "wall_s": 239.25198936462402, "n": 192, "batch": 4, "errors": 6, "peak_worker_MiB": 11626}
+{"group": "offline_r1_pair_03000", "n": 384, "wall_s": 322.2722227573395}
+{"group": "training_r2", "n": 3000, "wall_s": 936.1779837608337}
+{"group": "dev0_r2_A_03000", "wall_s": 235.1085638999939, "n": 192, "batch": 4, "errors": 9, "peak_worker_MiB": 9232}
+{"group": "dev0_r2_B_03000", "wall_s": 239.8572678565979, "n": 192, "batch": 4, "errors": 10, "peak_worker_MiB": 10414}
+{"group": "dev1_r2_A_03000", "wall_s": 237.03153133392334, "n": 192, "batch": 4, "errors": 7, "peak_worker_MiB": 10846}
+{"group": "dev1_r2_B_03000", "wall_s": 239.0620677471161, "n": 192, "batch": 4, "errors": 6, "peak_worker_MiB": 10846}
+{"group": "offline_r2_pair_03000", "n": 384, "wall_s": 321.1398882865906}
+{"group": "test_C0", "wall_s": 964.8171858787537, "n": 768, "batch": 4, "errors": 34, "peak_worker_MiB": 12596}
+{"group": "test_A", "wall_s": 956.7555556297302, "n": 768, "batch": 4, "errors": 36, "peak_worker_MiB": 13874}
+{"group": "test_B", "wall_s": 977.9981980323792, "n": 768, "batch": 4, "errors": 40, "peak_worker_MiB": 14486}
+{"group": "test_B_FIXED", "wall_s": 658.5195739269257, "n": 768, "batch": 4, "errors": 14, "peak_worker_MiB": 14486}

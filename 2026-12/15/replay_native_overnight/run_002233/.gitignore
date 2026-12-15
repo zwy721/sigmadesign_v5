@@ -1,0 +1,13 @@
+*.pt
+*.ckpt
+*.pth
+*.sqlite*
+*.safetensors
+*.npy
+*.npz
+__pycache__/
+features/
+inputs/
+labels/
+igso_cache/
+tmp/

@@ -1,0 +1,52 @@
+{
+ "recipes": [
+  {
+   "name": "r0",
+   "lr": 0.0001,
+   "ratio": 0.5,
+   "shared": false
+  },
+  {
+   "name": "r1",
+   "lr": 0.0001,
+   "ratio": 0.25,
+   "shared": false
+  },
+  {
+   "name": "r2",
+   "lr": 0.0001,
+   "ratio": 0.25,
+   "shared": true
+  }
+ ],
+ "n": 128,
+ "target": 3000,
+ "phase": "done",
+ "history": [
+  [
+   "r0",
+   3000,
+   64
+  ],
+  [
+   "r0",
+   3000,
+   128
+  ],
+  [
+   "r1",
+   3000,
+   128
+  ],
+  [
+   "r2",
+   3000,
+   128
+  ]
+ ],
+ "expanded": true,
+ "no_gain": 0,
+ "updated": 1797275799.3028104,
+ "reason": "两次修正额度用尽，仍未通过门槛。停止追加训练。保存同预算诊断配对，保持封存测试为最后一次比较。",
+ "outcome": "STOPPED_AFTER_BOUNDED_REPAIR"
+}

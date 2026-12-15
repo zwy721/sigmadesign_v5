@@ -1,0 +1,13 @@
+{
+ "recipe": {
+  "name": "r0",
+  "lr": 0.0001,
+  "ratio": 0.5,
+  "shared": false
+ },
+ "protocol": "63b4bc79543b860c5bcba6fac1ea11f6d80a332cfb3c18fe8020a992ac0b115c",
+ "plan": "520ae6d8943e76af7d5b588d25e6339ee18073d43acd39f30dae812088b740df",
+ "code": "08178622068983060bde00ba5f46589ef2236bc67998492fe966a332f657bbd8",
+ "start_model": "de73c6ca5eccf93c7ea0dfa05764bdee155a02e79ac24e3d1e043baf8e07658b",
+ "native": "c620daa9377c194a6681e1a132ef395c59042c87abf9ab838d7615be8e00d273"
+}

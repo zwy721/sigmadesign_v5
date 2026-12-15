@@ -1,0 +1,21 @@
+{
+ "recipe": {
+  "name": "r2",
+  "lr": 0.0001,
+  "ratio": 0.25,
+  "shared": true
+ },
+ "step": 3000,
+ "eligible": false,
+ "panel": 128,
+ "files": {
+  "A": {
+   "path": "<PROJECT>/experiments/2026-12/15/replay_native_overnight/run_002233/models/r2/A_03000.pt",
+   "sha": "42625dcf9b02890fd517332609f768c68c92830c5012cbc6e9a962c9d21a9fe3"
+  },
+  "B": {
+   "path": "<PROJECT>/experiments/2026-12/15/replay_native_overnight/run_002233/models/r2/B_03000.pt",
+   "sha": "361b28e395fa7697eb304ddb77605c88d230519092b2f02314d9c088bc87da47"
+  }
+ }
+}

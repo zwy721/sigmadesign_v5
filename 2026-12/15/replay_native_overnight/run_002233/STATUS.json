@@ -1,0 +1,42 @@
+{
+ "state": "STOPPED_AFTER_BOUNDED_REPAIR",
+ "start": 1797265353,
+ "stage": "stopped",
+ "deadline": 1797294153,
+ "updated": 1797279380.4385824,
+ "clock": "2026-12-15 04:16:20 +0800",
+ "left_s": 14773,
+ "logs": "logs/",
+ "steps": {
+  "A": 3000,
+  "B": 3000
+ },
+ "regression": 40,
+ "planned": 768,
+ "done": 768,
+ "eta_s": null,
+ "elapsed_s": 658.1,
+ "errors_new": 14,
+ "last_batch_s": 16.55,
+ "totals": {
+  "r2": 3000,
+  "r0": 3000,
+  "r1": 3000
+ },
+ "test_stage": "COMPLETE",
+ "error": "",
+ "target": 3000,
+ "loss": [
+  3.2698,
+  3.3244
+ ],
+ "micro": 4,
+ "best": [
+  "r2",
+  3000
+ ],
+ "test_n": 256,
+ "reason": "两次修正额度用尽，仍未通过门槛。停止追加训练。保存同预算诊断配对，保持封存测试为最后一次比较。",
+ "cumulative_per_branch": 9000,
+ "wall_s": 14027
+}

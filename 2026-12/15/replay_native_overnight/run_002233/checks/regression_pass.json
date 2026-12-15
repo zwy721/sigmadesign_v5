@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "no_force_change_check": "same backend uninstrumented original move.advance vs wrapped, first four jobs, two arms, every step",
+ "source": "ec710a911d2e9e22036301881262d389242ab5f8e486b6777f5829081c24c963",
+ "guards": "7b260df822fc196bd718ac86ab6b04c78160a91bbe9ca109aee285c28373077a",
+ "jobs": 40,
+ "completed": 35,
+ "events": 609,
+ "cross_batch_changes": 35,
+ "identical_prior": true,
+ "frame_roundtrip": true,
+ "zero_reset": true,
+ "r3_euler": true
+}

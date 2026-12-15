@@ -1,0 +1,18 @@
+{
+ "protocol": "63b4bc79543b860c5bcba6fac1ea11f6d80a332cfb3c18fe8020a992ac0b115c",
+ "sampler": "fcce9b7439bd954bdba9d1139964630e6a95ff33b65f82954dae6e32a177f8f4",
+ "code": {
+  "night.py": "8f8b7df9844a76c1b9cfb551b35baeef95495266263b6518d8274c0b803a5878",
+  "metrics.py": "0756189644a9015d0f56d6d0767006a3dd0cedb5fc2c25c129ff68759b629581",
+  "evidence.py": "8b2e102b6da239177c9af306328ca6081b038d5bffe2d9f28e3ac8549891980f",
+  "learn.py": "08178622068983060bde00ba5f46589ef2236bc67998492fe966a332f657bbd8",
+  "offline.py": "32cb5c694306990895ace302b60e745b207ed196acf8a57eac0cbf9017021e78"
+ },
+ "first": {
+  "name": "r0",
+  "lr": 0.0001,
+  "ratio": 0.5,
+  "shared": false
+ },
+ "entry": "1ba217e5d919ef3634a69b3438ef29b820470006b292d0a833061d50ad31c60b"
+}

@@ -1,0 +1,13 @@
+{
+ "utc": 1797265455.3370595,
+ "physical": 7,
+ "logical": "cuda:0",
+ "uuid": "<GPU_UUID>",
+ "torch": "2.11.0+cu128",
+ "hardware": "index, name, uuid, memory.total [MiB], memory.free [MiB], mig.mode.current, utilization.gpu [%]\n7, NVIDIA A100-SXM4-80GB, <GPU_UUID>, 81920 MiB, 80629 MiB, Disabled, 1 %\n",
+ "python": "<HOME>/anaconda3/envs/sigmadock/bin/python",
+ "free": 84545372160,
+ "total": 85095874560,
+ "cuda": "12.8",
+ "note": "synchronized tensor probe only"
+}

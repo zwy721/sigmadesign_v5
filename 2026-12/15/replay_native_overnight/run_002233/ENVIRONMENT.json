@@ -1,0 +1,36 @@
+{
+ "time": 1797266490.7339957,
+ "git": null,
+ "publication_reference_only": "82cbfb508079607b3e8b33bc7c75d18f092c09382a4c7f5e04817b6af001f0b2",
+ "error": "fatal: not a git repository (or any of the parent directories): .git\n",
+ "read_only_check": "Git --no-optional-locks status failed even with host access. Local SHA unavailable. Use PROTOCOL.json version.sources and TRAIN_LOCK.json file hashes.",
+ "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+ "versions": {
+  "torch": "2.11.0+cu128",
+  "torch-geometric": "2.8.0",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "rdkit": "2026.3.3",
+  "e3nn": "0.6.0"
+ },
+ "gpu": {
+  "utc": 1797265455.3370595,
+  "physical": 7,
+  "logical": "cuda:0",
+  "uuid": "<GPU_UUID>",
+  "torch": "2.11.0+cu128",
+  "hardware": "index, name, uuid, memory.total [MiB], memory.free [MiB], mig.mode.current, utilization.gpu [%]\n7, NVIDIA A100-SXM4-80GB, <GPU_UUID>, 81920 MiB, 80629 MiB, Disabled, 1 %\n",
+  "python": "<HOME>/anaconda3/envs/sigmadock/bin/python",
+  "free": 84545372160,
+  "total": 85095874560,
+  "cuda": "12.8",
+  "note": "synchronized tensor probe only"
+ },
+ "protocol_sha": "63b4bc79543b860c5bcba6fac1ea11f6d80a332cfb3c18fe8020a992ac0b115c",
+ "entry": "bash experiments/2026-12/15/replay_native_overnight/run_002233/start.sh run",
+ "budget": [
+  1797265353,
+  1797290553,
+  1797294153
+ ]
+}

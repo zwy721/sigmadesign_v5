@@ -1,0 +1,5 @@
+arm,physical,target_only,direction_only,both,success,last_success,template_promote,template_demote,endpoint_promote,endpoint_demote,build_k0,build_later
+C0,364,9,44,6,305,306,0,1,0,0,11,23
+A,352,18,39,4,291,291,1,1,0,0,14,22
+B,349,13,26,2,308,309,0,0,0,1,14,26
+B_FIXED,347,7,32,2,306,264,44,1,0,1,14,0

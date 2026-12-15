@@ -1,0 +1,20 @@
+[
+ {
+  "id": 134964,
+  "seed": 37003,
+  "k": 2,
+  "positive": 1,
+  "mask_domains": [
+   1
+  ]
+ },
+ {
+  "id": 107827,
+  "seed": 37003,
+  "k": 2,
+  "positive": 1,
+  "mask_domains": [
+   1
+  ]
+ }
+]

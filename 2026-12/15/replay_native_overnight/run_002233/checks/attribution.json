@@ -1,0 +1,140 @@
+{
+ "checked_input_and_label_pairs": 1384,
+ "old_parents": 72,
+ "old_shared": 0,
+ "test_model": {
+  "name": "r2",
+  "lr": 0.0001,
+  "ratio": 0.25,
+  "shared": true
+ },
+ "ckpt_count": 18,
+ "dev": [
+  {
+   "k": 2,
+   "n": 378,
+   "tp": -9,
+   "fp": 12,
+   "f1_pp": -0.6199874392487092,
+   "template_ce": -8.013772770265604e-05
+  },
+  {
+   "k": 4,
+   "n": 376,
+   "tp": 3,
+   "fp": -6,
+   "f1_pp": 0.23068588651382615,
+   "template_ce": -0.0017567925136514617
+  },
+  {
+   "k": 6,
+   "n": 372,
+   "tp": -13,
+   "fp": -12,
+   "f1_pp": -0.5678168052416277,
+   "template_ce": -0.01278011383168165
+  },
+  {
+   "k": 8,
+   "n": 371,
+   "tp": -7,
+   "fp": -16,
+   "f1_pp": -0.19516259241142975,
+   "template_ce": -0.03842168573603644
+  },
+  {
+   "k": 10,
+   "n": 370,
+   "tp": -8,
+   "fp": -31,
+   "f1_pp": -0.07048797848782096,
+   "template_ce": -0.05123260196160029
+  },
+  {
+   "k": 12,
+   "n": 369,
+   "tp": 2,
+   "fp": -12,
+   "f1_pp": 0.23701230161014553,
+   "template_ce": -0.0728009059509871
+  },
+  {
+   "k": 14,
+   "n": 369,
+   "tp": 1,
+   "fp": -6,
+   "f1_pp": 0.11837363768959497,
+   "template_ce": -0.07917757947739412
+  },
+  {
+   "k": 16,
+   "n": 368,
+   "tp": 2,
+   "fp": -6,
+   "f1_pp": 0.17232775521177635,
+   "template_ce": -0.07904873655080102
+  }
+ ],
+ "holdout": [
+  {
+   "arm": "C0",
+   "physical": 364,
+   "target_only": 9,
+   "direction_only": 44,
+   "both": 6,
+   "success": 305,
+   "last_success": 306,
+   "template_promote": 0,
+   "template_demote": 1,
+   "endpoint_promote": 0,
+   "endpoint_demote": 0,
+   "build_k0": 11,
+   "build_later": 23
+  },
+  {
+   "arm": "A",
+   "physical": 352,
+   "target_only": 18,
+   "direction_only": 39,
+   "both": 4,
+   "success": 291,
+   "last_success": 291,
+   "template_promote": 1,
+   "template_demote": 1,
+   "endpoint_promote": 0,
+   "endpoint_demote": 0,
+   "build_k0": 14,
+   "build_later": 22
+  },
+  {
+   "arm": "B",
+   "physical": 349,
+   "target_only": 13,
+   "direction_only": 26,
+   "both": 2,
+   "success": 308,
+   "last_success": 309,
+   "template_promote": 0,
+   "template_demote": 0,
+   "endpoint_promote": 0,
+   "endpoint_demote": 1,
+   "build_k0": 14,
+   "build_later": 26
+  },
+  {
+   "arm": "B_FIXED",
+   "physical": 347,
+   "target_only": 7,
+   "direction_only": 32,
+   "both": 2,
+   "success": 306,
+   "last_success": 264,
+   "template_promote": 44,
+   "template_demote": 1,
+   "endpoint_promote": 0,
+   "endpoint_demote": 1,
+   "build_k0": 14,
+   "build_later": 0
+  }
+ ]
+}
