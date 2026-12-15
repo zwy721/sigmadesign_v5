@@ -1,0 +1,77 @@
+{
+ "validation": "PASS",
+ "plans": 1920,
+ "per_arm": {
+  "OLD18": {
+   "completed": 384,
+   "counts": {
+    "ok": 384
+   },
+   "steps": 6528,
+   "warnings": 4,
+   "fallbacks": 21,
+   "heads": 3840,
+   "max_atomic_step_A": 20.367694854736328,
+   "max_rotation_error": 5.4836273193359375e-06
+  },
+  "EDM25": {
+   "completed": 384,
+   "counts": {
+    "ok": 384
+   },
+   "steps": 9216,
+   "warnings": 0,
+   "fallbacks": 16,
+   "heads": 3840,
+   "max_atomic_step_A": 12.082046508789062,
+   "max_rotation_error": 5.4836273193359375e-06
+  },
+  "LOCK25": {
+   "completed": 305,
+   "counts": {
+    "ok": 305,
+    "source_disconnected": 79
+   },
+   "steps": 7320,
+   "warnings": 0,
+   "fallbacks": 0,
+   "heads": 0,
+   "max_atomic_step_A": 10.113035202026367,
+   "max_rotation_error": 5.364418029785156e-06
+  },
+  "UPDATE25": {
+   "completed": 305,
+   "counts": {
+    "ok": 305,
+    "source_disconnected": 79
+   },
+   "steps": 7320,
+   "warnings": 0,
+   "fallbacks": 14,
+   "heads": 2745,
+   "max_atomic_step_A": 10.113035202026367,
+   "max_rotation_error": 5.602836608886719e-06
+  },
+  "REF25": {
+   "completed": 354,
+   "counts": {
+    "ok": 354,
+    "reference_incompatible": 27,
+    "reference_capacity": 3
+   },
+   "steps": 8496,
+   "warnings": 0,
+   "fallbacks": 0,
+   "heads": 0,
+   "max_atomic_step_A": 12.006278038024902,
+   "max_rotation_error": 4.76837158203125e-06
+  }
+ },
+ "parents": 128,
+ "paired_sources": 305,
+ "same_initial_prediction_1_2": 384,
+ "unchanged_core_on_build": true,
+ "lock_check": "edge, option, masked graph, geometry targets each step, unchanged through output",
+ "prefix_3_4": "all first 3 updates checked bitwise",
+ "clock": "2026-12-15 22:43:21 +0800"
+}

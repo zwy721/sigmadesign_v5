@@ -1,0 +1,58 @@
+{
+ "ok": true,
+ "lock": {
+  "FROZEN.json": "45d6d5b278ab41b66e42ee29f154ac0523e3ccb1aee211dbab41233fddd50b80",
+  "code/pathway.py": "f63376eec16bb38daf70030b554f211d8a769d0ee558cd85b992ad979e6e259a",
+  "code/runner.py": "d25cd1783c9166ba7948c60429fc9e871bc6ecf38269625aa7e704c23beb19b2"
+ },
+ "protocol": "975ed93420dd2d37f16bb846f0ea25a4b25bdc2364ef7666e94313e3cccb08c9",
+ "counts": {
+  "ok": 22,
+  "source_disconnected": 2
+ },
+ "samples": [
+  [
+   100938,
+   15511
+  ],
+  [
+   104008,
+   15511
+  ],
+  [
+   100921,
+   15511
+  ],
+  [
+   138221,
+   15511
+  ],
+  [
+   150279,
+   37003
+  ],
+  [
+   195216,
+   37003
+  ]
+ ],
+ "mono_ids": [
+  195216
+ ],
+ "complete": 22,
+ "steps": 486,
+ "max_origin_error_A": 1.0662403155947686e-06,
+ "core_reset_A": 0.0,
+ "builds_checked": 158,
+ "max_dummy": 36,
+ "max_virtual": 17,
+ "triangles": 9712,
+ "mass": "unmasked nonvirtual, exact match to native per move",
+ "paired_prefix": "first 3 updates bitwise on eligible pairs",
+ "clock": "2026-12-15 21:58:36 +0800",
+ "t_dt_noise_exact": true,
+ "translation_reconstructed": true,
+ "prior_serialized": true,
+ "device": "cuda:0",
+ "seed_key": "id REAL_START seed step stream"
+}

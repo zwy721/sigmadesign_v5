@@ -1,0 +1,10 @@
+{"panel": "first32", "arm": "OLD18", "n": 96, "wall_s": 127.60990145429969, "no_output": 0, "peak_worker_MiB": 8604, "steps": 1632, "pack_limit": 4, "clock": "2026-12-15 22:01:35 +0800", "worker_count": 4}
+{"panel": "first32", "arm": "EDM25", "n": 96, "wall_s": 160.89868296310306, "no_output": 0, "peak_worker_MiB": 10028, "steps": 2304, "pack_limit": 4, "clock": "2026-12-15 22:04:16 +0800", "worker_count": 4}
+{"panel": "first32", "arm": "LOCK25", "n": 96, "wall_s": 103.77514574304223, "no_output": 14, "peak_worker_MiB": 10028, "steps": 1968, "pack_limit": 4, "clock": "2026-12-15 22:06:00 +0800", "worker_count": 4}
+{"panel": "first32", "arm": "UPDATE25", "n": 96, "wall_s": 144.4151713065803, "no_output": 14, "peak_worker_MiB": 10028, "steps": 1968, "pack_limit": 4, "clock": "2026-12-15 22:08:24 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "OLD18", "n": 288, "wall_s": 362.39643781259656, "no_output": 0, "peak_worker_MiB": 10028, "steps": 4896, "pack_limit": 4, "clock": "2026-12-15 22:14:27 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "EDM25", "n": 288, "wall_s": 451.9902425892651, "no_output": 0, "peak_worker_MiB": 10028, "steps": 6912, "pack_limit": 4, "clock": "2026-12-15 22:21:59 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "LOCK25", "n": 288, "wall_s": 278.0318865813315, "no_output": 65, "peak_worker_MiB": 10028, "steps": 5352, "pack_limit": 4, "clock": "2026-12-15 22:26:37 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "UPDATE25", "n": 288, "wall_s": 377.1379793398082, "no_output": 65, "peak_worker_MiB": 10028, "steps": 5352, "pack_limit": 4, "clock": "2026-12-15 22:32:55 +0800", "worker_count": 4}
+{"panel": "first32", "arm": "REF25", "n": 96, "wall_s": 107.4468707293272, "no_output": 6, "peak_worker_MiB": 6732, "steps": 2160, "pack_limit": 4, "clock": "2026-12-15 22:37:38 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "REF25", "n": 288, "wall_s": 305.6112694218755, "no_output": 24, "peak_worker_MiB": 6732, "steps": 6336, "pack_limit": 4, "clock": "2026-12-15 22:42:43 +0800", "worker_count": 4}

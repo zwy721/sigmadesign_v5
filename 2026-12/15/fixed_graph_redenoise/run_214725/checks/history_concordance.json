@@ -1,0 +1,11 @@
+{
+ "init_equal": 384,
+ "output_equal": 366,
+ "terminal_bits_equal": 86,
+ "old_success": 169,
+ "rerun_success": 169,
+ "old_physical": 184,
+ "rerun_physical": 185,
+ "success_flip": 0,
+ "physical_flip": 1
+}

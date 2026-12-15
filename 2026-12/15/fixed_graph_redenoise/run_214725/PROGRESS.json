@@ -1,0 +1,13 @@
+{
+ "stage": "COMPLETED",
+ "clock": "2026-12-15 22:44:30 +0800",
+ "primary_tasks": 1536,
+ "primary_outputs": 1378,
+ "diagnostic_tasks": 384,
+ "diagnostic_outputs": 354,
+ "all_motion_steps": 38880,
+ "models_frozen": true,
+ "training_steps": 0,
+ "validation": "PASS",
+ "results": "REPORT_ZH.md"
+}

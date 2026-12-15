@@ -1,0 +1,13 @@
+{
+ "records": {
+  "OLD18": 384,
+  "EDM25": 384,
+  "LOCK25": 305,
+  "UPDATE25": 305,
+  "REF25": 354
+ },
+ "nonempty_smiles": 1732,
+ "planned": 1920,
+ "raw_xyz": "world coordinates, inverse protein frame applied only at export",
+ "checks": "read SDF block, count atoms, bonds, max |round-trip| <0.0001 A"
+}

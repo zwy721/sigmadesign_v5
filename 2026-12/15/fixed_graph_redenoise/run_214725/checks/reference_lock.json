@@ -1,0 +1,8 @@
+{
+ "protocol": "975ed93420dd2d37f16bb846f0ea25a4b25bdc2364ef7666e94313e3cccb08c9",
+ "sha": {
+  "checks/reference_endpoints.json": "59454dfe925f550748f9c69ba3dbc032b685570b36afd7db6665c47321da5d94",
+  "reference.sh": "3bdf73ad9bf9aaab5d07eabb13af08efce6ff704e707583a6215f76f2d07848e",
+  "code/reference_checked.py": "4f15befc805e2505aaa484011a68dbdd8f179b4a2952fbfb657cb14e14fd8379"
+ }
+}
