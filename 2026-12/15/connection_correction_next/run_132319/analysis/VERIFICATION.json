@@ -1,0 +1,12 @@
+{
+  "trajectories": 6800,
+  "steps": 115600,
+  "updates": 15000,
+  "parents": 1384,
+  "closed_comparisons": 26,
+  "offline_arms": 6,
+  "final_test_parents": 256,
+  "final_test_seeds": 3,
+  "method": "parent resampling 10000, seed 81271",
+  "passed": true
+}

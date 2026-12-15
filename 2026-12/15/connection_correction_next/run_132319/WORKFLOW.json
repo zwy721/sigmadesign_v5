@@ -1,0 +1,85 @@
+{
+ "status": "STOPPED_AFTER_BOUNDED_REPAIR",
+ "phase": "finished",
+ "recipes": {
+  "CTRL": {
+   "family": "CTRL",
+   "stream": "ctrl",
+   "rank": 0.0,
+   "lr": 0.0001,
+   "retain": 0.0,
+   "short_bank": null
+  },
+  "FULL": {
+   "family": "FULL",
+   "stream": "full",
+   "rank": 0.0,
+   "lr": 0.0001,
+   "retain": 0.0,
+   "short_bank": null
+  },
+  "RANK": {
+   "family": "RANK",
+   "stream": "full",
+   "rank": 0.2,
+   "lr": 0.0001,
+   "retain": 0.0,
+   "short_bank": null
+  },
+  "RANK_r1": {
+   "family": "RANK",
+   "stream": "full",
+   "rank": 0.2,
+   "lr": 0.0001,
+   "retain": 0.15,
+   "short_bank": null
+  },
+  "RANK_r2": {
+   "family": "RANK",
+   "stream": "full",
+   "rank": 0.1,
+   "lr": 0.0001,
+   "retain": 0.15,
+   "short_bank": null
+  }
+ },
+ "active": [
+  "RANK_r2"
+ ],
+ "long_arm": null,
+ "exploration": false,
+ "n": 128,
+ "expanded": true,
+ "repairs": [
+  {
+   "arm": "RANK_r1",
+   "from_arm": "RANK",
+   "step": 3000,
+   "factor": "retain",
+   "value": 0.15,
+   "evidence": "RANK 3000，同状态非初态 F1 相对 CTRL -0.201 pp，补真/误删 24/48，分段净误删 {'middle': 17, 'late': 5, 'terminal': 2}。参考加噪 F1 相对 C0 -2.125 pp。闭环 physical/success 相对 CTRL -2.34/-0.52 pp。",
+   "reason": "真边损失大于补回，怀疑保真压力不足。保留原 CE 和所有负例，仅加 0.15 倍正例保留 CE，限非初态上 C0 单键分数非负的可信真边。验证误删减少且不牺牲闭环。"
+  },
+  {
+   "arm": "RANK_r2",
+   "from_arm": "RANK_r1",
+   "step": 3000,
+   "factor": "rank",
+   "value": 0.1,
+   "evidence": "RANK_r1 3000，同状态非初态 F1 相对 CTRL -0.723 pp，补真/误删 22/49，分段净误删 {'middle': 20, 'late': 5, 'terminal': 2}。参考加噪 F1 相对 C0 -1.598 pp。闭环 physical/success 相对 CTRL -3.65/-1.30 pp。",
+   "reason": "竞争对有有效监督但恢复仍弱，怀疑局部排序与原 CE 冲突。只将排名权重减半，验证真边净恢复与实际几何。"
+  }
+ ],
+ "history": [
+  "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/evaluation/dev_064_03000_FULL-RANK.json",
+  "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/evaluation/dev_128_03000_FULL-RANK.json",
+  "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/evaluation/dev_128_03000_RANK_r1.json",
+  "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/evaluation/dev_128_03000_RANK_r2.json"
+ ],
+ "refreshes": {},
+ "target": 3000,
+ "next_step": 4000,
+ "test": "COMPLETE",
+ "updated": 1797324848.693269,
+ "outcome": "STOPPED_AFTER_BOUNDED_REPAIR"
+}

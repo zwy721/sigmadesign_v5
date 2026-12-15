@@ -1,0 +1,15 @@
+{
+ "protocol": "bc1cb910021e91b6876f0d2f5eb908fa44527b4e908709436267f3b32d4309e5",
+ "config": {
+  "family": "RANK",
+  "stream": "full",
+  "rank": 0.2,
+  "lr": 0.0001,
+  "retain": 0.0,
+  "short_bank": null
+ },
+ "lr": 0.0001,
+ "source": "13f5561b50aa20c77799787a2bed5e081d0b55e37c0f07dee76e0563cf1a2608",
+ "C0": "de73c6ca5eccf93c7ea0dfa05764bdee155a02e79ac24e3d1e043baf8e07658b",
+ "native": "c620daa9377c194a6681e1a132ef395c59042c87abf9ab838d7615be8e00d273"
+}

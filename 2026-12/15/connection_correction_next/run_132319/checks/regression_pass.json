@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "source": "e7d78dbc56c51397676d5a01c8084666ec6178852f604991273579f19550c623",
+ "guards": "7b260df822fc196bd718ac86ab6b04c78160a91bbe9ca109aee285c28373077a",
+ "jobs": 8,
+ "native_failures_reproduced": 64,
+ "completed": 8,
+ "rescued": 5,
+ "events": 136,
+ "same_batch_advance_bitwise": true,
+ "roundtrip_all_decisions": true,
+ "rigid_reset_A": 0.0,
+ "r3_euler": true,
+ "deadline_s": 2700
+}

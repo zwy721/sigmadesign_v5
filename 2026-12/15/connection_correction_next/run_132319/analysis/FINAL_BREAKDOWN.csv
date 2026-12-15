@@ -1,0 +1,10 @@
+panel,arm,n,parents,physical,success,motion_success,template_net,free_net,physical_but_not_success,direction_only,target_only,both,disconnected,short_trajectory,long_trajectory,nonbond_trajectory,pocket_trajectory,escape_trajectory,changed_endpoints,changed_templates_a_b,raw_reference_success,novel_success
+dev,C0,384,128,184,169,169,4,-4,15,10,3,2,78,111,12,135,20,15,2,36,77,92
+dev,CTRL,384,128,183,161,163,1,-3,22,15,5,2,72,94,13,141,20,19,15,33,65,96
+dev,FULL,384,128,170,153,156,2,-5,17,12,4,1,79,105,23,163,22,14,21,37,61,92
+dev,RANK,384,128,174,159,161,2,-4,15,8,4,3,80,106,22,158,20,15,21,39,69,90
+dev,RANK_r1,384,128,169,156,156,3,-3,13,7,5,1,75,118,31,164,24,12,23,31,60,96
+dev,RANK_r2,384,128,165,146,149,3,-6,19,13,5,1,70,117,16,156,19,12,24,36,69,77
+test,C0,768,256,329,299,302,4,-7,30,23,7,0,170,215,37,301,68,38,10,79,184,115
+test,CTRL,768,256,322,286,290,-1,-3,36,24,8,4,176,219,53,316,66,40,40,67,171,115
+test,RANK,768,256,333,287,294,1,-8,46,27,15,4,154,211,62,318,65,33,52,76,168,119

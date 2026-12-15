@@ -1,0 +1,43 @@
+{
+ "start": 1797312199,
+ "deadline": 1797340999,
+ "status": "STOPPED_AFTER_BOUNDED_REPAIR",
+ "stage": "finished",
+ "updated": 1797324848.6941545,
+ "clock": "2026-12-15 16:54:08 +0800",
+ "left_s": 16150,
+ "logs": "logs/",
+ "steps": {
+  "RANK_r2": 3000
+ },
+ "holdout": 256,
+ "protocol": "bc1cb910021e91b6876f0d2f5eb908fa44527b4e908709436267f3b32d4309e5",
+ "completed": 8,
+ "rescued": 5,
+ "planned": 768,
+ "done": 768,
+ "eta_s": 0,
+ "elapsed_s": 997.1,
+ "errors_new": 0,
+ "last_batch_s": 18.51,
+ "all_steps": {
+  "FULL": 3000,
+  "RANK_r1": 3000,
+  "CTRL": 3000,
+  "RANK": 3000,
+  "RANK_r2": 3000
+ },
+ "final_test": "COMPLETE",
+ "active": [
+  "C0",
+  "CTRL",
+  "RANK_r2"
+ ],
+ "target": 3000,
+ "micro": 4,
+ "loss": {
+  "RANK_r2": 4.2868
+ },
+ "checkpoint": 3000,
+ "test_parents": 256
+}

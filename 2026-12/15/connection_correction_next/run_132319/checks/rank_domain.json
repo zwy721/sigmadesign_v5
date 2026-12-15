@@ -1,0 +1,44 @@
+{
+ "proof": {
+  "complete_pair_exhaustions": 144,
+  "gradient_signs": 42
+ },
+ "domain_hash": "4672512ef0b3f546c18452adb4eb4e4d6df94b27aa6a80278fa48fce6bb28b8b",
+ "source": "64bb4311cdd27e096ad5f30128dce3c11db49e4fafc56ab9d59c4325b0aeb7f8",
+ "train": {
+  "template_valid": 4368,
+  "negative": 83276,
+  "template_multi": 4149,
+  "orbit_excluded": 96042,
+  "usable_true": 4002,
+  "compatible_overlap": 25074,
+  "uncertain_molecules": 2,
+  "capacity": 32750,
+  "pool": 84535,
+  "unsupported": 2,
+  "coupled": 23,
+  "true": 4368,
+  "pattern": 51762,
+  "uncertain_pairs": 555,
+  "infeasible_wrong": 2961,
+  "infeasible_true": 11,
+  "molecules": 1000,
+  "no_pairs": 71
+ },
+ "dev": {
+  "template_valid": 133,
+  "true": 133,
+  "negative": 2268,
+  "template_multi": 126,
+  "orbit_excluded": 1975,
+  "pattern": 1771,
+  "usable_true": 122,
+  "compatible_overlap": 725,
+  "capacity": 888,
+  "pool": 2659,
+  "infeasible_wrong": 96,
+  "unsupported": 0,
+  "molecules": 32,
+  "no_pairs": 3
+ }
+}

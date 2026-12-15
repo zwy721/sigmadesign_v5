@@ -1,0 +1,76 @@
+{
+ "paired": {
+  "CTRL": {
+   "arm": "CTRL",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/CTRL/03000.pt",
+   "sha": "6438fa56b6b0d010b849563f03e9f17021edfa5ddc435b19ebae734a574df16e",
+   "model_sha": "ff2330ba5dfd23114e5db0052d65d6b6bdaa3d6ee473fefc1bfc115a413748ee",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53"
+  },
+  "RANK": {
+   "arm": "RANK",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK/03000.pt",
+   "sha": "1b5b258700971c05181616c11b51f843f958ae065b914f3ce9a5637365620f6a",
+   "model_sha": "d9eabe4b426423ef14d11bca99539c2965d2340fc747438ddcbf9057164e5aed",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53"
+  }
+ },
+ "ranking": [
+  {
+   "arm": "RANK",
+   "step": 3000,
+   "n": 128,
+   "success": 159,
+   "physical": 174,
+   "planned": 384,
+   "combined": 333
+  },
+  {
+   "arm": "RANK_r1",
+   "step": 3000,
+   "n": 128,
+   "success": 156,
+   "physical": 169,
+   "planned": 384,
+   "combined": 325
+  },
+  {
+   "arm": "FULL",
+   "step": 3000,
+   "n": 128,
+   "success": 153,
+   "physical": 170,
+   "planned": 384,
+   "combined": 323
+  },
+  {
+   "arm": "RANK_r2",
+   "step": 3000,
+   "n": 128,
+   "success": 146,
+   "physical": 165,
+   "planned": 384,
+   "combined": 311
+  }
+ ]
+}

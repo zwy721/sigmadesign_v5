@@ -1,0 +1,60 @@
+{
+ "version": "bc1cb910021e91b6876f0d2f5eb908fa44527b4e908709436267f3b32d4309e5",
+ "sampler": "7080da002e85d6f45e5d11367d37f9c83106ccd1444223d1aa3e6c244f0dd7e4",
+ "initial": {
+  "CTRL": {
+   "family": "CTRL",
+   "stream": "ctrl",
+   "rank": 0.0,
+   "lr": 0.0001,
+   "retain": 0.0,
+   "short_bank": null
+  },
+  "FULL": {
+   "family": "FULL",
+   "stream": "full",
+   "rank": 0.0,
+   "lr": 0.0001,
+   "retain": 0.0,
+   "short_bank": null
+  },
+  "RANK": {
+   "family": "RANK",
+   "stream": "full",
+   "rank": 0.2,
+   "lr": 0.0001,
+   "retain": 0.0,
+   "short_bank": null
+  }
+ },
+ "refresh_at": [
+  3000,
+  5000,
+  7000,
+  10000,
+  13000,
+  16000,
+  18000,
+  20000,
+  23000,
+  26000,
+  28000
+ ],
+ "code": {
+  "night.py": "0f5814df2cc2b706a9af348bb4c0f881c8fa0c476f1dc3673dc42b6c7685e5fd",
+  "learn.py": "5097910b0374d0367f00a2298c4d585f2d8b0e87608d8bd397fc02767ed72a9a",
+  "engine.py": "83b18a377da27628166869d44b8a9b7da9e69c2058ff69f92c4cb5a457fc96cf",
+  "roll.py": "e7d78dbc56c51397676d5a01c8084666ec6178852f604991273579f19550c623",
+  "rematch.py": "33e5065e60e2074fc041ebb81f5e213b018911f780e172e6ba642e350aea8973",
+  "competition.py": "64bb4311cdd27e096ad5f30128dce3c11db49e4fafc56ab9d59c4325b0aeb7f8",
+  "verify.py": "0b81b91131419d022cc6f332250a4b2261bbd9e21c9c76d765e5f48e91c88738",
+  "offline.py": "860319045a35598a78ab46de9b6eb8f079c7cd06b3ed4bc9ea08f8897dba72ac",
+  "metrics.py": "38dca6f3433be33e6ae4f54b632b713eecffe3e969ab2526c51785b0eeba48cf",
+  "streams.py": "65cc9c823cde7976b0527faac4e3ab36fab08e953a612445c0544c39d6179e90",
+  "data.py": "4b4568f17def6f946ddf6161eca5702a098741516e55fc54432ebdde976d2172"
+ },
+ "entry": "1ba217e5d919ef3634a69b3438ef29b820470006b292d0a833061d50ad31c60b",
+ "schedule": "All 1000 parents exactly 4 observations/1k. Two visits at paired t, 2 observations each. CTRL 1/4 real middle replay and 3/4 marginal. Same-frame marginal seed1 paired with replay. For candidate two real priors per prior visit. Half replay from 256 rotating training parents only after promotion, or diagnostic repair if offline/online mismatch.",
+ "revisions": "restart from C0. On development evidence: first resolve low rank coverage, else offline gain vs CTRL but online deterioration -> current replay; net hits lost and deletions -> +0.15 CE on C0-confident true edges only k>0; forgetting -> halve LR; isolated rank trade-off -> halve rank weight. One factor at a time. Control kept with identical streams. After one long family no second long candidate.",
+ "best": "rank sum physical+success then physical then earlier and FULL on largest common nested panel. No 1k selection. No thresholds changed. New test C0 + CTRL + selected, no FIXED."
+}

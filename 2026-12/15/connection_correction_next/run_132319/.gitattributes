@@ -1,0 +1,5 @@
+# Preserve bytes of tables and signatures.
+* -text
+*.csv whitespace=cr-at-eol
+# Keep exact archived source bytes for TRAIN_LOCK.json.
+code/*.py whitespace=-blank-at-eof

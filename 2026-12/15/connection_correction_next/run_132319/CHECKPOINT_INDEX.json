@@ -1,0 +1,477 @@
+{
+ "protocol": "bc1cb910021e91b6876f0d2f5eb908fa44527b4e908709436267f3b32d4309e5",
+ "best": {
+  "CTRL": {
+   "arm": "CTRL",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/CTRL/03000.pt",
+   "sha": "6438fa56b6b0d010b849563f03e9f17021edfa5ddc435b19ebae734a574df16e",
+   "model_sha": "ff2330ba5dfd23114e5db0052d65d6b6bdaa3d6ee473fefc1bfc115a413748ee",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53"
+  },
+  "RANK": {
+   "arm": "RANK",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK/03000.pt",
+   "sha": "1b5b258700971c05181616c11b51f843f958ae065b914f3ce9a5637365620f6a",
+   "model_sha": "d9eabe4b426423ef14d11bca99539c2965d2340fc747438ddcbf9057164e5aed",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53"
+  }
+ },
+ "checkpoints": [
+  {
+   "arm": "CTRL",
+   "step": 1000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/CTRL/01000.pt",
+   "sha": "4656bec4caae2a9b629ff6b1ba6149f5e2430bf7f55ed4482cad26b5379297b0",
+   "model_sha": "120a5dd9255b0dfeeb14ded8cae96e327f5790e4732070b15d1ace721afe658b",
+   "cursor": 1000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "94222ca264d66e06f4168f9bdde730dd4f80ecf2d3641d55df72d28b238f10a3",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 32,
+     "planned": 32
+    },
+    {
+     "test": false,
+     "n": 32,
+     "planned": 32
+    },
+    {
+     "test": false,
+     "n": 32,
+     "planned": 32
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "CTRL",
+   "step": 2000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/CTRL/02000.pt",
+   "sha": "61d173139fe7c72fa0e800bd803d0e8957b786e08414f8b1b7550edf79374878",
+   "model_sha": "7e48b0db2d5271df1586ccc38d5d6e9ea955f3652eddf0d5594f22e149b5475e",
+   "cursor": 2000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "5e7d062cde89b3e997f31d15875d4acf7c1d736ad4a130748c31e15fd29a3178",
+   "closed_evaluations": [],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "CTRL",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/CTRL/03000.pt",
+   "sha": "6438fa56b6b0d010b849563f03e9f17021edfa5ddc435b19ebae734a574df16e",
+   "model_sha": "ff2330ba5dfd23114e5db0052d65d6b6bdaa3d6ee473fefc1bfc115a413748ee",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 64,
+     "planned": 192
+    },
+    {
+     "test": false,
+     "n": 128,
+     "planned": 384
+    },
+    {
+     "test": false,
+     "n": 128,
+     "planned": 384
+    },
+    {
+     "test": false,
+     "n": 128,
+     "planned": 384
+    },
+    {
+     "test": true,
+     "n": 256,
+     "planned": 768
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": true,
+   "selected": true,
+   "latest": true
+  },
+  {
+   "arm": "FULL",
+   "step": 1000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/FULL/01000.pt",
+   "sha": "9b564b1ddd7ebcf68bcfab64f711ae5d230cb2932db7c5ecdf9c0d55dfef571d",
+   "model_sha": "83294450bd7a8464de713e53a81156e36e004354029df783f20a67f980a0fa8f",
+   "cursor": 1000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "94222ca264d66e06f4168f9bdde730dd4f80ecf2d3641d55df72d28b238f10a3",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 32,
+     "planned": 32
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "FULL",
+   "step": 2000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/FULL/02000.pt",
+   "sha": "f112ef77a4fe0bba76cf249671ff87a76c91b528e0084a4529f74b32a71e94e5",
+   "model_sha": "af08b1945493cc4c324b38151bb941e7963781300c0eca5657ebac0cd679197d",
+   "cursor": 2000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "5e7d062cde89b3e997f31d15875d4acf7c1d736ad4a130748c31e15fd29a3178",
+   "closed_evaluations": [],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "FULL",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/FULL/03000.pt",
+   "sha": "c85b7d5505a1a1b53894403e293c4e431f050ff3cd42e1195355b4a22a78f9f3",
+   "model_sha": "1717cd84a57f35e5cec5287e2e97562318c82b918d08819d4829236784a3fdc0",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 64,
+     "planned": 192
+    },
+    {
+     "test": false,
+     "n": 128,
+     "planned": 384
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": true,
+   "selected": false,
+   "latest": true
+  },
+  {
+   "arm": "RANK",
+   "step": 1000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK/01000.pt",
+   "sha": "a9a7c4fc17f4199ce6ef9e9451b0f86207a4ee5f98c62402bfb04987f8c0d1ce",
+   "model_sha": "09c710995904c134d2a29c6a9c9b3ecb834b90f3ab6ea0edef76bbd78198ad96",
+   "cursor": 1000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "94222ca264d66e06f4168f9bdde730dd4f80ecf2d3641d55df72d28b238f10a3",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 32,
+     "planned": 32
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "RANK",
+   "step": 2000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK/02000.pt",
+   "sha": "c3177812c59e60542ed785b89ed3d380ace40595a7167b4222ed145bd3b83dda",
+   "model_sha": "09b744c2f804473199037953cbe023de8bfb2818942302404e8ce394f70189d5",
+   "cursor": 2000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "5e7d062cde89b3e997f31d15875d4acf7c1d736ad4a130748c31e15fd29a3178",
+   "closed_evaluations": [],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "RANK",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK/03000.pt",
+   "sha": "1b5b258700971c05181616c11b51f843f958ae065b914f3ce9a5637365620f6a",
+   "model_sha": "d9eabe4b426423ef14d11bca99539c2965d2340fc747438ddcbf9057164e5aed",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 64,
+     "planned": 192
+    },
+    {
+     "test": false,
+     "n": 128,
+     "planned": 384
+    },
+    {
+     "test": true,
+     "n": 256,
+     "planned": 768
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": true,
+   "selected": true,
+   "latest": true
+  },
+  {
+   "arm": "RANK_r1",
+   "step": 1000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK_r1/01000.pt",
+   "sha": "db24714de818e2fa1fb21430b15287980224750f663fad951616a39e075807e8",
+   "model_sha": "6e23c97d30783ddb37d53c9f9995acec804e0e0502bf678c56af720ebea874f8",
+   "cursor": 1000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "94222ca264d66e06f4168f9bdde730dd4f80ecf2d3641d55df72d28b238f10a3",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 32,
+     "planned": 32
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "RANK_r1",
+   "step": 2000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK_r1/02000.pt",
+   "sha": "d7572d8b62d3c46523236583bde02ee8d7b172b5103d9f8f3f471d4fe3040b03",
+   "model_sha": "60a067029441570005203779d123e877a0a311cfcd31dd61bb46c9cb63657a19",
+   "cursor": 2000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "5e7d062cde89b3e997f31d15875d4acf7c1d736ad4a130748c31e15fd29a3178",
+   "closed_evaluations": [],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "RANK_r1",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK_r1/03000.pt",
+   "sha": "b1ab9d6ab96ef474257f3130e2276531fa18c83d4b2e6a769f67f82204443abd",
+   "model_sha": "1e3cdf4c265ff1762f1fdf46f975ced80710668b34c12713e8840f4e922782e4",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 128,
+     "planned": 384
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": true,
+   "selected": false,
+   "latest": true
+  },
+  {
+   "arm": "RANK_r2",
+   "step": 1000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK_r2/01000.pt",
+   "sha": "136eb5dd69a66277e555c9ed5c2dcc8f51c733e5c9b5cc5d87739d51f2d00e5f",
+   "model_sha": "0140bc679e929237e4d04cf13176b37f7b0918db7ac4fc89a533a51ceccef100",
+   "cursor": 1000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "94222ca264d66e06f4168f9bdde730dd4f80ecf2d3641d55df72d28b238f10a3",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 32,
+     "planned": 32
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "RANK_r2",
+   "step": 2000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK_r2/02000.pt",
+   "sha": "e0445cf8174b53678ab1f443908a5b3d9a5fca144f48bbbc24fa083688ba594d",
+   "model_sha": "1b81aa0bf49bae8aa9c2796dfc6ba2f0286b1efb7e79bbb84674b390b2486309",
+   "cursor": 2000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "5e7d062cde89b3e997f31d15875d4acf7c1d736ad4a130748c31e15fd29a3178",
+   "closed_evaluations": [],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": false,
+   "selected": false,
+   "latest": false
+  },
+  {
+   "arm": "RANK_r2",
+   "step": 3000,
+   "path": "<PROJECT>/experiments/2026-12/15/connection_correction_next/run_132319/models/RANK_r2/03000.pt",
+   "sha": "e5103bacab9b45771fe0445a6375027d1f52971c6d6a1372c2a1a696ccde6efe",
+   "model_sha": "742544b734a2c7835d85684035b9795704f5d6de66412028873b1241ac1f4697",
+   "cursor": 3000,
+   "state_in_file": [
+    "decoder",
+    "optimizer",
+    "rng",
+    "plans",
+    "spec",
+    "micro"
+   ],
+   "plan": "f1ebbcd44e312bc5f3949f56b9e359a34df3db33007b194976935eea8f50ff53",
+   "closed_evaluations": [
+    {
+     "test": false,
+     "n": 128,
+     "planned": 384
+    }
+   ],
+   "fixed_state_evaluated": true,
+   "fully_evaluated": true,
+   "selected": false,
+   "latest": true
+  }
+ ],
+ "training_lock": "13f5561b50aa20c77799787a2bed5e081d0b55e37c0f07dee76e0563cf1a2608"
+}

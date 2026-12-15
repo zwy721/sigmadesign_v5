@@ -1,0 +1,47 @@
+{
+ "old_protocol": "63b4bc79543b860c5bcba6fac1ea11f6d80a332cfb3c18fe8020a992ac0b115c",
+ "new_protocol": "bc1cb910021e91b6876f0d2f5eb908fa44527b4e908709436267f3b32d4309e5",
+ "groups": {
+  "unaffected": {
+   "planned": 1832,
+   "failed_now": 0,
+   "physical_old": 814,
+   "physical_new": 814,
+   "success_old": 678,
+   "success_new": 678,
+   "output_different": 0,
+   "terminal_different": 0,
+   "first_different": 0,
+   "physical_different": 0,
+   "success_different": 0
+  },
+  "old_failure": {
+   "planned": 64,
+   "failed_now": 0,
+   "physical_old": 0,
+   "physical_new": 16,
+   "success_old": 0,
+   "success_new": 13,
+   "output_different": 64,
+   "terminal_different": 64,
+   "first_different": 26,
+   "physical_different": 16,
+   "success_different": 13,
+   "before_any_change": 0
+  },
+  "shared_batch": {
+   "planned": 104,
+   "failed_now": 0,
+   "physical_old": 33,
+   "physical_new": 35,
+   "success_old": 29,
+   "success_new": 30,
+   "output_different": 6,
+   "terminal_different": 101,
+   "first_different": 0,
+   "physical_different": 2,
+   "success_different": 1,
+   "before_any_change": 0
+  }
+ }
+}

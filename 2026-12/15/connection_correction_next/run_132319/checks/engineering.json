@@ -1,0 +1,14 @@
+{
+ "n": 2000,
+ "failed_before": 64,
+ "failed_now": 0,
+ "retried": 63,
+ "rescued": 64,
+ "success_before": 707,
+ "success_now": 721,
+ "physical_before": 847,
+ "physical_now": 865,
+ "rescued_success": 13,
+ "rescued_physical": 16,
+ "other_terminal_changes": 101
+}

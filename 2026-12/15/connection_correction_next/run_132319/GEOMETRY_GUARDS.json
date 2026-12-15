@@ -1,0 +1,207 @@
+{
+ "protocol": "63b4bc79543b860c5bcba6fac1ea11f6d80a332cfb3c18fe8020a992ac0b115c",
+ "formula": {
+  "phases": [
+   [
+    0,
+    3
+   ],
+   [
+    4,
+    10
+   ],
+   [
+    11,
+    16
+   ]
+  ],
+  "metrics": [
+   "centroid_step_A",
+   "atom_step_A",
+   "max_radius_A",
+   "atom_radius_A"
+  ],
+  "warning_floors": [
+   [
+    9,
+    13,
+    17,
+    24
+   ],
+   [
+    4,
+    7,
+    16,
+    23
+   ],
+   [
+    2,
+    4,
+    15,
+    22
+   ]
+  ],
+  "severe_floors": [
+   [
+    16,
+    23,
+    26,
+    36
+   ],
+   [
+    9,
+    14,
+    24,
+    34
+   ],
+   [
+    5,
+    8,
+    22,
+    32
+   ]
+  ],
+  "screen_caps": [
+   [
+    22,
+    32,
+    36,
+    45
+   ],
+   [
+    14,
+    23,
+    34,
+    43
+   ],
+   [
+    9,
+    14,
+    32,
+    42
+   ]
+  ],
+  "formula": "warn=max(floor,1.35*p99,4*noise_sd), severe=max(floor,2*p99,1.15*max,6*noise_sd); reject calibration if above screen caps. severe radius hard safety, separate from late escape. persistent=three consecutive outward increases of same COM above warning radius, total increase >4A. rotation/det/orthogonality 1e-3. No clamping."
+ },
+ "unit": "angstrom",
+ "reference": "C0 paired regression, screen before fit",
+ "rationale": "floors protect against near-zero final dt and against overreacting to rare valid rotations. Per-step maximum over all fragments. Noise sd is the per-axis R3 innovation. No adjustment of terminal criteria.",
+ "stages": [
+  {
+   "k": [
+    0,
+    3
+   ],
+   "samples": 150,
+   "step_noise_sd_A": [
+    0.49216654896736145,
+    0.37419962882995605,
+    0.27951571345329285,
+    0.2046283334493637
+   ],
+   "p99": {
+    "centroid_step_A": 13.599314661025993,
+    "atom_step_A": 13.60731017112731,
+    "max_radius_A": 7.717343845367431,
+    "atom_radius_A": 8.658338308334347
+   },
+   "maxima": {
+    "centroid_step_A": 14.088226318359375,
+    "atom_step_A": 14.088226318359375,
+    "max_radius_A": 7.748234272003174,
+    "atom_radius_A": 8.833540916442871
+   },
+   "warning": {
+    "centroid_step_A": 18.35907479238509,
+    "atom_step_A": 18.36986873102187,
+    "max_radius_A": 17,
+    "atom_radius_A": 24
+   },
+   "severe": {
+    "centroid_step_A": 22,
+    "atom_step_A": 27.21462034225462,
+    "max_radius_A": 26,
+    "atom_radius_A": 36
+   }
+  },
+  {
+   "k": [
+    4,
+    10
+   ],
+   "samples": 249,
+   "step_noise_sd_A": [
+    0.14638523757457733,
+    0.10195612907409668,
+    0.06882158666849136,
+    0.04476061090826988,
+    0.027837615460157394,
+    0.016389282420277596,
+    0.009010168723762035
+   ],
+   "p99": {
+    "centroid_step_A": 2.766376819610597,
+    "atom_step_A": 3.0747150802612304,
+    "max_radius_A": 11.953883666992189,
+    "atom_radius_A": 12.593488311767578
+   },
+   "maxima": {
+    "centroid_step_A": 3.1958634853363037,
+    "atom_step_A": 3.24558687210083,
+    "max_radius_A": 12.508808135986328,
+    "atom_radius_A": 13.9037446975708
+   },
+   "warning": {
+    "centroid_step_A": 4,
+    "atom_step_A": 7,
+    "max_radius_A": 16.137742950439456,
+    "atom_radius_A": 23
+   },
+   "severe": {
+    "centroid_step_A": 9,
+    "atom_step_A": 14,
+    "max_radius_A": 24,
+    "atom_radius_A": 34
+   }
+  },
+  {
+   "k": [
+    11,
+    16
+   ],
+   "samples": 210,
+   "step_noise_sd_A": [
+    0.004537889268249273,
+    0.002037184080109,
+    0.0007828309899196029,
+    0.00024138331355061382,
+    5.195503035793081e-05,
+    4.407233063830063e-06
+   ],
+   "p99": {
+    "centroid_step_A": 0.5404345762729644,
+    "atom_step_A": 0.707054755091667,
+    "max_radius_A": 13.029537963867188,
+    "atom_radius_A": 14.435140390396118
+   },
+   "maxima": {
+    "centroid_step_A": 0.683678150177002,
+    "atom_step_A": 0.9397919178009033,
+    "max_radius_A": 13.041757583618164,
+    "atom_radius_A": 14.447410583496094
+   },
+   "warning": {
+    "centroid_step_A": 2,
+    "atom_step_A": 4,
+    "max_radius_A": 17.589876251220705,
+    "atom_radius_A": 22
+   },
+   "severe": {
+    "centroid_step_A": 5,
+    "atom_step_A": 8,
+    "max_radius_A": 26.059075927734376,
+    "atom_radius_A": 32
+   }
+  }
+ ]
+}

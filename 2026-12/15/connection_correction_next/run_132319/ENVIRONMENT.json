@@ -1,0 +1,28 @@
+{
+ "system": {
+  "torch": "2.11.0+cu128",
+  "torch-geometric": "2.8.0",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "rdkit": "2026.3.3",
+  "e3nn": "0.6.0"
+ },
+ "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+ "allocation": {
+  "utc": 1797312373.0956256,
+  "physical": 7,
+  "logical": "cuda:0",
+  "uuid": "<GPU_UUID>",
+  "torch": "2.11.0+cu128",
+  "hardware": "index, name, uuid, memory.total [MiB], memory.free [MiB], mig.mode.current, utilization.gpu [%]\n7, NVIDIA A100-SXM4-80GB, <GPU_UUID>, 81920 MiB, 80629 MiB, Disabled, 1 %\n",
+  "python": "<HOME>/anaconda3/envs/sigmadock/bin/python",
+  "free": 84545372160,
+  "total": 85095874560,
+  "cuda": "12.8",
+  "note": "synchronized tensor probe only"
+ },
+ "code": "93c230659850246e37a7628b634c161f9e3fff21a3eeb8ecee582f78156a57fb",
+ "local_git": null,
+ "configuration": "FP32, no autocast, TF32 disabled",
+ "reference": "Source checksums in PROTOCOL.json, SAMPLER.json, TRAIN_LOCK.json are for original server files."
+}
