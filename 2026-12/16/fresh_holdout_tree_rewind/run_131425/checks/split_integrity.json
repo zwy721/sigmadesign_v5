@@ -1,0 +1,172 @@
+{
+ "pool_parents": 8200,
+ "eligible_bucket_counts": {
+  "4": 406,
+  "8": 263,
+  "9": 233,
+  "1": 388,
+  "2": 344,
+  "5": 383,
+  "0": 403,
+  "7": 392,
+  "6": 370,
+  "3": 370
+ },
+ "singletons_skipped": 0,
+ "parents": 256,
+ "complexes": 256,
+ "scaffolds": 246,
+ "historical_matched": 228,
+ "strata": {
+  "7+": 78,
+  "2-3": 40,
+  "4-6": 138
+ },
+ "N": {
+  "7": 29,
+  "3": 29,
+  "8": 25,
+  "12": 3,
+  "6": 36,
+  "2": 11,
+  "5": 58,
+  "11": 5,
+  "9": 9,
+  "4": 44,
+  "10": 6,
+  "18": 1
+ },
+ "C0": {
+  "1": 256
+ },
+ "selected_bucket": {
+  "8": 141,
+  "9": 115
+ },
+ "sources": {
+  "experiments/2026-12/13/connection_training_route/runs/LINEAGE.json": "d0184c097da674664e648584f72dda39f0e5fa62c305672c7406d0fd0f243927",
+  "experiments/2026-12/13/connection_training_route/runs/PARENT_HISTORY.csv": "a1ea2a1d87298f8a2c93d25884845f036bf2dbafb52427f7a4158b6726fb3269",
+  "2026-12/14/native_condition_joint_retest/INPUT_MANIFEST.csv": "6e6eccee8d9e952c7dbdc32cce9b35c1c9bda5aa18cf4d92105a928c65710d2b",
+  "experiments/2026-12/12/library_label_fix/runs/plans.jsonl.gz": "68648b8f5f6e1e0120fdabd492f1d2fcaebba2e0593f35d21180053d79e4b2fa",
+  "experiments/2026-12/12/library_label_fix/runs/label_before_after.csv": "40d04db0066e463230bd8b6556f627cbdc5427bd087703b5c21796395479386b",
+  "experiments/2026-12/13/connection_training_route/scripts/history.py": "bb139912fe50b64e023c648e9ba764b080549bfa5caab45df33ec1e85f15a8c1",
+  "experiments/2026-12/15/replay_native_overnight/run_002233/SPLITS.csv": "59d9d54fa634fa707b7c27199a5e03bbe4029c6ebcd6696dfc1b25c3595ae098",
+  "experiments/2026-12/15/connection_correction_next/run_132319/SPLITS.csv": "4c89d608fda3a5788e8a12e5c07c8e4a19f0a0cfd20e7756e6b06f37727866fa",
+  "experiments/2026-12/13/connection_autonomous_overnight/runs/manifest.json": "8780a5cc33132ac7c2c53ed1172d1a31fd38296809dbfd4472d3c7e2835051ff",
+  "experiments/2026-12/13/connection_training_route/runs/manifest.json": "8780a5cc33132ac7c2c53ed1172d1a31fd38296809dbfd4472d3c7e2835051ff",
+  "experiments/2026-12/13/shared_connector_joint/runs/baseline_attempt1/manifest.json": "8780a5cc33132ac7c2c53ed1172d1a31fd38296809dbfd4472d3c7e2835051ff",
+  "experiments/2026-12/13/shared_connector_joint/runs/manifest.json": "8780a5cc33132ac7c2c53ed1172d1a31fd38296809dbfd4472d3c7e2835051ff",
+  "experiments/2026-12/13/template_shared_gradient_ablation/runs/manifest.json": "8780a5cc33132ac7c2c53ed1172d1a31fd38296809dbfd4472d3c7e2835051ff",
+  "runs/edge_score_calibration_20261213_112211/SPLIT.json": "9a59b48450fed4a28245750ccab3a4c87794ba82d7cf5fe5b4382b6a9890b1a5"
+ },
+ "panels": {
+  "run_002233_train": {
+   "rows": 1000,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "run_002233_dev": {
+   "rows": 128,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "run_002233_test": {
+   "rows": 256,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "run_132319_test": {
+   "rows": 256,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "connection_autonomous_overnight/runs/manifest.json_holdout": {
+   "rows": 128,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "connection_autonomous_overnight/runs/manifest.json_diagnostic": {
+   "rows": 100,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "connection_training_route/runs/manifest.json_holdout": {
+   "rows": 128,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "connection_training_route/runs/manifest.json_diagnostic": {
+   "rows": 100,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "shared_connector_joint/runs/baseline_attempt1/manifest.json_holdout": {
+   "rows": 128,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "shared_connector_joint/runs/baseline_attempt1/manifest.json_diagnostic": {
+   "rows": 100,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "shared_connector_joint/runs/manifest.json_holdout": {
+   "rows": 128,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "shared_connector_joint/runs/manifest.json_diagnostic": {
+   "rows": 100,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "template_shared_gradient_ablation/runs/manifest.json_holdout": {
+   "rows": 128,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "template_shared_gradient_ablation/runs/manifest.json_diagnostic": {
+   "rows": 100,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "calibration_fit": {
+   "rows": 512,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "calibration_check": {
+   "rows": 128,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "native_DEV": {
+   "rows": 10,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  },
+  "native_MAIN": {
+   "rows": 64,
+   "parent_overlap": 0,
+   "scaffold_overlap": 0,
+   "canonical_overlap": 0
+  }
+ }
+}

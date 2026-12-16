@@ -1,0 +1,38 @@
+{
+  "protocol_unchanged": true,
+  "paired_ci_checks": 50,
+  "chemical_checks": {
+    "SANITIZE_NONE": 2994
+  },
+  "export_status": "sanitize read back separately from masked connected score",
+  "disconnected_sanitized": 336,
+  "motion": {
+    "OLD18_ORIG": {
+      "steps": 13056,
+      "max_atom_step_A": 19.00275230407715,
+      "max_rotation_error": 4.291534423828125e-06,
+      "warnings": {
+        "centroid_step_A": 9,
+        "atom_step_A": 1
+      },
+      "max_refresh_jump": 0.0
+    },
+    "OLD18_TREE": {
+      "steps": 13056,
+      "max_atom_step_A": 19.040876388549805,
+      "max_rotation_error": 4.76837158203125e-06,
+      "warnings": {
+        "centroid_step_A": 8,
+        "atom_step_A": 1
+      },
+      "max_refresh_jump": 0.0
+    },
+    "OLD18_TREE_RW_UNCOND": {
+      "steps": 6210,
+      "max_atom_step_A": 2.17390775680542,
+      "max_rotation_error": 5.9604644775390625e-06,
+      "warnings": {},
+      "max_refresh_jump": 0.0
+    }
+  }
+}

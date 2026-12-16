@@ -1,0 +1,19 @@
+{
+  "stage": "COMPLETED",
+  "clock": "2026-12-16 14:14:18 +0800",
+  "records": {
+    "OLD18_ORIG": 768,
+    "OLD18_TREE": 768,
+    "OLD18_TREE_RW_UNCOND": 690,
+    "OLD18_TREE_RW_TRIG": 768
+  },
+  "planned_per_arm": 768,
+  "parents": 256,
+  "scored_per_arm": 768,
+  "rewound": 690,
+  "skipped_disconnected": 78,
+  "trig": 319,
+  "promoted": false,
+  "reason": "C0_miss empty",
+  "report": "REPORT_ZH.md"
+}

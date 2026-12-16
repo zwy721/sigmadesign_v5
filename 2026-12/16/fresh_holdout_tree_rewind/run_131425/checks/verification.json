@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "records": {
+  "OLD18_ORIG": 768,
+  "OLD18_TREE": 768,
+  "OLD18_TREE_RW_UNCOND": 690,
+  "OLD18_TREE_RW_TRIG": 768
+ },
+ "total_readback": 2994,
+ "max_atom_error_A": 8.577145220205812e-05,
+ "independent_rawscore_mismatches": 0,
+ "trajectories": 2304,
+ "policies": 768,
+ "stop": false,
+ "lock": "ad580c705b0226ef0fa79aeed4497f958a322c3abc246c363802b2d5ab292ac9"
+}

@@ -1,0 +1,25 @@
+{
+  "exposure": {
+    "original": {
+      "route_pool_graphs": 8199,
+      "fresh_parent_hits": 256,
+      "fresh_exact_complex_hits": 256
+    },
+    "template": {
+      "route_pool_graphs": 4612,
+      "fresh_parent_hits": 140,
+      "fresh_exact_complex_hits": 26
+    },
+    "edge": {
+      "route_pool_graphs": 8200,
+      "fresh_parent_hits": 256,
+      "fresh_exact_complex_hits": 256
+    }
+  },
+  "covered": {
+    "experiments/2026-12/13/joint_batch_eval/runs/step3000_batch8_chunk16384_1797137873897154048/evaluation_inputs.json": {
+      "sha": "e412f6d29b268f284a747ba9dc94f9c5337502ef71d674fc7cfeab37a7f35029",
+      "ids": 228
+    }
+  }
+}
