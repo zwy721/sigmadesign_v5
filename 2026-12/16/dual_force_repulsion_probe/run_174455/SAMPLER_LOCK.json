@@ -1,0 +1,8 @@
+{
+ "FROZEN.json": "0789b1b7451c78be6917c80a064afcdd5a790a1749529d9c0816ddcf0024ca7a",
+ "code/runner.py": "3befefca6db743e4c94a8ef3d064c35e60e9439e2a461e00fbf6613578cf526e",
+ "code/lock.py": "b8e121aa3f26f0e0c27b0848e0ec66bc2011092d49d76b16ec696010327f92eb",
+ "execute.sh": "ebf7cb2ab64233aaa6214ad4fa6e5ba98a39029d4e3dbb26a1ad2344810f7033",
+ "checks/cpu.json": "542a611639e57abb595df4f797a449973ea0f0ddae68e5becd428f937f1bc001",
+ "checks/calibration.json": "d8b2625a25bc790372666f31447ff86b33d03d6c4bbf1b56e26a3547d7c23c1d"
+}

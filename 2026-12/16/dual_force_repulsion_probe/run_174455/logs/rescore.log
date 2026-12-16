@@ -1,0 +1,17 @@
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+rescored 48
+rescored 96
+rescored 144
+rescored 192
+rescored 240
+rescored 288
+rescored 336
+rescored 384
+{'protocol': '43f1fc4d7d586a130ad05de44f7bff80cb121ef14052c04aeef3fb69a5c2d599', 'calibration': 'd8b2625a25bc790372666f31447ff86b33d03d6c4bbf1b56e26a3547d7c23c1d', 'winner': 'L', 'planned': 384, 'pairs': 384, 'cpu_rescored': 4123, 'new_attempts': 3072, 'new_updates': 35769, 'warnings': 4, 'maxima': {'max_rotation_rad': 0.1199173852801323, 'max_translation_A': 0.199983611702919, 'max_local_A': 2.363592830079142e-05, 'max_ortho_det': 7.62939453125e-06}, 'prefix_matches': 765, 'prefix_n': 765}

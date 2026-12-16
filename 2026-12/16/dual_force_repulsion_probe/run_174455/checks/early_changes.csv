@@ -1,0 +1,7 @@
+arm,panel,n,same_pre,changed_endpoint
+R_W2_MAIN,all,381,381,0
+R_W2_MAIN,first32,93,93,0
+R_W2_MAIN,next96,288,288,0
+P_W2_MAIN,all,384,384,65
+P_W2_MAIN,first32,96,96,10
+P_W2_MAIN,next96,288,288,55

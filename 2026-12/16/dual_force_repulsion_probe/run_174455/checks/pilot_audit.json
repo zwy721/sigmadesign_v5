@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "protocol": "43f1fc4d7d586a130ad05de44f7bff80cb121ef14052c04aeef3fb69a5c2d599",
+ "outputs": 1303,
+ "new_trajectories": 1056,
+ "steps": 11361,
+ "sampled_scores": 1209,
+ "events_checked": 5565,
+ "prefix": {
+  "P_W2_MAIN_before_force_same": 96,
+  "R_W2_MAIN_before_force_same": 93
+ }
+}

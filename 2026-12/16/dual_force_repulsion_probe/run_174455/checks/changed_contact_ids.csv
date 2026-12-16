@@ -1,0 +1,1464 @@
+id,seed,parent,stratum,panel,left,right,metric,added_ids,removed_ids
+184916,14317,854,2-3,first32,R_W1,R_BASE,bad_length,[],[0]
+184916,14317,854,2-3,first32,R_W1,R_BASE,hard_overlaps,[],"[[0, 2]]"
+184916,14317,854,2-3,first32,R_W2,R_BASE,bad_length,[],[0]
+184916,14317,854,2-3,first32,R_W2,R_BASE,hard_overlaps,[],"[[0, 2]]"
+184916,28109,854,2-3,first32,R_W1,R_BASE,bad_length,[],[0]
+184916,28109,854,2-3,first32,R_W1,R_BASE,hard_overlaps,[],"[[0, 2]]"
+184916,28109,854,2-3,first32,R_W2,R_BASE,bad_length,[],[0]
+184916,28109,854,2-3,first32,R_W2,R_BASE,hard_overlaps,[],"[[0, 2]]"
+171321,14317,8333,7+,first32,R_W1,R_BASE,bad_length,[],[102]
+171321,14317,8333,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[3, 31], [4, 31], [9, 21], [10, 21]]"
+171321,14317,8333,7+,first32,R_W1,R_BASE,hard_overlaps,[],"[[3, 30], [3, 31], [5, 29], [10, 20], [10, 21], [12, 14]]"
+171321,14317,8333,7+,first32,R_W2,R_BASE,bad_length,[],[102]
+171321,14317,8333,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[3, 30], [3, 31], [4, 31], [9, 21], [10, 21], [12, 14]]"
+171321,14317,8333,7+,first32,R_W2,R_BASE,hard_overlaps,[],"[[3, 30], [3, 31], [5, 29], [10, 20], [10, 21], [12, 14]]"
+171321,14317,8333,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[3, 31], [9, 21], [10, 21]]"
+171321,14317,8333,7+,first32,R_W1,R_ZERO,hard_overlaps,[],"[[3, 31], [10, 20], [10, 21]]"
+171321,14317,8333,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[3, 30], [3, 31], [9, 21], [10, 21], [12, 14]]"
+171321,14317,8333,7+,first32,R_W2,R_ZERO,hard_overlaps,[],"[[3, 31], [10, 20], [10, 21]]"
+171321,14317,8333,7+,first32,R_W2,R_W1,nonbond_clashes,[],"[[3, 30], [12, 14]]"
+171321,14317,8333,7+,first32,P_W2_MAIN,P_BASE,bad_length,"[129, 284]",[]
+171321,14317,8333,7+,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[23, 46], [24, 46], [25, 45], [25, 46], [26, 43], [26, 44], [26, 45], [26, 46], [27, 44], [27, 45]]",[]
+171321,14317,8333,7+,first32,P_W2_MAIN,P_BASE,hard_overlaps,"[[24, 29], [24, 46], [25, 46], [26, 44], [26, 45], [27, 44]]",[]
+171321,14317,8333,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[284],[]
+171321,14317,8333,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[22, 27], [23, 46], [24, 46], [25, 42], [25, 46], [26, 42], [26, 43], [27, 42], [27, 43]]",[]
+171321,14317,8333,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[24, 46], [26, 42]]",[]
+171321,14317,8333,7+,first32,P_W2_UNCOND,P_W1_UNCOND,bad_length,[284],[]
+171321,14317,8333,7+,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[22, 27], [23, 46], [24, 46], [25, 42], [25, 46], [26, 42], [26, 43], [27, 42], [27, 43]]",[]
+171321,14317,8333,7+,first32,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[24, 46], [26, 42]]",[]
+171321,14317,8333,7+,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,"[129, 284]",[]
+171321,14317,8333,7+,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[23, 46], [24, 46], [25, 45], [25, 46], [26, 43], [26, 44], [26, 45], [26, 46], [27, 44], [27, 45]]",[]
+171321,14317,8333,7+,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[24, 29], [24, 46], [25, 46], [26, 44], [26, 45], [27, 44]]",[]
+171321,14317,8333,7+,first32,P_W2_TRIG,P_W1_TRIG,bad_length,"[129, 284]",[]
+171321,14317,8333,7+,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[23, 46], [24, 46], [25, 45], [25, 46], [26, 43], [26, 44], [26, 45], [26, 46], [27, 44], [27, 45]]",[]
+171321,14317,8333,7+,first32,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[24, 29], [24, 46], [25, 46], [26, 44], [26, 45], [27, 44]]",[]
+171321,28109,8333,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[17, 25]]"
+171321,28109,8333,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[17, 25]]"
+171321,28109,8333,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[3, 32], [17, 23], [17, 25]]"
+171321,28109,8333,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[3, 32], [17, 23], [17, 25]]"
+171321,28109,8333,7+,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[19, 25], [19, 26]]"
+171321,28109,8333,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[19, 25], [19, 26]]"
+171321,28109,8333,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[19, 25], [19, 26]]"
+171321,28109,8333,7+,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[19, 25], [19, 26]]"
+171321,28109,8333,7+,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[19, 25], [19, 26]]"
+171321,46703,8333,7+,first32,R_W1,R_BASE,bad_length,[],[121]
+171321,46703,8333,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[11, 17]]"
+171321,46703,8333,7+,first32,R_W1,R_BASE,hard_overlaps,[],"[[3, 30], [11, 17]]"
+171321,46703,8333,7+,first32,R_W2,R_BASE,bad_length,[],[121]
+171321,46703,8333,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[3, 30], [11, 17]]"
+171321,46703,8333,7+,first32,R_W2,R_BASE,hard_overlaps,[],"[[3, 30], [11, 17]]"
+171321,46703,8333,7+,first32,R_W1,R_ZERO,bad_length,[],[121]
+171321,46703,8333,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[10, 17], [11, 17]]"
+171321,46703,8333,7+,first32,R_W1,R_ZERO,hard_overlaps,[],"[[3, 30], [11, 17]]"
+171321,46703,8333,7+,first32,R_W2,R_ZERO,bad_length,[],[121]
+171321,46703,8333,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[3, 30], [10, 17], [11, 17]]"
+171321,46703,8333,7+,first32,R_W2,R_ZERO,hard_overlaps,[],"[[3, 30], [11, 17]]"
+171321,46703,8333,7+,first32,R_W2,R_W1,nonbond_clashes,[],"[[3, 30]]"
+171321,46703,8333,7+,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[5, 17], [17, 29]]"
+171321,46703,8333,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[131],[]
+171321,46703,8333,7+,first32,P_W2_UNCOND,P_W1_UNCOND,bad_length,[131],[]
+199144,14317,8752,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 11]]","[[2, 11], [2, 16]]"
+199144,14317,8752,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[0, 11], [2, 11]]",[]
+199144,14317,8752,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[0, 11], [2, 11]]",[]
+199144,14317,8752,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[0, 11]]",[]
+199144,14317,8752,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[0, 11]]",[]
+199144,28109,8752,4-6,first32,R_W2,R_BASE,pocket_clashes,[],"[[12, 119]]"
+199144,28109,8752,4-6,first32,R_W2,R_ZERO,pocket_clashes,[],"[[12, 119]]"
+199144,28109,8752,4-6,first32,R_W2,R_W1,pocket_clashes,[],"[[12, 119]]"
+199144,28109,8752,4-6,first32,P_W2_MAIN,P_BASE,bad_length,[],[48]
+199144,28109,8752,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[10, 16]]"
+199144,28109,8752,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[11, 15]]"
+199144,28109,8752,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[11, 15]]"
+199144,28109,8752,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[11, 15]]"
+199144,28109,8752,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[11, 15]]"
+199144,46703,8752,4-6,first32,R_W1,R_BASE,bad_length,[48],[]
+199144,46703,8752,4-6,first32,R_W1,R_BASE,nonbond_clashes,[],"[[2, 14], [4, 10], [4, 16], [5, 15]]"
+199144,46703,8752,4-6,first32,R_W1,R_BASE,hard_overlaps,[],"[[2, 14], [5, 15]]"
+199144,46703,8752,4-6,first32,R_W2,R_BASE,bad_length,[],[47]
+199144,46703,8752,4-6,first32,R_W2,R_BASE,nonbond_clashes,[],"[[2, 14], [4, 10], [4, 16], [5, 15]]"
+199144,46703,8752,4-6,first32,R_W2,R_BASE,hard_overlaps,[],"[[2, 14], [5, 15], [9, 11]]"
+199144,46703,8752,4-6,first32,R_W1,R_ZERO,bad_length,[48],[]
+199144,46703,8752,4-6,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[2, 14], [4, 10], [4, 16], [5, 15]]"
+199144,46703,8752,4-6,first32,R_W1,R_ZERO,hard_overlaps,[],"[[2, 14], [5, 15]]"
+199144,46703,8752,4-6,first32,R_W2,R_ZERO,bad_length,[],[47]
+199144,46703,8752,4-6,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[2, 14], [4, 10], [4, 16], [5, 15]]"
+199144,46703,8752,4-6,first32,R_W2,R_ZERO,hard_overlaps,[],"[[2, 14], [5, 15], [9, 11]]"
+199144,46703,8752,4-6,first32,R_W2,R_W1,bad_length,[],"[47, 48]"
+199144,46703,8752,4-6,first32,R_W2,R_W1,hard_overlaps,[],"[[9, 11]]"
+199144,46703,8752,4-6,first32,P_W2_MAIN,P_BASE,bad_length,[16],[48]
+199144,46703,8752,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[2, 11]]","[[0, 10], [2, 15]]"
+199144,46703,8752,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,bad_length,[48],[]
+199144,46703,8752,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[0, 10], [2, 15], [3, 11]]","[[2, 11]]"
+199144,46703,8752,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,[16],[]
+199144,46703,8752,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[3, 11]]",[]
+199144,46703,8752,4-6,first32,P_W2_TRIG,P_W1_TRIG,bad_length,[16],[48]
+199144,46703,8752,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[2, 11]]","[[0, 10], [2, 15]]"
+199063,28109,5516,4-6,first32,P_W2_MAIN,P_BASE,bad_direction,[73],[]
+199063,28109,5516,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[5, 11], [6, 11], [6, 12], [6, 24]]","[[2, 23], [4, 11], [7, 23]]"
+199063,28109,5516,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,"[[5, 11], [6, 11]]","[[7, 23]]"
+199063,28109,5516,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[2, 23], [3, 23], [4, 11], [4, 24], [7, 23]]"
+199063,28109,5516,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[2, 23]]"
+199063,28109,5516,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[73],[]
+199063,28109,5516,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[4, 10], [5, 11], [6, 11], [6, 24]]","[[2, 23], [3, 23], [4, 11], [4, 24], [7, 23]]"
+199063,28109,5516,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[2, 23]]"
+199063,28109,5516,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[73],[]
+199063,28109,5516,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[4, 10], [5, 11], [6, 11], [6, 24]]",[]
+199063,28109,5516,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[2, 23], [3, 23], [4, 11], [4, 24], [7, 23]]"
+199063,28109,5516,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[2, 23]]"
+199063,28109,5516,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[73],[]
+199063,28109,5516,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[4, 10], [5, 11], [6, 11], [6, 24]]","[[2, 23], [3, 23], [4, 11], [4, 24], [7, 23]]"
+199063,28109,5516,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[2, 23]]"
+199063,28109,5516,4-6,first32,P_W2_TRIG,P_W1_TRIG,bad_direction,[73],[]
+199063,28109,5516,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[4, 10], [5, 11], [6, 11], [6, 24]]",[]
+199063,46703,5516,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[3, 13], [3, 14]]"
+101826,14317,1408,7+,first32,R_W1,R_BASE,bad_length,[],[26]
+101826,14317,1408,7+,first32,R_W1,R_BASE,bad_direction,[],[57]
+101826,14317,1408,7+,first32,R_W2,R_BASE,bad_length,[],[26]
+101826,14317,1408,7+,first32,R_W2,R_BASE,bad_direction,[],[57]
+101826,14317,1408,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[41],[]
+101826,14317,1408,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[14, 21], [15, 20]]",[]
+101826,14317,1408,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[41],[]
+101826,14317,1408,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[14, 21], [15, 20]]",[]
+101826,14317,1408,7+,first32,P_W1_TRIG,P_ZERO_TRIG,bad_length,[41],[]
+101826,14317,1408,7+,first32,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,"[[14, 21], [15, 20]]",[]
+101826,14317,1408,7+,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,[41],[]
+101826,14317,1408,7+,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[14, 21], [15, 20]]",[]
+101826,28109,1408,7+,first32,R_W1,R_BASE,pocket_clashes,[],"[[0, 85]]"
+101826,28109,1408,7+,first32,R_W2,R_BASE,pocket_clashes,[],"[[0, 85]]"
+101826,28109,1408,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[65],[]
+101826,28109,1408,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[18, 20]]",[]
+101826,28109,1408,7+,first32,P_W2_UNCOND,P_W1_UNCOND,bad_length,[65],[]
+101826,28109,1408,7+,first32,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[18, 20]]",[]
+101826,28109,1408,7+,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,[65],[]
+101826,28109,1408,7+,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[18, 20]]",[]
+101826,28109,1408,7+,first32,P_W2_TRIG,P_W1_TRIG,bad_length,[65],[]
+101826,28109,1408,7+,first32,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[18, 20]]",[]
+126775,14317,6576,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[12, 20]]"
+126775,14317,6576,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[12, 20]]"
+131163,46703,2590,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,bad_direction,[106],[]
+131163,46703,2590,7+,first32,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[106]
+105376,14317,3133,4-6,first32,P_W2_MAIN,P_BASE,bad_length,[4],[]
+105376,14317,3133,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 4], [0, 8]]","[[1, 8], [1, 9]]"
+105376,14317,3133,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,"[[0, 7]]",[]
+105376,28109,3133,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 5], [1, 21]]"
+105376,28109,3133,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[6, 7]]",[]
+105376,28109,3133,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[6, 7]]",[]
+105376,46703,3133,4-6,first32,R_W1,R_BASE,nonbond_clashes,[],"[[0, 20]]"
+105376,46703,3133,4-6,first32,R_W2,R_BASE,bad_direction,"[60, 77]",[]
+105376,46703,3133,4-6,first32,R_W2,R_BASE,nonbond_clashes,[],"[[0, 20]]"
+105376,46703,3133,4-6,first32,R_W2,R_ZERO,bad_direction,"[60, 77]",[]
+105376,46703,3133,4-6,first32,R_W2,R_W1,bad_direction,"[60, 77]",[]
+105376,46703,3133,4-6,first32,P_W2_MAIN,P_BASE,bad_length,[4],[]
+105376,46703,3133,4-6,first32,P_W2_MAIN,P_BASE,bad_direction,[4],[]
+105376,46703,3133,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 3], [0, 4]]",[]
+105376,46703,3133,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,"[[0, 7]]","[[0, 5]]"
+113737,14317,3779,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[6, 24]]"
+113737,14317,3779,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,bad_direction,[],[71]
+113737,14317,3779,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[6, 24]]"
+113737,14317,3779,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[71]
+113737,14317,3779,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[6, 24]]"
+113737,14317,3779,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[6, 24]]"
+113737,14317,3779,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[6, 24]]"
+113737,14317,3779,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[6, 24]]"
+113737,14317,3779,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[6, 24]]"
+103090,14317,2127,7+,first32,R_W1,R_BASE,hard_overlaps,"[[28, 29]]",[]
+103090,14317,2127,7+,first32,R_W2,R_BASE,hard_overlaps,"[[28, 29]]",[]
+103090,14317,2127,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[27, 29]]",[]
+103090,14317,2127,7+,first32,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[27, 29]]",[]
+103090,14317,2127,7+,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[27, 29]]",[]
+103090,14317,2127,7+,first32,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[27, 29]]",[]
+103090,28109,2127,7+,first32,R_W1,R_BASE,pocket_clashes,"[[28, 16]]",[]
+103090,28109,2127,7+,first32,R_W2,R_BASE,pocket_clashes,"[[28, 16]]",[]
+103090,28109,2127,7+,first32,R_W2,R_BASE,nonbond_clashes,"[[17, 23]]",[]
+103090,28109,2127,7+,first32,R_W1,R_ZERO,pocket_clashes,"[[28, 16]]",[]
+103090,28109,2127,7+,first32,R_W2,R_ZERO,pocket_clashes,"[[28, 16]]",[]
+103090,28109,2127,7+,first32,R_W2,R_ZERO,nonbond_clashes,"[[17, 23]]",[]
+103090,28109,2127,7+,first32,R_W2,R_W1,nonbond_clashes,"[[17, 23]]",[]
+103090,28109,2127,7+,first32,P_W2_MAIN,P_BASE,bad_length,[130],[]
+103090,28109,2127,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[22, 23]]",[]
+103090,28109,2127,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[130],[]
+103090,28109,2127,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[22, 26]]",[]
+103090,28109,2127,7+,first32,P_W2_UNCOND,P_W1_UNCOND,bad_length,[130],[]
+103090,28109,2127,7+,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[22, 26]]","[[22, 23]]"
+103090,28109,2127,7+,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,[130],[]
+103090,28109,2127,7+,first32,P_W2_TRIG,P_W1_TRIG,bad_length,[130],[]
+103090,46703,2127,7+,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[5, 14]]"
+102227,14317,1655,7+,first32,R_W1,R_BASE,bad_direction,[],[48]
+102227,14317,1655,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[8, 14], [8, 15], [12, 24]]"
+102227,14317,1655,7+,first32,R_W1,R_BASE,hard_overlaps,[],"[[11, 23]]"
+102227,14317,1655,7+,first32,R_W2,R_BASE,bad_direction,[],[48]
+102227,14317,1655,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[8, 14], [8, 15], [11, 23], [12, 23], [12, 24]]"
+102227,14317,1655,7+,first32,R_W2,R_BASE,hard_overlaps,[],"[[11, 23]]"
+102227,14317,1655,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[12, 24], [13, 23]]"
+102227,14317,1655,7+,first32,R_W1,R_ZERO,hard_overlaps,[],"[[12, 23]]"
+102227,14317,1655,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[11, 23], [12, 23], [12, 24], [13, 23]]"
+102227,14317,1655,7+,first32,R_W2,R_ZERO,hard_overlaps,[],"[[12, 23]]"
+102227,14317,1655,7+,first32,R_W2,R_W1,nonbond_clashes,[],"[[11, 23], [12, 23]]"
+102227,14317,1655,7+,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[12, 18]]",[]
+102227,28109,1655,7+,first32,R_W1,R_BASE,bad_length,[50],[]
+102227,28109,1655,7+,first32,R_W1,R_BASE,bad_direction,[48],[]
+102227,28109,1655,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[10, 14], [11, 18], [12, 18]]"
+102227,28109,1655,7+,first32,R_W1,R_BASE,hard_overlaps,[],"[[12, 18], [12, 19]]"
+102227,28109,1655,7+,first32,R_W2,R_BASE,bad_length,[50],[]
+102227,28109,1655,7+,first32,R_W2,R_BASE,bad_direction,[48],[]
+102227,28109,1655,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[10, 14], [11, 18], [12, 18], [12, 19]]"
+102227,28109,1655,7+,first32,R_W2,R_BASE,hard_overlaps,[],"[[12, 18], [12, 19]]"
+102227,28109,1655,7+,first32,R_W1,R_ZERO,bad_length,[50],[]
+102227,28109,1655,7+,first32,R_W1,R_ZERO,bad_direction,[48],[]
+102227,28109,1655,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[12, 18]]"
+102227,28109,1655,7+,first32,R_W1,R_ZERO,hard_overlaps,[],"[[12, 18], [12, 19]]"
+102227,28109,1655,7+,first32,R_W2,R_ZERO,bad_length,[50],[]
+102227,28109,1655,7+,first32,R_W2,R_ZERO,bad_direction,[48],[]
+102227,28109,1655,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[12, 18], [12, 19]]"
+102227,28109,1655,7+,first32,R_W2,R_ZERO,hard_overlaps,[],"[[12, 18], [12, 19]]"
+102227,28109,1655,7+,first32,R_W2,R_W1,nonbond_clashes,[],"[[12, 19]]"
+102227,28109,1655,7+,first32,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[8, 13]]"
+102227,28109,1655,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[8, 13]]"
+102227,28109,1655,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[36]
+102227,28109,1655,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[8, 13]]"
+102227,28109,1655,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[9, 13]]"
+102227,28109,1655,7+,first32,P_W2_UNCOND,P_W1_UNCOND,bad_length,[],[36]
+102227,28109,1655,7+,first32,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[9, 13]]"
+102227,28109,1655,7+,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[8, 13]]"
+102227,28109,1655,7+,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[36]
+102227,28109,1655,7+,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[8, 13]]"
+102227,28109,1655,7+,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[9, 13]]"
+102227,28109,1655,7+,first32,P_W2_TRIG,P_W1_TRIG,bad_length,[],[36]
+102227,28109,1655,7+,first32,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[9, 13]]"
+102227,46703,1655,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[8, 13], [9, 13]]"
+102227,46703,1655,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[8, 13], [9, 13]]"
+161467,14317,4348,4-6,first32,P_W2_MAIN,P_BASE,bad_length,"[11, 57, 69]",[]
+161467,14317,4348,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[2, 16], [4, 23], [6, 29], [6, 30], [7, 29], [7, 30], [7, 31], [9, 26], [10, 27]]","[[0, 13], [0, 14], [1, 14], [1, 15], [2, 14], [4, 24], [5, 24], [5, 26], [9, 16], [10, 16], [10, 17]]"
+161467,14317,4348,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,"[[4, 26], [5, 23], [6, 30], [7, 30], [9, 26], [9, 27], [10, 27]]","[[1, 15], [10, 16], [10, 17]]"
+161467,14317,4348,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[5, 16], [6, 17], [7, 17]]"
+161467,14317,4348,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[6, 17], [7, 17], [7, 18], [8, 18]]"
+161467,14317,4348,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[57],[]
+161467,14317,4348,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[1, 15], [1, 16], [2, 15], [2, 16], [3, 24], [4, 23], [4, 26], [5, 23], [5, 26], [6, 30], [9, 26], [9, 27], [10, 16], [10, 17], [10, 27]]","[[0, 11], [1, 11], [1, 12], [4, 15], [5, 16], [6, 17], [7, 17], [7, 18], [8, 13], [8, 18], [9, 13], [9, 14], [9, 15], [10, 12], [10, 14]]"
+161467,14317,4348,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[1, 16], [2, 15], [4, 26], [9, 27]]","[[0, 11], [1, 11], [6, 17], [7, 17], [7, 18], [8, 13], [8, 18], [9, 14], [10, 12], [10, 14]]"
+161467,14317,4348,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,bad_length,[57],[]
+161467,14317,4348,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[1, 15], [1, 16], [2, 15], [2, 16], [3, 24], [4, 23], [4, 26], [5, 23], [5, 26], [6, 30], [9, 26], [9, 27], [10, 16], [10, 17], [10, 27]]","[[0, 11], [1, 11], [1, 12], [4, 15], [7, 18], [8, 13], [8, 18], [9, 13], [9, 14], [9, 15], [10, 12], [10, 14]]"
+161467,14317,4348,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[1, 16], [2, 15], [4, 26], [9, 27]]","[[0, 11], [1, 11], [8, 13], [9, 14], [10, 12], [10, 14]]"
+161467,14317,4348,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,"[11, 57, 69]",[]
+161467,14317,4348,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[2, 16], [4, 23], [6, 29], [6, 30], [7, 29], [7, 30], [7, 31], [9, 26], [10, 27]]","[[0, 13], [0, 14], [1, 14], [1, 15], [2, 14], [4, 24], [5, 24], [5, 26], [9, 16], [10, 16], [10, 17]]"
+161467,14317,4348,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[4, 26], [5, 23], [6, 30], [7, 30], [9, 26], [9, 27], [10, 27]]","[[1, 15], [10, 16], [10, 17]]"
+161467,14317,4348,4-6,first32,P_W2_TRIG,P_W1_TRIG,bad_length,"[11, 57, 69]",[]
+161467,14317,4348,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[2, 16], [4, 23], [6, 29], [6, 30], [7, 29], [7, 30], [7, 31], [9, 26], [10, 27]]","[[0, 13], [0, 14], [1, 14], [1, 15], [2, 14], [4, 24], [5, 24], [5, 26], [9, 16], [10, 16], [10, 17]]"
+161467,14317,4348,4-6,first32,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[4, 26], [5, 23], [6, 30], [7, 30], [9, 26], [9, 27], [10, 27]]","[[1, 15], [10, 16], [10, 17]]"
+161467,46703,4348,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 12], [2, 11]]"
+161467,46703,4348,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[1, 12]]"
+161467,46703,4348,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[1, 12]]"
+161467,46703,4348,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[1, 12], [2, 12]]"
+161467,46703,4348,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[1, 12]]"
+161467,46703,4348,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[1, 12], [2, 12]]"
+161467,46703,4348,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 12], [1, 12]]"
+161467,46703,4348,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[1, 12]]"
+161467,46703,4348,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 12], [1, 12]]"
+161467,46703,4348,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[1, 12]]"
+160233,28109,3363,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[18, 24]]"
+160233,28109,3363,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[3, 24]]",[]
+160233,28109,3363,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[3, 22]]","[[4, 24], [18, 24]]"
+160233,28109,3363,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[3, 24]]",[]
+160233,28109,3363,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[3, 22]]","[[4, 24]]"
+160233,28109,3363,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[18, 24]]"
+160233,28109,3363,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,"[[3, 24]]",[]
+160233,28109,3363,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[3, 22]]","[[4, 24], [18, 24]]"
+160233,28109,3363,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[3, 24]]",[]
+160233,28109,3363,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[3, 22]]","[[4, 24]]"
+160233,46703,3363,4-6,first32,R_W1,R_BASE,nonbond_clashes,[],"[[19, 25]]"
+160233,46703,3363,4-6,first32,R_W2,R_BASE,nonbond_clashes,"[[19, 22]]","[[19, 25]]"
+160233,46703,3363,4-6,first32,R_W2,R_ZERO,nonbond_clashes,"[[19, 22]]",[]
+160233,46703,3363,4-6,first32,R_W2,R_W1,nonbond_clashes,"[[19, 22]]",[]
+160233,46703,3363,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,"[[17, 22]]",[]
+160233,46703,3363,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[17, 22]]",[]
+160233,46703,3363,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[17, 22]]",[]
+160233,46703,3363,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[17, 22]]",[]
+160233,46703,3363,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[17, 22]]",[]
+103891,14317,2504,4-6,first32,P_W2_MAIN,P_BASE,bad_direction,[143],[]
+103891,14317,2504,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[143],[]
+103891,14317,2504,4-6,first32,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[143],[]
+103891,14317,2504,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[143],[]
+103891,14317,2504,4-6,first32,P_W2_TRIG,P_W1_TRIG,bad_direction,[143],[]
+103891,46703,2504,4-6,first32,P_W2_MAIN,P_BASE,bad_direction,[121],[149]
+129446,14317,4845,7+,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[30, 33], [30, 34], [30, 35]]"
+129446,14317,4845,7+,first32,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[30, 34]]"
+129446,14317,4845,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[12, 30], [30, 35]]"
+129446,14317,4845,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[12, 30], [30, 33], [30, 34], [30, 35]]"
+129446,14317,4845,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[30, 34]]"
+129446,14317,4845,7+,first32,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[30, 33], [30, 34]]"
+129446,14317,4845,7+,first32,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[30, 34]]"
+129446,14317,4845,7+,first32,P_W1_TRIG,P_ZERO_TRIG,pocket_clashes,[],"[[11, 20]]"
+129446,14317,4845,7+,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[30, 35]]"
+129446,14317,4845,7+,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[30, 33], [30, 34], [30, 35]]"
+129446,14317,4845,7+,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[30, 34]]"
+129446,14317,4845,7+,first32,P_W2_TRIG,P_W1_TRIG,pocket_clashes,"[[11, 20]]",[]
+129446,14317,4845,7+,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[30, 33], [30, 34]]"
+129446,14317,4845,7+,first32,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[30, 34]]"
+129446,28109,4845,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[7, 27], [8, 28]]"
+129446,28109,4845,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[7, 27], [8, 28]]"
+129446,28109,4845,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[7, 27], [8, 28]]"
+129446,28109,4845,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[7, 27], [8, 28]]"
+129446,46703,4845,7+,first32,R_W1,R_BASE,nonbond_clashes,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,R_W1,R_BASE,hard_overlaps,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,R_W2,R_BASE,nonbond_clashes,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,R_W2,R_BASE,hard_overlaps,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,R_W1,R_ZERO,hard_overlaps,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,R_W2,R_ZERO,hard_overlaps,[],"[[23, 35]]"
+129446,46703,4845,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[],[78]
+129446,46703,4845,7+,first32,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[6, 32]]"
+129446,46703,4845,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[78]
+129446,46703,4845,7+,first32,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[6, 32]]"
+108060,46703,3947,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[],[0]
+108060,46703,3947,4-6,first32,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[5, 19]]"
+108060,46703,3947,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[0]
+108060,46703,3947,4-6,first32,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[5, 19]]"
+108060,46703,3947,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,bad_length,[],[0]
+108060,46703,3947,4-6,first32,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[5, 19]]"
+108060,46703,3947,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[0]
+108060,46703,3947,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[5, 19]]"
+164167,28109,2570,4-6,first32,R_W1,R_BASE,nonbond_clashes,"[[12, 16]]",[]
+164167,28109,2570,4-6,first32,R_W2,R_BASE,nonbond_clashes,"[[12, 16]]",[]
+164167,28109,2570,4-6,first32,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[17, 21]]"
+164167,28109,2570,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[17, 21]]"
+164167,28109,2570,4-6,first32,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[17, 21]]"
+148419,14317,5186,7+,first32,R_W1,R_ZERO,nonbond_clashes,[],"[[13, 20]]"
+148419,14317,5186,7+,first32,R_W1,R_ZERO,hard_overlaps,[],"[[13, 20]]"
+148419,14317,5186,7+,first32,R_W2,R_ZERO,nonbond_clashes,[],"[[13, 20]]"
+148419,14317,5186,7+,first32,R_W2,R_ZERO,hard_overlaps,[],"[[13, 20]]"
+148419,46703,5186,7+,first32,P_W2_MAIN,P_BASE,pocket_clashes,"[[6, 99]]",[]
+160195,14317,8048,4-6,first32,P_W2_MAIN,P_BASE,bad_direction,[],[84]
+160195,14317,8048,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[9, 11]]"
+199557,14317,182,4-6,first32,P_W2_MAIN,P_BASE,hard_overlaps,"[[21, 31]]",[]
+199557,14317,182,4-6,first32,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[21, 31]]",[]
+199557,14317,182,4-6,first32,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[21, 31]]",[]
+175088,46703,5940,4-6,next96,R_W1,R_BASE,bad_length,[],[0]
+175088,46703,5940,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[6, 10]]"
+175088,46703,5940,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[5, 10]]"
+175088,46703,5940,4-6,next96,R_W2,R_BASE,bad_length,[],[0]
+175088,46703,5940,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[6, 10]]"
+175088,46703,5940,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[5, 10]]"
+175103,46703,1458,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[],[74]
+175103,46703,1458,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[8, 18]]"
+175103,46703,1458,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[74]
+175103,46703,1458,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[8, 18]]"
+175103,46703,1458,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[],[74]
+175103,46703,1458,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[8, 18]]"
+175103,46703,1458,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[74]
+175103,46703,1458,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[8, 18]]"
+175103,46703,1458,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[],[74]
+175103,46703,1458,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[8, 18]]"
+129190,28109,3670,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[3, 13]]"
+129190,28109,3670,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[3, 13]]"
+129190,28109,3670,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[3, 13]]"
+129190,28109,3670,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[3, 13]]"
+129190,28109,3670,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[3, 13]]"
+129190,46703,3670,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[50],[]
+129190,46703,3670,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[6, 24]]",[]
+190156,14317,7576,7+,next96,R_W1,R_BASE,bad_length,[],[118]
+190156,14317,7576,7+,next96,R_W1,R_BASE,bad_direction,[],[213]
+190156,14317,7576,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[5, 29], [6, 29], [7, 26]]"
+190156,14317,7576,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[7, 27]]"
+190156,14317,7576,7+,next96,R_W2,R_BASE,bad_length,[],"[118, 140]"
+190156,14317,7576,7+,next96,R_W2,R_BASE,bad_direction,[],[213]
+190156,14317,7576,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[5, 29], [6, 27], [6, 29], [7, 26], [7, 27]]"
+190156,14317,7576,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[6, 27], [7, 27], [14, 28]]"
+190156,14317,7576,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[5, 29], [7, 26]]"
+190156,14317,7576,7+,next96,R_W2,R_ZERO,bad_length,[],[140]
+190156,14317,7576,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[5, 29], [6, 27], [7, 26], [7, 27]]"
+190156,14317,7576,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[6, 27], [14, 28]]"
+190156,14317,7576,7+,next96,R_W2,R_W1,bad_length,[],[140]
+190156,14317,7576,7+,next96,R_W2,R_W1,nonbond_clashes,[],"[[6, 27], [7, 27]]"
+190156,14317,7576,7+,next96,R_W2,R_W1,hard_overlaps,[],"[[6, 27], [14, 28]]"
+190156,28109,7576,7+,next96,R_W1,R_BASE,bad_direction,[140],[]
+190156,28109,7576,7+,next96,R_W2,R_BASE,bad_direction,[140],[]
+190156,28109,7576,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[208],[78]
+150765,14317,4706,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[22, 31]]"
+150765,14317,4706,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[22, 31]]"
+150765,14317,4706,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[31],[30]
+150765,14317,4706,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[4, 10], [19, 28]]","[[17, 31]]"
+150765,14317,4706,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[5, 10]]","[[7, 17]]"
+150765,28109,4706,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[30],[]
+150765,28109,4706,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[1, 30]]"
+150765,28109,4706,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 30], [1, 30]]"
+150765,28109,4706,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[1, 30]]"
+150765,28109,4706,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[0, 30], [1, 30]]"
+150765,28109,4706,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[1, 30]]"
+150765,28109,4706,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 30], [1, 30]]"
+150765,28109,4706,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[1, 30]]"
+150765,28109,4706,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[0, 30], [1, 30]]"
+135552,14317,7157,2-3,next96,R_W2,R_BASE,bad_length,[0],[]
+135552,14317,7157,2-3,next96,R_W2,R_ZERO,bad_length,[0],[]
+135552,14317,7157,2-3,next96,R_W2,R_W1,bad_length,[0],[]
+118584,14317,2296,4-6,next96,R_W1,R_BASE,bad_length,[],[10]
+118584,14317,2296,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[8, 19]]"
+118584,14317,2296,4-6,next96,R_W2,R_BASE,bad_length,[],[10]
+118584,14317,2296,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[8, 19]]"
+118584,46703,2296,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[8, 19]]"
+118584,46703,2296,4-6,next96,R_W2,R_BASE,bad_length,[],[10]
+118584,46703,2296,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[8, 19]]"
+118584,46703,2296,4-6,next96,R_W2,R_ZERO,bad_length,[],[10]
+118584,46703,2296,4-6,next96,R_W2,R_W1,bad_length,[],[10]
+118584,46703,2296,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[12],[13]
+118584,46703,2296,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[12],[13]
+118584,46703,2296,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[12],[13]
+118584,46703,2296,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[12],[13]
+135887,14317,7168,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[10, 23], [11, 23]]"
+135887,14317,7168,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[10, 23]]"
+135887,14317,7168,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[10, 23], [11, 23]]"
+135887,14317,7168,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[10, 23]]"
+135887,14317,7168,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[11, 23]]"
+135887,14317,7168,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[11, 23]]"
+135887,14317,7168,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 25]]","[[1, 24]]"
+135887,28109,7168,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[1, 28], [10, 23]]"
+135887,28109,7168,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[1, 28], [10, 23], [10, 28]]"
+135887,28109,7168,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[1, 28], [10, 23]]"
+135887,28109,7168,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[1, 28], [10, 23], [10, 28]]"
+135887,28109,7168,4-6,next96,R_W2,R_W1,nonbond_clashes,[],"[[10, 28]]"
+135887,28109,7168,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[10, 17], [10, 29]]"
+135887,28109,7168,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[1, 25]]","[[1, 28], [10, 28]]"
+135887,28109,7168,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[14],[]
+135887,28109,7168,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[9, 28]]","[[1, 28], [10, 28]]"
+135887,28109,7168,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[14],[]
+135887,28109,7168,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[9, 28]]","[[1, 25]]"
+135887,28109,7168,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[1, 25]]","[[1, 28], [10, 28]]"
+135887,28109,7168,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[14],[]
+135887,28109,7168,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[9, 28]]","[[0, 29], [0, 30], [1, 28], [10, 28], [10, 29]]"
+135887,28109,7168,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[1, 30]]"
+135887,28109,7168,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[14],[]
+135887,28109,7168,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[9, 28]]","[[0, 29], [0, 30], [1, 25], [10, 29]]"
+135887,28109,7168,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[1, 30]]"
+135887,46703,7168,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[3, 25], [4, 26]]"
+135887,46703,7168,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[4, 26]]"
+135887,46703,7168,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[3, 24], [4, 25], [4, 26], [5, 24]]"
+135887,46703,7168,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[4, 26]]"
+135887,46703,7168,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[3, 24], [4, 25], [4, 26], [5, 24]]"
+135887,46703,7168,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[4, 26]]"
+135887,46703,7168,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[3, 24], [4, 25], [4, 26], [5, 24]]"
+135887,46703,7168,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[4, 26]]"
+135887,46703,7168,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[3, 24], [4, 25], [4, 26], [5, 24]]"
+135887,46703,7168,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[4, 26]]"
+152164,46703,3970,7+,next96,R_W1,R_BASE,bad_direction,[],[20]
+152164,46703,3970,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[12, 18]]"
+152164,46703,3970,7+,next96,R_W2,R_BASE,bad_direction,[],[20]
+152164,46703,3970,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[12, 18]]"
+152164,46703,3970,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[3, 33]]"
+152164,46703,3970,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[3, 33]]"
+152164,46703,3970,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[20]
+152164,46703,3970,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[3, 33], [12, 18]]"
+152164,46703,3970,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[20]
+152164,46703,3970,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[12, 18]]"
+152164,46703,3970,7+,next96,P_W1_TRIG,P_ZERO_TRIG,bad_direction,[20],[]
+152164,46703,3970,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[12, 18]]","[[3, 33]]"
+152164,46703,3970,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[3, 33]]"
+152164,46703,3970,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[],[20]
+152164,46703,3970,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[12, 18]]"
+180812,28109,1995,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[72],[]
+180812,28109,1995,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[],[74]
+180812,28109,1995,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[74]
+180812,28109,1995,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[74]
+180812,28109,1995,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[74]
+180812,28109,1995,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[],[74]
+180812,46703,1995,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[4],[]
+180812,46703,1995,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[1, 6], [2, 7]]"
+180812,46703,1995,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[0, 7]]",[]
+180812,46703,1995,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[4],[]
+180812,46703,1995,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[4],[]
+180812,46703,1995,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[1, 6], [2, 7]]"
+180812,46703,1995,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[0, 7]]",[]
+180812,46703,1995,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[4],[]
+163600,14317,8149,7+,next96,R_W1,R_BASE,pocket_clashes,"[[6, 40]]",[]
+163600,14317,8149,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[4, 13]]"
+163600,14317,8149,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[4, 13]]"
+163600,14317,8149,7+,next96,R_W1,R_ZERO,pocket_clashes,"[[6, 40]]",[]
+163600,14317,8149,7+,next96,R_W2,R_W1,pocket_clashes,[],"[[6, 40]]"
+163600,14317,8149,7+,next96,P_W2_MAIN,P_BASE,bad_length,[],[152]
+163600,14317,8149,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[3, 21], [4, 21]]","[[0, 16], [0, 17], [0, 22], [1, 16], [1, 17], [1, 18], [1, 22], [2, 20], [2, 21], [2, 22], [3, 19], [3, 20], [4, 19], [4, 20], [5, 18], [5, 19], [6, 17], [6, 18]]"
+163600,14317,8149,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[1, 17], [2, 21], [2, 22], [3, 20], [4, 19], [5, 19]]"
+163600,14317,8149,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 18], [1, 19], [2, 20]]"
+163600,14317,8149,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[2, 19]]"
+163600,14317,8149,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[4, 21]]","[[0, 18], [1, 19], [2, 19], [2, 20]]"
+163600,14317,8149,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[2, 19]]"
+163600,14317,8149,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[4, 21]]","[[2, 19]]"
+163600,14317,8149,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 18], [1, 19], [2, 20]]"
+163600,14317,8149,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[2, 19]]"
+163600,14317,8149,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[4, 21]]","[[0, 18], [1, 19], [2, 19], [2, 20]]"
+163600,14317,8149,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[2, 19]]"
+163600,14317,8149,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[4, 21]]","[[2, 19]]"
+163600,28109,8149,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[19, 29], [19, 30]]","[[4, 9], [18, 27], [19, 26]]"
+163600,28109,8149,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[17, 31]]","[[18, 26], [19, 27]]"
+163600,28109,8149,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[8, 28], [17, 26], [17, 31], [19, 26], [20, 27], [21, 31], [22, 31], [23, 29]]"
+163600,28109,8149,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[4, 9], [18, 26]]"
+163600,28109,8149,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[18, 31], [19, 29]]","[[4, 9], [8, 28], [20, 27], [21, 30], [21, 31], [23, 29]]"
+163600,28109,8149,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[4, 9], [19, 27]]"
+163600,28109,8149,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[17, 26], [17, 31], [18, 31], [19, 26], [19, 29], [22, 31]]","[[4, 9], [21, 30]]"
+163600,28109,8149,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[18, 26]]","[[19, 27]]"
+163600,28109,8149,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[8, 28], [17, 26], [17, 31], [19, 26], [20, 27], [21, 31], [22, 31], [23, 29]]"
+163600,28109,8149,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[4, 9], [18, 26]]"
+163600,28109,8149,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[18, 31], [19, 29]]","[[4, 9], [8, 28], [20, 27], [21, 30], [21, 31], [23, 29]]"
+163600,28109,8149,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[4, 9], [19, 27]]"
+163600,28109,8149,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[17, 26], [17, 31], [18, 31], [19, 26], [19, 29], [22, 31]]","[[4, 9], [21, 30]]"
+163600,28109,8149,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[18, 26]]","[[19, 27]]"
+164488,14317,8181,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[7, 10]]"
+164488,14317,8181,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[7, 10]]"
+114949,46703,365,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[17, 18]]"
+114949,46703,365,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[17, 18]]"
+127658,14317,857,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[0, 5]]"
+127658,14317,857,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[0, 5], [11, 15]]"
+127658,14317,857,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[0, 5]]"
+127658,14317,857,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[0, 5], [11, 15]]"
+127658,14317,857,7+,next96,P_W2_MAIN,P_BASE,pocket_clashes,"[[20, 15]]",[]
+127658,14317,857,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],[11]
+127658,14317,857,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[14, 25]]","[[14, 26]]"
+127658,14317,857,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[14, 25]]","[[14, 26]]"
+127658,28109,857,7+,next96,R_W1,R_BASE,bad_direction,[],[34]
+127658,28109,857,7+,next96,R_W2,R_ZERO,bad_direction,[34],[]
+127658,28109,857,7+,next96,R_W2,R_W1,bad_direction,[34],[]
+127658,28109,857,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],[40]
+127658,28109,857,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_direction,[],[33]
+127658,28109,857,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[33]
+127658,28109,857,7+,next96,P_W1_TRIG,P_ZERO_TRIG,bad_direction,[],"[33, 40]"
+127658,28109,857,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],"[33, 40]"
+127658,46703,857,7+,next96,R_W1,R_BASE,bad_direction,[],[12]
+127658,46703,857,7+,next96,R_W2,R_BASE,bad_direction,[],[12]
+127658,46703,857,7+,next96,P_W2_MAIN,P_BASE,pocket_clashes,"[[12, 6]]",[]
+149217,14317,6867,2-3,next96,P_W2_MAIN,P_BASE,bad_length,[],[1]
+149217,14317,6867,2-3,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 16]]"
+149217,46703,6867,2-3,next96,R_W1,R_BASE,bad_length,[],"[1, 4]"
+149217,46703,6867,2-3,next96,R_W1,R_BASE,bad_direction,[],[4]
+149217,46703,6867,2-3,next96,R_W2,R_BASE,bad_length,[],"[1, 4]"
+149217,46703,6867,2-3,next96,R_W2,R_BASE,bad_direction,[],[4]
+149217,46703,6867,2-3,next96,P_W2_MAIN,P_BASE,bad_length,[1],[]
+149217,46703,6867,2-3,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[],[1]
+149217,46703,6867,2-3,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[1]
+149217,46703,6867,2-3,next96,P_W1_TRIG,P_ZERO_TRIG,bad_length,[],[4]
+149217,46703,6867,2-3,next96,P_W1_TRIG,P_ZERO_TRIG,bad_direction,[],[4]
+149217,46703,6867,2-3,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[4]
+149217,46703,6867,2-3,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[4]
+193831,14317,538,7+,next96,R_W2,R_BASE,bad_direction,[64],[62]
+193831,14317,538,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[6, 8]]","[[4, 6]]"
+193831,14317,538,7+,next96,R_W2,R_BASE,hard_overlaps,"[[6, 8]]","[[4, 6]]"
+193831,14317,538,7+,next96,R_W2,R_ZERO,bad_direction,[64],[62]
+193831,14317,538,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[6, 8]]","[[4, 6]]"
+193831,14317,538,7+,next96,R_W2,R_ZERO,hard_overlaps,"[[6, 8]]","[[4, 6]]"
+193831,14317,538,7+,next96,R_W2,R_W1,bad_direction,[64],[62]
+193831,14317,538,7+,next96,R_W2,R_W1,nonbond_clashes,"[[6, 8]]","[[4, 6]]"
+193831,14317,538,7+,next96,R_W2,R_W1,hard_overlaps,"[[6, 8]]","[[4, 6]]"
+193831,28109,538,7+,next96,R_W1,R_BASE,bad_length,[],"[95, 133]"
+193831,28109,538,7+,next96,R_W1,R_BASE,bad_direction,[],[95]
+193831,28109,538,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[1, 12], [2, 12], [2, 13], [2, 15], [4, 18], [5, 20], [6, 17], [7, 18], [8, 19], [8, 20], [12, 15]]"
+193831,28109,538,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[1, 13], [2, 12], [2, 15], [5, 18], [6, 18], [8, 20], [12, 15]]"
+193831,28109,538,7+,next96,R_W2,R_BASE,bad_length,"[0, 24]","[95, 133]"
+193831,28109,538,7+,next96,R_W2,R_BASE,bad_direction,[],"[24, 95]"
+193831,28109,538,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[3, 12], [4, 11], [4, 12], [4, 15], [5, 15], [5, 16], [6, 16], [7, 8]]","[[1, 12], [1, 13], [2, 12], [2, 13], [2, 15], [4, 7], [4, 18], [5, 18], [5, 20], [6, 17], [6, 18], [7, 18], [8, 19], [8, 20], [12, 15]]"
+193831,28109,538,7+,next96,R_W2,R_BASE,hard_overlaps,"[[1, 14], [4, 12], [7, 8]]","[[1, 13], [2, 12], [2, 15], [4, 7], [5, 18], [6, 18], [8, 20], [12, 15]]"
+193831,28109,538,7+,next96,R_W1,R_ZERO,nonbond_clashes,"[[6, 18]]","[[0, 12], [1, 12], [2, 11], [4, 16], [5, 17], [6, 17], [7, 16], [8, 18], [12, 15]]"
+193831,28109,538,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[0, 13], [1, 13], [6, 17], [8, 18]]"
+193831,28109,538,7+,next96,R_W2,R_ZERO,bad_length,"[0, 24]",[]
+193831,28109,538,7+,next96,R_W2,R_ZERO,bad_direction,[],[24]
+193831,28109,538,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[3, 12], [4, 11], [4, 12], [4, 15], [5, 15], [5, 16], [6, 16], [7, 8]]","[[0, 12], [1, 12], [1, 13], [2, 11], [4, 7], [4, 16], [5, 17], [5, 18], [6, 17], [7, 16], [8, 18], [12, 15]]"
+193831,28109,538,7+,next96,R_W2,R_ZERO,hard_overlaps,"[[1, 14], [4, 12], [7, 8]]","[[0, 13], [1, 13], [4, 7], [6, 17], [8, 18]]"
+193831,28109,538,7+,next96,R_W2,R_W1,bad_length,"[0, 24]",[]
+193831,28109,538,7+,next96,R_W2,R_W1,bad_direction,[],[24]
+193831,28109,538,7+,next96,R_W2,R_W1,nonbond_clashes,"[[3, 12], [4, 11], [4, 12], [4, 15], [5, 15], [5, 16], [6, 16], [7, 8]]","[[1, 13], [4, 7], [5, 18], [6, 18]]"
+193831,28109,538,7+,next96,R_W2,R_W1,hard_overlaps,"[[1, 14], [4, 12], [7, 8]]","[[4, 7]]"
+193831,28109,538,7+,next96,P_W2_MAIN,P_BASE,bad_direction,"[18, 33]",[]
+193831,28109,538,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[7, 8]]",[]
+193831,28109,538,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,"[18, 32]","[31, 33]"
+193831,28109,538,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[6, 8]]","[[7, 8]]"
+193831,28109,538,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[7, 8]]"
+193831,28109,538,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,"[18, 32]","[31, 33]"
+193831,28109,538,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[6, 8]]","[[7, 8]]"
+193831,28109,538,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[7, 8]]"
+193831,28109,538,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,"[18, 32, 133]",[]
+193831,28109,538,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[6, 8]]","[[7, 8]]"
+193831,28109,538,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,"[18, 32, 133]",[]
+193831,28109,538,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[6, 8]]","[[7, 8]]"
+193831,46703,538,7+,next96,R_W1,R_BASE,bad_length,[],[24]
+193831,46703,538,7+,next96,R_W1,R_BASE,nonbond_clashes,"[[3, 14], [4, 9], [4, 13], [4, 14], [5, 10], [5, 12], [6, 11], [8, 10], [8, 11]]","[[0, 9], [3, 10], [3, 11], [5, 16], [6, 16], [7, 16], [8, 16]]"
+193831,46703,538,7+,next96,R_W1,R_BASE,hard_overlaps,"[[5, 11]]","[[1, 14], [3, 10], [4, 11], [5, 15]]"
+193831,46703,538,7+,next96,R_W2,R_BASE,bad_length,[],[24]
+193831,46703,538,7+,next96,R_W2,R_BASE,bad_direction,[],[62]
+193831,46703,538,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[3, 14], [4, 9], [5, 10], [5, 12], [7, 11], [7, 15]]","[[0, 9], [3, 10], [3, 11], [4, 12], [5, 15], [5, 16], [6, 15], [6, 16], [7, 16], [8, 15], [8, 16]]"
+193831,46703,538,7+,next96,R_W2,R_BASE,hard_overlaps,"[[3, 14], [4, 10], [5, 11]]","[[1, 14], [3, 10], [4, 11], [5, 15], [6, 7]]"
+193831,46703,538,7+,next96,R_W1,R_ZERO,bad_direction,[62],[63]
+193831,46703,538,7+,next96,R_W1,R_ZERO,nonbond_clashes,"[[4, 9], [4, 10], [4, 14], [5, 12]]","[[3, 10], [7, 15]]"
+193831,46703,538,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[3, 14]]"
+193831,46703,538,7+,next96,R_W2,R_ZERO,bad_direction,[],[63]
+193831,46703,538,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[4, 9], [4, 10], [5, 12], [7, 11]]","[[3, 10], [4, 12], [4, 13], [5, 15], [6, 11], [6, 15], [8, 10], [8, 11], [8, 15]]"
+193831,46703,538,7+,next96,R_W2,R_ZERO,hard_overlaps,"[[4, 10]]","[[6, 7]]"
+193831,46703,538,7+,next96,R_W2,R_W1,bad_direction,[],[62]
+193831,46703,538,7+,next96,R_W2,R_W1,nonbond_clashes,"[[7, 11], [7, 15]]","[[4, 12], [4, 13], [4, 14], [5, 15], [6, 11], [6, 15], [8, 10], [8, 11], [8, 15]]"
+193831,46703,538,7+,next96,R_W2,R_W1,hard_overlaps,"[[3, 14], [4, 10]]","[[6, 7]]"
+114186,46703,5218,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[8, 10]]"
+114186,46703,5218,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[8, 10]]"
+114186,46703,5218,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[0, 9]]"
+114186,46703,5218,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[1, 9]]"
+114186,46703,5218,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[0, 9]]"
+114186,46703,5218,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 9], [1, 9]]"
+114186,46703,5218,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[0, 9]]"
+114186,46703,5218,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[0, 9]]"
+114186,46703,5218,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[1, 9]]"
+114186,46703,5218,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[0, 9]]"
+114186,46703,5218,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 9], [1, 9]]"
+114186,46703,5218,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[0, 9]]"
+114186,46703,5218,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[0, 9]]"
+185928,14317,3030,4-6,next96,R_W1,R_BASE,pocket_clashes,[],"[[14, 111]]"
+185928,14317,3030,4-6,next96,R_W2,R_BASE,pocket_clashes,[],"[[14, 111]]"
+150782,14317,7792,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[],[6]
+150782,14317,7792,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[0, 16], [19, 22]]"
+150782,14317,7792,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[19, 22]]"
+150782,14317,7792,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 16]]"
+150782,14317,7792,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[19, 22]]"
+150782,14317,7792,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[0, 16]]"
+150782,14317,7792,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[19, 22]]"
+150782,14317,7792,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 16]]"
+150782,14317,7792,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[19, 22]]"
+150782,14317,7792,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[0, 16]]"
+150782,46703,7792,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[6],[]
+150782,46703,7792,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[0, 15]]",[]
+150782,46703,7792,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[6],[]
+150782,46703,7792,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[0, 15]]",[]
+150782,46703,7792,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,bad_length,[6],[]
+150782,46703,7792,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,"[[0, 15]]",[]
+150782,46703,7792,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[6],[]
+150782,46703,7792,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[0, 15]]",[]
+172060,14317,8343,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 45], [0, 46]]"
+172060,28109,8343,7+,next96,P_W2_MAIN,P_BASE,bad_length,[90],[]
+172060,28109,8343,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 44], [1, 44], [18, 34], [18, 43], [31, 33], [33, 38], [36, 38], [37, 38]]","[[0, 45], [0, 46], [1, 47], [18, 44], [34, 38]]"
+172060,28109,8343,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[1, 44], [33, 39]]","[[1, 47], [18, 44]]"
+172060,28109,8343,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 47]]"
+172060,28109,8343,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[0, 47]]"
+172060,28109,8343,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[90],[]
+172060,28109,8343,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[0, 46], [35, 38], [35, 39], [36, 38], [36, 39], [37, 38]]",[]
+172060,28109,8343,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[33, 39], [36, 38], [36, 39]]","[[0, 47]]"
+172060,28109,8343,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[90],[]
+172060,28109,8343,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[0, 46], [0, 47], [35, 38], [35, 39], [36, 38], [36, 39], [37, 38]]",[]
+172060,28109,8343,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[33, 39], [36, 38], [36, 39]]",[]
+172060,28109,8343,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 47]]"
+172060,28109,8343,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[0, 47]]"
+172060,28109,8343,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[90],[]
+172060,28109,8343,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[0, 44], [1, 44], [1, 46], [18, 34], [18, 43], [19, 44], [31, 33], [33, 38], [36, 38], [37, 38]]","[[0, 47]]"
+172060,28109,8343,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[1, 44], [33, 39]]","[[0, 47]]"
+172060,28109,8343,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[90],[]
+172060,28109,8343,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[0, 44], [1, 44], [1, 46], [18, 34], [18, 43], [19, 44], [31, 33], [33, 38], [36, 38], [37, 38]]",[]
+172060,28109,8343,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[1, 44], [33, 39]]",[]
+172060,46703,8343,7+,next96,R_W1,R_BASE,bad_direction,[],[6]
+172060,46703,8343,7+,next96,R_W2,R_BASE,bad_direction,[],[6]
+172060,46703,8343,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[11, 47]]"
+172060,46703,8343,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[26, 47]]",[]
+139500,14317,2535,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[43],[]
+139500,14317,2535,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[5, 21]]",[]
+139500,14317,2535,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[5, 20]]",[]
+139500,14317,2535,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[43],[]
+139500,14317,2535,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[4, 20], [5, 21]]",[]
+139500,14317,2535,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[5, 20]]",[]
+139500,14317,2535,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[43],[]
+139500,14317,2535,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[4, 20], [5, 21]]",[]
+139500,14317,2535,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[5, 20]]",[]
+139500,14317,2535,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[43],[]
+139500,14317,2535,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[4, 20], [5, 21]]",[]
+139500,14317,2535,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[5, 20]]",[]
+139500,14317,2535,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[43],[]
+139500,14317,2535,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[4, 20], [5, 21]]",[]
+139500,14317,2535,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[5, 20]]",[]
+139500,28109,2535,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[0, 11]]"
+139500,28109,2535,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[0, 11]]"
+145759,14317,7604,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[15, 18]]"
+145759,14317,7604,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[15, 18]]",[]
+145759,14317,7604,7+,next96,R_W2,R_W1,nonbond_clashes,"[[15, 18]]",[]
+145759,28109,7604,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 16], [1, 16]]"
+145759,28109,7604,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 16], [1, 16]]"
+145759,28109,7604,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 16], [1, 16]]"
+145759,28109,7604,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 16], [1, 16]]"
+145759,28109,7604,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 16], [1, 16]]"
+145759,46703,7604,7+,next96,R_W1,R_BASE,bad_length,[],"[29, 44]"
+145759,46703,7604,7+,next96,R_W1,R_BASE,nonbond_clashes,"[[0, 14], [0, 18], [1, 14], [1, 15]]","[[1, 10], [2, 14], [3, 15]]"
+145759,46703,7604,7+,next96,R_W1,R_BASE,hard_overlaps,"[[1, 14], [1, 15]]","[[3, 5], [4, 11]]"
+145759,46703,7604,7+,next96,R_W2,R_BASE,bad_length,[],"[29, 44]"
+145759,46703,7604,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[0, 14], [0, 15], [0, 18], [1, 14], [1, 15]]","[[1, 10], [2, 14], [3, 15]]"
+145759,46703,7604,7+,next96,R_W2,R_BASE,hard_overlaps,"[[1, 14], [1, 15]]","[[2, 15], [3, 5], [4, 11]]"
+145759,46703,7604,7+,next96,R_W1,R_ZERO,bad_length,[39],[]
+145759,46703,7604,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[19, 22]]"
+145759,46703,7604,7+,next96,R_W2,R_ZERO,bad_length,[39],[]
+145759,46703,7604,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[0, 15]]",[]
+145759,46703,7604,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[2, 15], [19, 22]]"
+145759,46703,7604,7+,next96,R_W2,R_W1,nonbond_clashes,"[[0, 15]]",[]
+145759,46703,7604,7+,next96,R_W2,R_W1,hard_overlaps,[],"[[2, 15]]"
+145759,46703,7604,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[1, 22]]"
+145759,46703,7604,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[1, 18]]",[]
+145759,46703,7604,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[1, 18]]"
+145759,46703,7604,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[1, 18]]",[]
+145759,46703,7604,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[1, 18]]"
+165512,14317,6339,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[1, 6]]"
+165512,14317,6339,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[0, 5]]",[]
+165512,14317,6339,7+,next96,R_W2,R_BASE,hard_overlaps,"[[1, 5], [1, 6]]",[]
+165512,14317,6339,7+,next96,R_W1,R_ZERO,bad_length,[4],[]
+165512,14317,6339,7+,next96,R_W1,R_ZERO,nonbond_clashes,"[[1, 5]]",[]
+165512,14317,6339,7+,next96,R_W1,R_ZERO,hard_overlaps,"[[0, 6]]",[]
+165512,14317,6339,7+,next96,R_W2,R_ZERO,bad_length,[4],[]
+165512,14317,6339,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[0, 5], [1, 5], [1, 6]]",[]
+165512,14317,6339,7+,next96,R_W2,R_ZERO,hard_overlaps,"[[0, 6], [1, 5], [1, 6]]",[]
+165512,14317,6339,7+,next96,R_W2,R_W1,nonbond_clashes,"[[0, 5], [1, 6]]",[]
+165512,14317,6339,7+,next96,R_W2,R_W1,hard_overlaps,"[[1, 5], [1, 6]]",[]
+165512,14317,6339,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[216],[]
+165512,14317,6339,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[216],[]
+165512,14317,6339,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[216],[]
+165512,28109,6339,7+,next96,P_W2_MAIN,P_BASE,bad_length,[50],[]
+165512,28109,6339,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[3, 21], [4, 21]]"
+165512,28109,6339,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[3, 19]]",[]
+165512,46703,6339,7+,next96,P_W2_MAIN,P_BASE,bad_length,[157],[]
+165512,46703,6339,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[157],[]
+165512,46703,6339,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[157],[]
+165512,46703,6339,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[157],[]
+165512,46703,6339,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[157],[]
+149538,14317,7513,4-6,next96,R_W1,R_BASE,pocket_clashes,"[[24, 17]]","[[25, 38]]"
+149538,14317,7513,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[4, 20], [5, 20]]"
+149538,14317,7513,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[5, 20], [16, 19]]"
+149538,14317,7513,4-6,next96,R_W2,R_BASE,pocket_clashes,[],"[[25, 38]]"
+149538,14317,7513,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[4, 20], [5, 20]]"
+149538,14317,7513,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[5, 20]]"
+149538,14317,7513,4-6,next96,R_W1,R_ZERO,pocket_clashes,"[[24, 17]]",[]
+149538,14317,7513,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[4, 20], [5, 20]]"
+149538,14317,7513,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[4, 20], [5, 20]]"
+149538,14317,7513,4-6,next96,R_W2,R_ZERO,hard_overlaps,"[[16, 19]]",[]
+149538,14317,7513,4-6,next96,R_W2,R_W1,pocket_clashes,[],"[[24, 17]]"
+149538,14317,7513,4-6,next96,R_W2,R_W1,hard_overlaps,"[[16, 19]]",[]
+149538,28109,7513,4-6,next96,R_W1,R_BASE,pocket_clashes,[],"[[24, 38], [25, 38]]"
+149538,28109,7513,4-6,next96,R_W1,R_BASE,bad_length,[],[20]
+149538,28109,7513,4-6,next96,R_W1,R_BASE,bad_direction,[20],[]
+149538,28109,7513,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[5, 20]]"
+149538,28109,7513,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[3, 15], [5, 20]]"
+149538,28109,7513,4-6,next96,R_W2,R_BASE,bad_length,[],[20]
+149538,28109,7513,4-6,next96,R_W2,R_BASE,bad_direction,[20],[]
+149538,28109,7513,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[4, 20]]"
+149538,28109,7513,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[3, 15], [5, 20]]"
+149538,28109,7513,4-6,next96,R_W1,R_ZERO,pocket_clashes,[],"[[25, 38]]"
+149538,28109,7513,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[5, 20]]"
+149538,28109,7513,4-6,next96,R_W1,R_ZERO,hard_overlaps,[],"[[5, 20]]"
+149538,28109,7513,4-6,next96,R_W2,R_ZERO,pocket_clashes,"[[24, 38]]",[]
+149538,28109,7513,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[4, 20]]"
+149538,28109,7513,4-6,next96,R_W2,R_ZERO,hard_overlaps,[],"[[5, 20]]"
+149538,28109,7513,4-6,next96,R_W2,R_W1,pocket_clashes,"[[24, 38], [25, 38]]",[]
+149538,28109,7513,4-6,next96,R_W2,R_W1,nonbond_clashes,"[[5, 20]]","[[4, 20]]"
+149538,46703,7513,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[10, 16]]","[[7, 25], [7, 26]]"
+149538,46703,7513,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[8, 21]]"
+149538,46703,7513,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[7, 21], [8, 20]]"
+149538,46703,7513,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[7, 21], [8, 20]]"
+149538,46703,7513,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[7, 21], [8, 20]]"
+149538,46703,7513,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[7, 21], [8, 20]]"
+145069,14317,7573,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[],[49]
+145069,14317,7573,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[7, 16]]"
+145069,14317,7573,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[7, 16]]"
+145069,14317,7573,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[7, 16]]"
+145069,14317,7573,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[7, 16]]"
+145069,14317,7573,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[7, 16]]"
+145069,14317,7573,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,bad_length,[],[49]
+145069,14317,7573,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,bad_direction,[],[49]
+145069,14317,7573,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[7, 16]]"
+145069,14317,7573,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[18, 21]]"
+145069,14317,7573,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[49]
+145069,14317,7573,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[49]
+145069,14317,7573,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[7, 16]]"
+145069,14317,7573,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[18, 21]]"
+145069,28109,7573,4-6,next96,R_W1,R_BASE,bad_direction,[40],[]
+145069,28109,7573,4-6,next96,R_W2,R_BASE,bad_direction,[40],[]
+145069,28109,7573,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,pocket_clashes,"[[14, 160]]",[]
+145069,28109,7573,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[43]
+145069,28109,7573,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,pocket_clashes,"[[14, 160]]",[]
+145069,28109,7573,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[43]
+145069,46703,7573,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[9, 13]]"
+145069,46703,7573,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[9, 13]]"
+145069,46703,7573,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[9, 13]]"
+145069,46703,7573,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[9, 13]]"
+183714,14317,1336,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[16, 21]]"
+183714,14317,1336,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[16, 21]]"
+183714,46703,1336,4-6,next96,R_W1,R_BASE,nonbond_clashes,"[[19, 24]]",[]
+183714,46703,1336,4-6,next96,R_W2,R_BASE,bad_length,[],[34]
+183714,46703,1336,4-6,next96,R_W2,R_BASE,nonbond_clashes,"[[19, 22], [19, 24]]",[]
+183714,46703,1336,4-6,next96,R_W1,R_ZERO,nonbond_clashes,"[[19, 24]]",[]
+183714,46703,1336,4-6,next96,R_W2,R_ZERO,bad_length,[],[34]
+183714,46703,1336,4-6,next96,R_W2,R_ZERO,nonbond_clashes,"[[19, 22], [19, 24]]",[]
+183714,46703,1336,4-6,next96,R_W2,R_W1,bad_length,[],[34]
+183714,46703,1336,4-6,next96,R_W2,R_W1,nonbond_clashes,"[[19, 22]]",[]
+183714,46703,1336,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[2, 25]]"
+183714,46703,1336,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[2, 25]]"
+183714,46703,1336,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[2, 25]]"
+183714,46703,1336,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[2, 25]]"
+183714,46703,1336,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[2, 25]]"
+144444,14317,6276,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[12, 18], [12, 19], [13, 19]]"
+144444,14317,6276,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[12, 19]]"
+144444,14317,6276,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[12, 18], [12, 19], [13, 19]]"
+144444,14317,6276,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[12, 19]]"
+144444,14317,6276,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[12, 19]]"
+144444,14317,6276,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[12, 19]]"
+144444,28109,6276,7+,next96,R_W1,R_ZERO,bad_length,[],[137]
+144444,28109,6276,7+,next96,R_W2,R_ZERO,bad_length,[],[137]
+144444,28109,6276,7+,next96,P_W2_MAIN,P_BASE,pocket_clashes,"[[28, 79]]",[]
+144444,28109,6276,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[12, 25]]"
+144444,46703,6276,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[23, 25]]"
+144444,46703,6276,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[23, 25]]"
+144444,46703,6276,7+,next96,P_W2_MAIN,P_BASE,pocket_clashes,[],"[[5, 21], [11, 20], [11, 21]]"
+144444,46703,6276,7+,next96,P_W2_MAIN,P_BASE,bad_length,[76],[]
+144444,46703,6276,7+,next96,P_W2_MAIN,P_BASE,bad_direction,"[39, 59, 76]",[30]
+144444,46703,6276,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[2, 12]]",[]
+144444,46703,6276,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[12, 22]]",[]
+144444,46703,6276,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,"[59, 76]",[]
+144444,46703,6276,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,"[59, 76]",[]
+144444,46703,6276,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,"[59, 76]",[]
+144444,46703,6276,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,"[59, 76]",[]
+159796,28109,2985,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 13]]"
+159796,46703,2985,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[0, 16]]"
+159796,46703,2985,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[0, 16]]"
+159796,46703,2985,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[],[3]
+159796,46703,2985,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[6, 9]]"
+159796,46703,2985,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[3]
+159796,46703,2985,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[6, 9]]"
+159796,46703,2985,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[],[3]
+159796,46703,2985,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[6, 9]]"
+159796,46703,2985,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[3]
+159796,46703,2985,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[6, 9]]"
+159796,46703,2985,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[],[3]
+159796,46703,2985,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[6, 9]]"
+114571,28109,1775,7+,next96,R_W1,R_BASE,bad_direction,[],[227]
+114571,28109,1775,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[20, 21]]"
+114571,28109,1775,7+,next96,R_W2,R_BASE,bad_direction,[],[227]
+114571,28109,1775,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[20, 21]]"
+114571,28109,1775,7+,next96,R_W1,R_ZERO,bad_direction,[],[227]
+114571,28109,1775,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[20, 21], [20, 23]]"
+114571,28109,1775,7+,next96,R_W2,R_ZERO,bad_direction,[],[227]
+114571,28109,1775,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[20, 21], [20, 23]]"
+114571,28109,1775,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[1, 20]]"
+114571,28109,1775,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[1, 20]]"
+168370,14317,980,7+,next96,R_W1,R_BASE,pocket_clashes,"[[9, 110]]",[]
+168370,14317,980,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[3, 6], [4, 6], [4, 18], [4, 19], [5, 6], [7, 19], [16, 19]]"
+168370,14317,980,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[4, 19], [5, 6], [16, 19]]"
+168370,14317,980,7+,next96,R_W2,R_BASE,bad_length,[],[90]
+168370,14317,980,7+,next96,R_W2,R_BASE,bad_direction,[],[90]
+168370,14317,980,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[12, 27]]","[[3, 6], [4, 6], [4, 7], [4, 18], [4, 19], [5, 6], [7, 19], [16, 19]]"
+168370,14317,980,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[4, 19], [5, 6], [16, 19]]"
+168370,14317,980,7+,next96,R_W1,R_ZERO,pocket_clashes,"[[9, 110]]",[]
+168370,14317,980,7+,next96,R_W1,R_ZERO,bad_direction,[],[62]
+168370,14317,980,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[4, 6], [4, 19], [5, 6], [6, 19], [7, 19], [16, 19]]"
+168370,14317,980,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[4, 7], [5, 6], [7, 19]]"
+168370,14317,980,7+,next96,R_W2,R_ZERO,bad_length,[],[90]
+168370,14317,980,7+,next96,R_W2,R_ZERO,bad_direction,[],"[62, 90]"
+168370,14317,980,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[12, 27]]","[[4, 6], [4, 7], [4, 19], [5, 6], [6, 19], [7, 19], [16, 19]]"
+168370,14317,980,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[4, 7], [5, 6], [7, 19]]"
+168370,14317,980,7+,next96,R_W2,R_W1,pocket_clashes,[],"[[9, 110]]"
+168370,14317,980,7+,next96,R_W2,R_W1,bad_length,[],[90]
+168370,14317,980,7+,next96,R_W2,R_W1,bad_direction,[],[90]
+168370,14317,980,7+,next96,R_W2,R_W1,nonbond_clashes,"[[12, 27]]","[[4, 7]]"
+168370,14317,980,7+,next96,P_W2_MAIN,P_BASE,bad_length,[96],[93]
+168370,14317,980,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[96],[93]
+168370,14317,980,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[12, 31]]","[[12, 27], [12, 28]]"
+168370,14317,980,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[13, 31]]","[[12, 27], [13, 27]]"
+168370,14317,980,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[12, 28]]"
+168370,14317,980,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[12, 27]]"
+168370,14317,980,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[96],[93]
+168370,14317,980,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[96],[93]
+168370,14317,980,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[12, 31]]","[[12, 27], [12, 28]]"
+168370,14317,980,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[13, 31]]","[[12, 27]]"
+168370,14317,980,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[96],[93]
+168370,14317,980,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[96],[93]
+168370,14317,980,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[12, 31]]","[[12, 27]]"
+168370,14317,980,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[13, 31]]",[]
+168370,14317,980,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[12, 28]]"
+168370,14317,980,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[12, 27], [13, 27]]"
+168370,14317,980,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[96],[93]
+168370,14317,980,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[96],[93]
+168370,14317,980,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[12, 31]]","[[12, 27], [12, 28]]"
+168370,14317,980,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[13, 31]]","[[12, 27], [13, 27]]"
+168370,14317,980,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[96],[93]
+168370,14317,980,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[96],[93]
+168370,14317,980,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[12, 31]]","[[12, 27]]"
+168370,14317,980,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[13, 31]]",[]
+168370,28109,980,7+,next96,R_W1,R_ZERO,bad_direction,[93],[]
+168370,28109,980,7+,next96,R_W2,R_ZERO,bad_direction,[93],[]
+168370,28109,980,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],[65]
+168370,28109,980,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[12, 27]]",[]
+168370,28109,980,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[93]
+168370,28109,980,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[],[93]
+168370,28109,980,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[93]
+168370,28109,980,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[],[93]
+120088,14317,5981,7+,next96,P_W2_MAIN,P_BASE,bad_length,[220],[]
+120088,14317,5981,7+,next96,P_W2_MAIN,P_BASE,bad_direction,"[137, 144]",[]
+120088,14317,5981,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 33]]"
+120088,14317,5981,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[8, 34]]",[]
+120088,28109,5981,7+,next96,R_W1,R_BASE,bad_length,[556],[368]
+120088,28109,5981,7+,next96,R_W1,R_BASE,bad_direction,[],[414]
+120088,28109,5981,7+,next96,R_W1,R_BASE,nonbond_clashes,"[[16, 31]]","[[16, 37], [16, 39], [17, 28], [18, 31], [18, 38], [19, 27], [20, 28]]"
+120088,28109,5981,7+,next96,R_W1,R_BASE,hard_overlaps,"[[16, 31]]","[[16, 37], [17, 31], [17, 38]]"
+120088,28109,5981,7+,next96,R_W2,R_BASE,bad_length,[],"[368, 414]"
+120088,28109,5981,7+,next96,R_W2,R_BASE,bad_direction,[],"[206, 414]"
+120088,28109,5981,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[17, 37], [18, 36]]","[[17, 28], [17, 31], [17, 38], [18, 31], [18, 38], [19, 27], [20, 28]]"
+120088,28109,5981,7+,next96,R_W2,R_BASE,hard_overlaps,"[[16, 39]]","[[16, 38], [17, 31], [17, 38], [20, 27]]"
+120088,28109,5981,7+,next96,R_W1,R_ZERO,bad_length,[556],[]
+120088,28109,5981,7+,next96,R_W1,R_ZERO,bad_direction,[206],[]
+120088,28109,5981,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[16, 37], [18, 38]]"
+120088,28109,5981,7+,next96,R_W1,R_ZERO,hard_overlaps,"[[16, 31]]","[[17, 31], [17, 38]]"
+120088,28109,5981,7+,next96,R_W2,R_ZERO,bad_length,[],[414]
+120088,28109,5981,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[16, 39], [17, 37], [18, 36]]","[[16, 31], [17, 31], [17, 38], [18, 38]]"
+120088,28109,5981,7+,next96,R_W2,R_ZERO,hard_overlaps,"[[16, 37], [16, 39]]","[[16, 38], [17, 31], [17, 38], [20, 27]]"
+120088,28109,5981,7+,next96,R_W2,R_W1,bad_length,[],"[414, 556]"
+120088,28109,5981,7+,next96,R_W2,R_W1,bad_direction,[],[206]
+120088,28109,5981,7+,next96,R_W2,R_W1,nonbond_clashes,"[[16, 37], [16, 39], [17, 37], [18, 36]]","[[16, 31], [17, 31], [17, 38]]"
+120088,28109,5981,7+,next96,R_W2,R_W1,hard_overlaps,"[[16, 37], [16, 39]]","[[16, 31], [16, 38], [20, 27]]"
+120088,28109,5981,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[315],[]
+120088,28109,5981,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 30]]","[[0, 7]]"
+120088,28109,5981,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[0, 30]]",[]
+120088,28109,5981,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[315],[]
+120088,28109,5981,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[0, 30]]",[]
+120088,28109,5981,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[315],[]
+120088,28109,5981,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[0, 30]]",[]
+120088,28109,5981,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[315],[]
+120088,28109,5981,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[0, 30]]",[]
+120088,28109,5981,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[315],[]
+120088,28109,5981,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[0, 30]]",[]
+120088,46703,5981,7+,next96,P_W2_MAIN,P_BASE,pocket_clashes,"[[8, 71], [11, 71], [14, 71], [36, 46]]",[]
+120088,46703,5981,7+,next96,P_W2_MAIN,P_BASE,bad_length,[203],"[205, 278]"
+120088,46703,5981,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],[205]
+120088,46703,5981,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[17, 23]]","[[2, 6], [3, 6], [3, 7], [4, 7], [8, 12], [9, 11], [9, 12], [12, 30], [15, 22], [21, 31], [22, 31], [23, 30], [23, 31], [24, 31]]"
+120088,46703,5981,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[8, 11]]","[[3, 6], [3, 7], [4, 7], [8, 12], [8, 13], [12, 13], [23, 30], [23, 31]]"
+120088,46703,5981,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_direction,[137],[]
+120088,46703,5981,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[24, 31]]","[[3, 7], [8, 11], [22, 31]]"
+120088,46703,5981,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[2, 6], [3, 6], [4, 7], [22, 31], [23, 30], [23, 31]]"
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[137],[278]
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[203],"[205, 278]"
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[2, 6], [3, 6], [3, 7], [4, 7], [8, 11], [8, 12], [12, 30], [22, 31], [23, 30], [23, 31]]"
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[5, 27]]","[[2, 6], [3, 6], [4, 7], [8, 12], [12, 13], [22, 31], [23, 30], [23, 31]]"
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[137],[278]
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[203],"[137, 205, 278]"
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[2, 6], [3, 6], [4, 7], [8, 12], [12, 30], [23, 30], [23, 31], [24, 31]]"
+120088,46703,5981,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[5, 27]]","[[8, 12], [12, 13]]"
+120088,46703,5981,7+,next96,P_W1_TRIG,P_ZERO_TRIG,bad_direction,[137],[]
+120088,46703,5981,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[24, 31]]","[[3, 7], [8, 11], [22, 31]]"
+120088,46703,5981,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[2, 6], [3, 6], [4, 7], [22, 31], [23, 30], [23, 31]]"
+120088,46703,5981,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[137],[278]
+120088,46703,5981,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[203],"[205, 278]"
+120088,46703,5981,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[2, 6], [3, 6], [3, 7], [4, 7], [8, 11], [8, 12], [12, 30], [22, 31], [23, 30], [23, 31]]"
+120088,46703,5981,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[5, 27]]","[[2, 6], [3, 6], [4, 7], [8, 12], [12, 13], [22, 31], [23, 30], [23, 31]]"
+120088,46703,5981,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[137],[278]
+120088,46703,5981,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[203],"[137, 205, 278]"
+120088,46703,5981,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[2, 6], [3, 6], [4, 7], [8, 12], [12, 30], [23, 30], [23, 31], [24, 31]]"
+120088,46703,5981,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[5, 27]]","[[8, 12], [12, 13]]"
+140567,14317,6618,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[3, 17]]"
+140567,28109,6618,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[3, 14]]"
+140567,28109,6618,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[3, 14]]"
+190384,14317,3143,7+,next96,P_W2_MAIN,P_BASE,bad_length,[],[15]
+190384,14317,3143,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],"[15, 50]"
+190384,14317,3143,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[8, 18]]","[[4, 17], [8, 22], [9, 10], [16, 22], [22, 24]]"
+190384,14317,3143,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[8, 22], [22, 24]]"
+190384,28109,3143,7+,next96,R_W1,R_BASE,nonbond_clashes,"[[9, 12]]","[[9, 10], [17, 22], [18, 22], [20, 22]]"
+190384,28109,3143,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[17, 22]]"
+190384,28109,3143,7+,next96,R_W2,R_BASE,bad_direction,[50],[48]
+190384,28109,3143,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[9, 10], [17, 22], [18, 22], [20, 22]]"
+190384,28109,3143,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[17, 22]]"
+190384,28109,3143,7+,next96,R_W1,R_ZERO,bad_direction,[],[50]
+190384,28109,3143,7+,next96,R_W1,R_ZERO,nonbond_clashes,"[[9, 12]]","[[17, 22], [18, 22]]"
+190384,28109,3143,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[17, 22], [18, 22]]"
+190384,28109,3143,7+,next96,R_W2,R_ZERO,bad_direction,[],[48]
+190384,28109,3143,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[17, 22], [18, 22]]"
+190384,28109,3143,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[17, 22], [18, 22]]"
+190384,28109,3143,7+,next96,R_W2,R_W1,bad_direction,[50],[48]
+190384,28109,3143,7+,next96,R_W2,R_W1,nonbond_clashes,[],"[[9, 12]]"
+190384,28109,3143,7+,next96,P_W2_MAIN,P_BASE,bad_length,[45],[]
+190384,28109,3143,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[18, 22]]"
+190384,28109,3143,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[15, 22]]","[[17, 22]]"
+190384,46703,3143,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[9, 10]]"
+190384,46703,3143,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[9, 10]]"
+190384,46703,3143,7+,next96,R_W2,R_W1,nonbond_clashes,[],"[[9, 10]]"
+190384,46703,3143,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],[48]
+190384,46703,3143,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[21, 22]]","[[17, 22], [18, 22]]"
+190384,46703,3143,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[21, 22]]","[[17, 22]]"
+102968,14317,2075,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[5, 9]]",[]
+102968,14317,2075,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[5, 9]]",[]
+102968,28109,2075,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[],[3]
+102968,28109,2075,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[0, 24], [1, 24], [2, 24]]"
+102968,28109,2075,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[23],[]
+102968,28109,2075,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[0, 25], [0, 28]]","[[2, 24]]"
+102968,28109,2075,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[17, 24]]",[]
+102968,46703,2075,4-6,next96,P_W2_MAIN,P_BASE,pocket_clashes,[],"[[14, 20]]"
+102968,46703,2075,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[5],[]
+102968,46703,2075,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[0, 20]]",[]
+102968,46703,2075,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[4, 9]]"
+102968,46703,2075,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[4, 9]]"
+102968,46703,2075,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[4, 9]]"
+102968,46703,2075,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[4, 9]]"
+167991,14317,7617,4-6,next96,R_W2,R_BASE,bad_length,[127],[]
+167991,14317,7617,4-6,next96,R_W2,R_ZERO,bad_length,[127],[]
+167991,14317,7617,4-6,next96,R_W2,R_W1,bad_length,[127],[]
+167991,46703,7617,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[12, 19], [12, 28]]"
+159481,28109,6553,4-6,next96,P_W2_MAIN,P_BASE,pocket_clashes,[],"[[8, 4]]"
+159481,28109,6553,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[7, 9]]"
+131714,14317,6923,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[10, 15]]",[]
+131714,14317,6923,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[10, 15]]",[]
+131714,14317,6923,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[10, 15]]",[]
+131714,14317,6923,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,"[[10, 15]]",[]
+131714,14317,6923,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[10, 15]]",[]
+131714,28109,6923,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[5, 26]]"
+131714,28109,6923,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[7, 27]]"
+131714,28109,6923,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[5, 26], [7, 27]]"
+131714,28109,6923,7+,next96,R_W2,R_W1,nonbond_clashes,[],"[[5, 26]]"
+131714,46703,6923,7+,next96,P_W2_MAIN,P_BASE,bad_length,[263],[]
+131714,46703,6923,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[17, 30]]",[]
+131714,46703,6923,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[263],[]
+131714,46703,6923,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[17, 30]]",[]
+131714,46703,6923,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[263],[]
+131714,46703,6923,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[17, 30]]",[]
+117292,14317,5652,4-6,next96,R_W2,R_BASE,bad_direction,[5],[]
+117292,14317,5652,4-6,next96,R_W2,R_ZERO,bad_direction,[5],[]
+117292,14317,5652,4-6,next96,R_W2,R_W1,bad_direction,[5],[]
+117292,14317,5652,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[18],[]
+117292,28109,5652,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[10, 20]]"
+117292,28109,5652,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[10, 20]]"
+117292,46703,5652,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[19, 21]]"
+117292,46703,5652,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[19, 21]]"
+117292,46703,5652,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[7, 23], [19, 21]]"
+117292,46703,5652,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[7, 23], [19, 21]]"
+117292,46703,5652,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[19, 21]]"
+117292,46703,5652,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[19, 21]]"
+117292,46703,5652,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[19, 21]]"
+117292,46703,5652,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[19, 21]]"
+117292,46703,5652,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[19, 21]]"
+125810,28109,6502,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[0, 16]]"
+125810,28109,6502,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[0, 16]]"
+125810,28109,6502,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[0, 16]]"
+125810,28109,6502,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[0, 16]]"
+125810,46703,6502,7+,next96,P_W2_MAIN,P_BASE,bad_length,"[37, 162, 241]",[93]
+125810,46703,6502,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[3, 31], [4, 31], [8, 20]]","[[9, 19], [11, 21], [22, 31], [23, 31]]"
+125810,46703,6502,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[4, 31], [8, 20]]","[[8, 19], [9, 19], [11, 21], [23, 31]]"
+125810,46703,6502,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,pocket_clashes,"[[8, 278]]",[]
+125810,46703,6502,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[8, 20]]",[]
+125810,46703,6502,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[8, 20]]",[]
+125810,46703,6502,7+,next96,P_W2_UNCOND,P_W1_UNCOND,pocket_clashes,"[[8, 278]]",[]
+125810,46703,6502,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[8, 20]]",[]
+125810,46703,6502,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[8, 20]]",[]
+125810,46703,6502,7+,next96,P_W2_TRIG,P_ZERO_TRIG,pocket_clashes,"[[8, 278]]",[]
+125810,46703,6502,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[8, 20]]",[]
+125810,46703,6502,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[8, 20]]",[]
+125810,46703,6502,7+,next96,P_W2_TRIG,P_W1_TRIG,pocket_clashes,"[[8, 278]]",[]
+125810,46703,6502,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[8, 20]]",[]
+125810,46703,6502,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[8, 20]]",[]
+195099,46703,242,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,pocket_clashes,[],"[[13, 14]]"
+195099,46703,242,7+,next96,P_W2_UNCOND,P_W1_UNCOND,pocket_clashes,[],"[[13, 14]]"
+195099,46703,242,7+,next96,P_W2_TRIG,P_ZERO_TRIG,pocket_clashes,[],"[[13, 14]]"
+195099,46703,242,7+,next96,P_W2_TRIG,P_W1_TRIG,pocket_clashes,[],"[[13, 14]]"
+115110,14317,2437,7+,next96,R_W1,R_BASE,bad_direction,[326],[]
+115110,14317,2437,7+,next96,R_W2,R_BASE,bad_direction,[326],[]
+115110,14317,2437,7+,next96,R_W1,R_ZERO,bad_direction,[326],[]
+115110,14317,2437,7+,next96,R_W2,R_ZERO,bad_direction,[326],[]
+115110,14317,2437,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],[203]
+115110,14317,2437,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[203]
+115110,14317,2437,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[203]
+115110,14317,2437,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[203]
+115110,14317,2437,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[],[203]
+115110,28109,2437,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],"[205, 323]"
+115110,28109,2437,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[6, 35], [17, 34], [17, 35], [22, 36]]",[]
+115110,28109,2437,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[17, 34], [17, 35]]",[]
+115110,28109,2437,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[323]
+115110,28109,2437,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[5, 35], [5, 36], [6, 35]]",[]
+115110,28109,2437,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[323]
+115110,28109,2437,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[5, 35], [5, 36], [6, 35]]",[]
+115110,28109,2437,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[323]
+115110,28109,2437,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[5, 35], [5, 36], [6, 35]]",[]
+115110,28109,2437,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[],[323]
+115110,28109,2437,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[5, 35], [5, 36], [6, 35]]",[]
+140324,14317,5912,4-6,next96,R_W1,R_BASE,bad_length,[5],[]
+140324,14317,5912,4-6,next96,R_W1,R_BASE,nonbond_clashes,"[[26, 28]]",[]
+140324,14317,5912,4-6,next96,R_W2,R_BASE,bad_length,[5],[]
+140324,14317,5912,4-6,next96,R_W2,R_BASE,nonbond_clashes,"[[26, 28]]",[]
+140324,14317,5912,4-6,next96,R_W2,R_BASE,hard_overlaps,"[[26, 28]]",[]
+140324,14317,5912,4-6,next96,R_W1,R_ZERO,bad_length,[5],[]
+140324,14317,5912,4-6,next96,R_W2,R_ZERO,bad_length,[5],[]
+140324,14317,5912,4-6,next96,R_W2,R_ZERO,hard_overlaps,"[[26, 28]]",[]
+140324,14317,5912,4-6,next96,R_W2,R_W1,hard_overlaps,"[[26, 28]]",[]
+140324,28109,5912,4-6,next96,R_W1,R_BASE,bad_direction,[5],[]
+140324,28109,5912,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[26, 27]]"
+140324,28109,5912,4-6,next96,R_W2,R_BASE,bad_direction,[5],[]
+140324,28109,5912,4-6,next96,R_W2,R_ZERO,hard_overlaps,"[[26, 27]]",[]
+140324,28109,5912,4-6,next96,R_W2,R_W1,hard_overlaps,"[[26, 27]]",[]
+140324,46703,5912,4-6,next96,R_W2,R_BASE,bad_direction,[6],[]
+140324,46703,5912,4-6,next96,R_W2,R_ZERO,bad_direction,[6],[]
+140324,46703,5912,4-6,next96,R_W2,R_W1,bad_direction,[6],[]
+159629,46703,1830,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[7, 20]]"
+159629,46703,1830,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[7, 20]]"
+178807,14317,602,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[9, 10]]",[]
+178807,14317,602,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_direction,[],[8]
+178807,14317,602,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[8]
+178807,14317,602,7+,next96,P_W1_TRIG,P_ZERO_TRIG,bad_direction,[],[8]
+178807,14317,602,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[8]
+178807,14317,602,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[9, 10]]",[]
+178807,14317,602,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[9, 10]]",[]
+178807,28109,602,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[9, 10]]"
+178807,28109,602,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[9, 10]]"
+178807,28109,602,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[9, 10]]"
+178807,28109,602,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[9, 10]]"
+178807,46703,602,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[9, 13], [19, 20]]"
+178807,46703,602,7+,next96,R_W2,R_BASE,bad_direction,[44],[]
+178807,46703,602,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[9, 10]]","[[9, 13], [19, 20]]"
+178807,46703,602,7+,next96,R_W2,R_BASE,hard_overlaps,"[[18, 20]]",[]
+178807,46703,602,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[19, 20]]"
+178807,46703,602,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[18, 20]]"
+178807,46703,602,7+,next96,R_W2,R_ZERO,bad_direction,[44],[]
+178807,46703,602,7+,next96,R_W2,R_ZERO,nonbond_clashes,"[[9, 10]]","[[19, 20]]"
+178807,46703,602,7+,next96,R_W2,R_W1,bad_direction,[44],[]
+178807,46703,602,7+,next96,R_W2,R_W1,nonbond_clashes,"[[9, 10]]",[]
+178807,46703,602,7+,next96,R_W2,R_W1,hard_overlaps,"[[18, 20]]",[]
+178807,46703,602,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[],[51]
+178807,46703,602,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[14, 20]]"
+178807,46703,602,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[14, 20]]"
+136543,14317,5983,2-3,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[13],[]
+136543,14317,5983,2-3,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[13],[]
+136543,14317,5983,2-3,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[13],[]
+136543,14317,5983,2-3,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[13],[]
+136543,28109,5983,2-3,next96,P_W2_MAIN,P_BASE,bad_direction,"[12, 18]",[]
+136543,28109,5983,2-3,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,"[12, 18]",[]
+136543,28109,5983,2-3,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,"[12, 18]",[]
+136543,28109,5983,2-3,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,"[12, 18]",[]
+136543,28109,5983,2-3,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,"[12, 18]",[]
+136543,46703,5983,2-3,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[8, 12]]"
+136543,46703,5983,2-3,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[],[13]
+136543,46703,5983,2-3,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[8, 11]]",[]
+136543,46703,5983,2-3,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[13]
+136543,46703,5983,2-3,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[13]
+136543,46703,5983,2-3,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[13]
+136543,46703,5983,2-3,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[8, 11]]"
+136543,46703,5983,2-3,next96,P_W1_TRIG,P_ZERO_TRIG,bad_length,[],[13]
+136543,46703,5983,2-3,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[8, 11]]",[]
+136543,46703,5983,2-3,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[13]
+136543,46703,5983,2-3,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[13]
+136543,46703,5983,2-3,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[],[13]
+136543,46703,5983,2-3,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[8, 11]]"
+141020,14317,248,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[11, 14]]"
+141020,28109,248,7+,next96,R_W1,R_BASE,bad_direction,[],[48]
+141020,28109,248,7+,next96,R_W2,R_BASE,bad_direction,[],[48]
+141020,28109,248,7+,next96,P_W2_MAIN,P_BASE,bad_length,[35],[]
+141020,28109,248,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[46],[]
+141020,28109,248,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[2, 6]]",[]
+197673,14317,8589,7+,next96,R_W1,R_BASE,nonbond_clashes,"[[8, 14]]",[]
+197673,14317,8589,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[8, 14]]",[]
+197673,14317,8589,7+,next96,R_W1,R_ZERO,bad_direction,[],[15]
+197673,14317,8589,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[9, 18]]"
+197673,14317,8589,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[8, 18]]"
+197673,14317,8589,7+,next96,R_W2,R_ZERO,bad_direction,[],[15]
+197673,14317,8589,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[9, 18]]"
+197673,14317,8589,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[8, 18]]"
+197673,14317,8589,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[19, 20]]","[[19, 23]]"
+197673,28109,8589,7+,next96,R_W1,R_BASE,bad_direction,[15],[]
+197673,28109,8589,7+,next96,R_W2,R_BASE,bad_direction,[15],[]
+197673,28109,8589,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[8, 18]]"
+197673,46703,8589,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[2],[]
+197673,46703,8589,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[3, 17]]","[[0, 17], [1, 17], [2, 10], [2, 11], [6, 17]]"
+197673,46703,8589,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[0, 17], [2, 10]]"
+197673,46703,8589,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 17], [1, 17]]"
+197673,46703,8589,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[0, 17]]"
+197673,46703,8589,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 17], [1, 17]]"
+197673,46703,8589,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[0, 17]]"
+197673,46703,8589,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 17], [1, 17], [2, 10], [2, 11], [6, 17]]"
+197673,46703,8589,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[0, 17], [2, 10]]"
+197673,46703,8589,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[0, 17], [1, 17], [2, 10], [2, 11], [6, 17]]"
+197673,46703,8589,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[0, 17], [2, 10]]"
+142992,14317,3924,4-6,next96,R_W1,R_BASE,bad_length,[],[42]
+142992,14317,3924,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[4, 11]]"
+142992,14317,3924,4-6,next96,R_W2,R_BASE,bad_length,[],[42]
+142992,14317,3924,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[4, 11]]"
+142992,14317,3924,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[12, 20], [13, 19], [13, 20]]"
+142992,14317,3924,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[12, 20]]"
+142992,14317,3924,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[12, 20]]"
+142992,14317,3924,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[12, 20]]"
+142992,14317,3924,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[12, 20]]"
+192029,14317,8669,4-6,next96,P_W2_MAIN,P_BASE,bad_length,[],[1]
+192029,14317,8669,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[0, 20]]"
+192029,14317,8669,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[],[1]
+192029,14317,8669,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[0, 20]]"
+192029,14317,8669,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[],[1]
+192029,14317,8669,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[0, 20]]"
+192029,14317,8669,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[1]
+192029,14317,8669,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[0, 20]]"
+192029,14317,8669,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[],[1]
+192029,14317,8669,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[0, 20]]"
+192029,28109,8669,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[23, 35], [24, 35]]"
+192029,28109,8669,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[23, 35]]"
+192029,28109,8669,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[2, 21], [23, 35], [24, 35]]"
+192029,28109,8669,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[23, 35]]"
+192029,28109,8669,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[2, 26], [4, 22], [23, 35], [24, 35]]"
+192029,28109,8669,4-6,next96,R_W1,R_ZERO,hard_overlaps,[],"[[23, 35]]"
+192029,28109,8669,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[2, 21], [2, 26], [4, 22], [23, 35], [24, 35]]"
+192029,28109,8669,4-6,next96,R_W2,R_ZERO,hard_overlaps,[],"[[23, 35]]"
+192029,28109,8669,4-6,next96,R_W2,R_W1,nonbond_clashes,[],"[[2, 21]]"
+192029,28109,8669,4-6,next96,P_W2_MAIN,P_BASE,pocket_clashes,"[[9, 56]]",[]
+192029,28109,8669,4-6,next96,P_W2_MAIN,P_BASE,bad_length,"[13, 16]","[18, 126]"
+192029,28109,8669,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[46],[]
+192029,28109,8669,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 19], [0, 20], [1, 18], [1, 19], [2, 33], [33, 37]]",[]
+192029,28109,8669,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[0, 33], [1, 19]]","[[1, 20], [33, 37]]"
+192029,28109,8669,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[19, 35]]","[[19, 33]]"
+192029,28109,8669,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,"[16, 46]",[18]
+192029,28109,8669,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[0, 20], [20, 34], [33, 37]]","[[19, 33], [19, 37]]"
+192029,28109,8669,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[20, 33]]","[[1, 20]]"
+192029,28109,8669,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,"[16, 46]",[18]
+192029,28109,8669,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[0, 20], [20, 34], [33, 37]]","[[19, 35], [19, 37]]"
+192029,28109,8669,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[20, 33]]","[[1, 20]]"
+192029,28109,8669,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,"[16, 46]","[18, 126]"
+192029,28109,8669,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[0, 20], [20, 34], [33, 37]]",[]
+192029,28109,8669,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[20, 33]]","[[1, 20], [33, 37]]"
+192029,28109,8669,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_length,"[16, 46]","[18, 126]"
+192029,28109,8669,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[0, 20], [20, 34], [33, 37]]",[]
+192029,28109,8669,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[20, 33]]","[[1, 20], [33, 37]]"
+192029,46703,8669,4-6,next96,R_W1,R_BASE,bad_length,[46],[]
+192029,46703,8669,4-6,next96,R_W2,R_ZERO,bad_length,[],[46]
+192029,46703,8669,4-6,next96,R_W2,R_W1,bad_length,[],[46]
+185989,14317,6262,7+,next96,R_W1,R_BASE,pocket_clashes,[],"[[45, 128]]"
+185989,14317,6262,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[10, 29], [25, 35]]"
+185989,14317,6262,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[20, 29], [24, 34], [25, 34]]"
+185989,14317,6262,7+,next96,R_W2,R_BASE,pocket_clashes,[],"[[45, 128]]"
+185989,14317,6262,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[25, 35]]"
+185989,14317,6262,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[20, 29], [24, 34], [25, 34]]"
+185989,14317,6262,7+,next96,R_W1,R_ZERO,bad_direction,[46],[]
+185989,14317,6262,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[10, 29]]"
+185989,14317,6262,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[9, 29]]"
+185989,14317,6262,7+,next96,R_W2,R_ZERO,bad_direction,[46],[]
+185989,14317,6262,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[9, 29]]"
+185989,14317,6262,7+,next96,R_W2,R_W1,nonbond_clashes,"[[10, 29]]",[]
+185989,28109,6262,7+,next96,R_W1,R_BASE,bad_length,[],[19]
+185989,28109,6262,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[3, 29]]"
+185989,28109,6262,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[2, 29], [3, 29]]"
+185989,28109,6262,7+,next96,R_W1,R_ZERO,nonbond_clashes,"[[2, 29]]","[[3, 29], [10, 29]]"
+185989,28109,6262,7+,next96,R_W2,R_ZERO,bad_length,[19],[]
+185989,28109,6262,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[3, 29], [10, 29]]"
+185989,28109,6262,7+,next96,R_W2,R_W1,bad_length,[19],[]
+185989,28109,6262,7+,next96,R_W2,R_W1,nonbond_clashes,[],"[[2, 29]]"
+185989,28109,6262,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[49],[]
+185989,28109,6262,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[2, 29], [13, 29], [16, 24], [16, 25], [16, 26], [21, 38], [21, 40], [25, 35]]"
+185989,28109,6262,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[24, 35], [25, 35]]"
+185989,28109,6262,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[],[46]
+185989,28109,6262,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[16, 25], [17, 25], [17, 26], [21, 42], [21, 43], [22, 42], [25, 35]]"
+185989,28109,6262,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[16, 25], [23, 34]]"
+185989,28109,6262,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[16, 25], [17, 25], [17, 26], [21, 43], [22, 42], [23, 42], [25, 35]]"
+185989,28109,6262,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[16, 25]]"
+185989,28109,6262,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[46],[]
+185989,28109,6262,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[21, 42]]","[[23, 42]]"
+185989,28109,6262,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[23, 34]]",[]
+185989,28109,6262,7+,next96,P_W1_TRIG,P_ZERO_TRIG,pocket_clashes,[],"[[47, 195]]"
+185989,28109,6262,7+,next96,P_W1_TRIG,P_ZERO_TRIG,bad_length,[49],[46]
+185989,28109,6262,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[23, 42]]","[[2, 29], [13, 29], [16, 24], [16, 25], [16, 26], [17, 26], [21, 38], [21, 40], [21, 41], [21, 42], [21, 43], [22, 41], [22, 42], [23, 35], [24, 34], [24, 35], [25, 35], [33, 42]]"
+185989,28109,6262,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,"[[34, 41]]","[[22, 41], [22, 42], [23, 34], [23, 41], [24, 35], [25, 35]]"
+185989,28109,6262,7+,next96,P_W2_TRIG,P_ZERO_TRIG,pocket_clashes,[],"[[47, 195]]"
+185989,28109,6262,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[49],[]
+185989,28109,6262,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[2, 29], [13, 29], [16, 24], [16, 25], [16, 26], [17, 26], [21, 38], [21, 40], [21, 41], [21, 43], [22, 41], [22, 42], [23, 35], [24, 34], [24, 35], [25, 35], [33, 42]]"
+185989,28109,6262,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[34, 41]]","[[22, 41], [22, 42], [23, 41], [24, 35], [25, 35]]"
+185989,28109,6262,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[46],[]
+185989,28109,6262,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[21, 42]]","[[23, 42]]"
+185989,28109,6262,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[23, 34]]",[]
+185989,46703,6262,7+,next96,R_W1,R_BASE,bad_length,[],[22]
+185989,46703,6262,7+,next96,R_W1,R_BASE,bad_direction,[],[46]
+185989,46703,6262,7+,next96,R_W1,R_BASE,nonbond_clashes,"[[2, 28]]","[[0, 28], [0, 29], [1, 28], [2, 31], [3, 30], [22, 36], [23, 35], [23, 36]]"
+185989,46703,6262,7+,next96,R_W1,R_BASE,hard_overlaps,"[[2, 28]]","[[0, 28], [2, 30], [22, 36], [23, 35], [23, 36]]"
+185989,46703,6262,7+,next96,R_W2,R_BASE,bad_length,[57],[22]
+185989,46703,6262,7+,next96,R_W2,R_BASE,bad_direction,[],[46]
+185989,46703,6262,7+,next96,R_W2,R_BASE,nonbond_clashes,"[[2, 28]]","[[0, 28], [0, 29], [1, 28], [2, 31], [3, 30], [22, 36], [23, 35], [23, 36]]"
+185989,46703,6262,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[0, 28], [2, 30], [22, 36], [23, 35], [23, 36]]"
+185989,46703,6262,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[0, 29], [3, 30], [23, 35]]"
+185989,46703,6262,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[2, 30]]"
+185989,46703,6262,7+,next96,R_W2,R_ZERO,bad_length,[57],[]
+185989,46703,6262,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[0, 29], [3, 30], [23, 35]]"
+185989,46703,6262,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[2, 28], [2, 30]]"
+185989,46703,6262,7+,next96,R_W2,R_W1,bad_length,[57],[]
+185989,46703,6262,7+,next96,R_W2,R_W1,hard_overlaps,[],"[[2, 28]]"
+185989,46703,6262,7+,next96,P_W2_MAIN,P_BASE,bad_length,[39],[]
+185989,46703,6262,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[6, 29], [7, 29], [17, 25], [20, 28], [21, 42]]"
+185989,46703,6262,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[20, 30]]",[]
+185989,46703,6262,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[6, 29], [16, 25], [17, 25]]"
+185989,46703,6262,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[17, 25]]"
+185989,46703,6262,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[6, 29], [16, 25], [17, 25]]"
+185989,46703,6262,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[17, 25]]"
+185989,46703,6262,7+,next96,P_W1_TRIG,P_ZERO_TRIG,bad_length,[],[46]
+185989,46703,6262,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[6, 29], [7, 29], [17, 25], [20, 28], [21, 42], [23, 41]]"
+185989,46703,6262,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[23, 34]]"
+185989,46703,6262,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[],[46]
+185989,46703,6262,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[6, 29], [7, 29], [17, 25], [20, 28], [21, 42], [23, 41]]"
+185989,46703,6262,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[23, 34]]"
+173617,14317,8367,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[2, 13]]"
+173617,14317,8367,4-6,next96,R_W1,R_BASE,hard_overlaps,[],"[[1, 13]]"
+173617,14317,8367,4-6,next96,R_W2,R_BASE,bad_direction,[],[18]
+173617,14317,8367,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[1, 13], [2, 13]]"
+173617,14317,8367,4-6,next96,R_W2,R_BASE,hard_overlaps,[],"[[1, 13]]"
+173617,14317,8367,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[2, 13]]"
+173617,14317,8367,4-6,next96,R_W1,R_ZERO,hard_overlaps,[],"[[1, 13]]"
+173617,14317,8367,4-6,next96,R_W2,R_ZERO,bad_direction,[],[18]
+173617,14317,8367,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[1, 13], [2, 13]]"
+173617,14317,8367,4-6,next96,R_W2,R_ZERO,hard_overlaps,[],"[[1, 13]]"
+173617,14317,8367,4-6,next96,R_W2,R_W1,bad_direction,[],[18]
+173617,14317,8367,4-6,next96,R_W2,R_W1,nonbond_clashes,[],"[[1, 13]]"
+157000,14317,3845,7+,next96,R_W1,R_BASE,bad_direction,[68],[]
+157000,14317,3845,7+,next96,R_W2,R_BASE,bad_direction,[68],[]
+157000,14317,3845,7+,next96,P_W2_MAIN,P_BASE,bad_length,[21],[]
+157000,14317,3845,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[9, 13]]","[[10, 17], [12, 18], [13, 18]]"
+157000,14317,3845,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[8, 17], [10, 18]]","[[11, 18]]"
+157000,14317,3845,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[9, 18], [10, 18]]"
+157000,14317,3845,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[12, 18]]",[]
+157000,14317,3845,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[9, 18], [12, 18]]"
+157000,14317,3845,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[10, 18]]","[[9, 17], [11, 18]]"
+157000,14317,3845,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[10, 18]]","[[12, 18]]"
+157000,14317,3845,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[10, 18]]","[[9, 17], [11, 18], [12, 18]]"
+157000,14317,3845,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[9, 18], [10, 18]]"
+157000,14317,3845,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,"[[12, 18]]",[]
+157000,14317,3845,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[21],[]
+157000,14317,3845,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[12, 18]]"
+157000,14317,3845,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[8, 17], [10, 18]]","[[11, 18]]"
+157000,14317,3845,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[21],[]
+157000,14317,3845,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[9, 18], [10, 18]]","[[12, 18]]"
+157000,14317,3845,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[8, 17], [10, 18]]","[[11, 18], [12, 18]]"
+157000,28109,3845,7+,next96,R_W1,R_BASE,bad_direction,[81],[]
+157000,28109,3845,7+,next96,R_W2,R_BASE,bad_direction,[81],[]
+157000,28109,3845,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[8, 13]]"
+157000,28109,3845,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[8, 13]]"
+157000,28109,3845,7+,next96,P_W2_MAIN,P_BASE,bad_direction,[55],[]
+157000,28109,3845,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[10, 20], [20, 22]]","[[8, 17], [9, 16], [9, 17], [11, 16], [11, 25], [13, 24]]"
+157000,28109,3845,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[8, 17], [9, 16], [9, 17], [10, 23], [11, 24], [13, 25]]"
+157000,28109,3845,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[8, 18], [11, 25], [13, 24]]"
+157000,28109,3845,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[10, 24]]","[[8, 17]]"
+157000,28109,3845,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[82],[]
+157000,28109,3845,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[20, 22]]","[[8, 17], [8, 18], [9, 16], [9, 17], [11, 16], [11, 24], [11, 25], [13, 24]]"
+157000,28109,3845,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[8, 17], [9, 16], [9, 17], [10, 23], [11, 24], [13, 25]]"
+157000,28109,3845,7+,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[82],[]
+157000,28109,3845,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[20, 22]]","[[8, 17], [9, 16], [9, 17], [11, 16], [11, 24]]"
+157000,28109,3845,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[9, 16], [9, 17], [10, 23], [10, 24], [11, 24], [13, 25]]"
+157000,28109,3845,7+,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[11, 25], [13, 24]]"
+157000,28109,3845,7+,next96,P_W1_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[8, 17]]"
+157000,28109,3845,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[82],[]
+157000,28109,3845,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[20, 22]]","[[8, 17], [9, 16], [9, 17], [11, 16], [11, 24], [11, 25], [13, 24]]"
+157000,28109,3845,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[8, 17], [9, 16], [9, 17], [10, 23], [10, 24], [11, 24], [13, 25]]"
+157000,28109,3845,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[82],[]
+157000,28109,3845,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[20, 22]]","[[8, 17], [9, 16], [9, 17], [11, 16], [11, 24]]"
+157000,28109,3845,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[9, 16], [9, 17], [10, 23], [10, 24], [11, 24], [13, 25]]"
+157000,46703,3845,7+,next96,R_W1,R_BASE,pocket_clashes,[],"[[0, 130], [3, 259]]"
+157000,46703,3845,7+,next96,R_W1,R_BASE,bad_direction,[61],[81]
+157000,46703,3845,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[7, 23]]"
+157000,46703,3845,7+,next96,R_W1,R_BASE,hard_overlaps,"[[15, 24]]",[]
+157000,46703,3845,7+,next96,R_W2,R_BASE,pocket_clashes,[],"[[0, 130], [3, 259]]"
+157000,46703,3845,7+,next96,R_W2,R_BASE,bad_length,[61],[]
+157000,46703,3845,7+,next96,R_W2,R_BASE,bad_direction,[],[81]
+157000,46703,3845,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[7, 23], [20, 22]]"
+157000,46703,3845,7+,next96,R_W2,R_BASE,hard_overlaps,"[[15, 18]]","[[20, 22]]"
+157000,46703,3845,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[5, 23], [6, 23], [7, 23], [14, 23]]"
+157000,46703,3845,7+,next96,R_W2,R_ZERO,bad_length,[61],[]
+157000,46703,3845,7+,next96,R_W2,R_ZERO,bad_direction,[],[61]
+157000,46703,3845,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[5, 23], [6, 23], [7, 23], [14, 23], [20, 22]]"
+157000,46703,3845,7+,next96,R_W2,R_ZERO,hard_overlaps,"[[15, 18]]","[[15, 24], [20, 22]]"
+157000,46703,3845,7+,next96,R_W2,R_W1,bad_length,[61],[]
+157000,46703,3845,7+,next96,R_W2,R_W1,bad_direction,[],[61]
+157000,46703,3845,7+,next96,R_W2,R_W1,nonbond_clashes,[],"[[20, 22]]"
+157000,46703,3845,7+,next96,R_W2,R_W1,hard_overlaps,"[[15, 18]]","[[15, 24], [20, 22]]"
+157000,46703,3845,7+,next96,P_W2_MAIN,P_BASE,bad_length,[],[75]
+157000,46703,3845,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,"[[0, 24], [0, 25]]","[[17, 19], [18, 19], [18, 20], [18, 21]]"
+157000,46703,3845,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[0, 25]]","[[17, 19], [17, 22]]"
+110460,14317,326,4-6,next96,R_W2,R_BASE,bad_direction,[],[3]
+110460,14317,326,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[0, 7]]"
+110460,14317,326,4-6,next96,R_W1,R_ZERO,hard_overlaps,[],"[[0, 7]]"
+110460,14317,326,4-6,next96,R_W2,R_ZERO,bad_direction,[],[3]
+110460,14317,326,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[0, 7]]"
+110460,14317,326,4-6,next96,R_W2,R_ZERO,hard_overlaps,[],"[[0, 7]]"
+110460,14317,326,4-6,next96,R_W2,R_W1,bad_direction,[],[3]
+110460,14317,326,4-6,next96,R_W2,R_W1,nonbond_clashes,[],"[[0, 7]]"
+110460,14317,326,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[30],[]
+110460,14317,326,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_length,[30],[]
+119796,14317,5943,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[23, 28], [28, 30]]"
+119796,14317,5943,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[23, 28]]"
+119796,14317,5943,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[23, 28]]"
+119796,14317,5943,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[23, 28]]"
+119796,14317,5943,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[23, 28]]"
+117381,14317,1984,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[38],[]
+117381,46703,1984,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[],[16]
+117381,46703,1984,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_direction,[],[16]
+117381,46703,1984,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,bad_direction,[],[16]
+117381,46703,1984,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[],[16]
+117381,46703,1984,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[],[16]
+191099,14317,6513,4-6,next96,R_W1,R_BASE,bad_direction,[],[33]
+191099,14317,6513,4-6,next96,R_W1,R_BASE,nonbond_clashes,"[[8, 15], [11, 17]]","[[4, 14], [9, 10], [10, 16], [10, 21]]"
+191099,14317,6513,4-6,next96,R_W1,R_BASE,hard_overlaps,"[[12, 17]]","[[9, 16], [10, 20], [12, 18]]"
+191099,14317,6513,4-6,next96,R_W2,R_BASE,bad_direction,[],[33]
+191099,14317,6513,4-6,next96,R_W2,R_BASE,nonbond_clashes,"[[8, 15], [9, 13], [9, 14]]","[[9, 10], [9, 16], [10, 16], [10, 20], [10, 21], [11, 18], [12, 18]]"
+191099,14317,6513,4-6,next96,R_W2,R_BASE,hard_overlaps,"[[8, 14]]","[[9, 16], [10, 20], [12, 18]]"
+191099,14317,6513,4-6,next96,R_W1,R_ZERO,bad_direction,[],[33]
+191099,14317,6513,4-6,next96,R_W1,R_ZERO,nonbond_clashes,"[[11, 17]]","[[4, 14], [9, 10], [10, 16], [10, 21]]"
+191099,14317,6513,4-6,next96,R_W1,R_ZERO,hard_overlaps,[],"[[9, 16], [12, 18]]"
+191099,14317,6513,4-6,next96,R_W2,R_ZERO,bad_direction,[],[33]
+191099,14317,6513,4-6,next96,R_W2,R_ZERO,nonbond_clashes,"[[9, 13], [9, 14]]","[[9, 10], [9, 16], [10, 16], [10, 20], [10, 21], [11, 18], [12, 18]]"
+191099,14317,6513,4-6,next96,R_W2,R_ZERO,hard_overlaps,"[[8, 14]]","[[9, 16], [12, 17], [12, 18]]"
+191099,14317,6513,4-6,next96,R_W2,R_W1,nonbond_clashes,"[[4, 14], [9, 13], [9, 14]]","[[9, 16], [10, 20], [11, 17], [11, 18], [12, 18]]"
+191099,14317,6513,4-6,next96,R_W2,R_W1,hard_overlaps,"[[8, 14]]","[[12, 17]]"
+191099,46703,6513,4-6,next96,R_W1,R_BASE,bad_direction,[],[33]
+191099,46703,6513,4-6,next96,R_W2,R_ZERO,bad_direction,[33],[]
+191099,46703,6513,4-6,next96,R_W2,R_W1,bad_direction,[33],[]
+169878,14317,7843,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[0, 21], [1, 22], [2, 22]]"
+169878,14317,7843,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[0, 20], [2, 22]]"
+169878,14317,7843,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[0, 20], [0, 21], [0, 25], [1, 22], [2, 22], [2, 23], [3, 21]]"
+169878,14317,7843,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[0, 20], [2, 22]]"
+169878,14317,7843,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[0, 21], [2, 22]]"
+169878,14317,7843,7+,next96,R_W1,R_ZERO,hard_overlaps,[],"[[0, 20]]"
+169878,14317,7843,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[0, 20], [0, 21], [0, 25], [2, 22], [2, 23], [3, 21]]"
+169878,14317,7843,7+,next96,R_W2,R_ZERO,hard_overlaps,[],"[[0, 20]]"
+169878,14317,7843,7+,next96,R_W2,R_W1,nonbond_clashes,[],"[[0, 20], [0, 25], [2, 23], [3, 21]]"
+169878,14317,7843,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[2, 5]]",[]
+169878,14317,7843,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[2, 5]]",[]
+169878,28109,7843,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[4, 5], [5, 10]]"
+169878,28109,7843,7+,next96,R_W1,R_BASE,hard_overlaps,[],"[[4, 5]]"
+169878,28109,7843,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[4, 5], [5, 10]]"
+169878,28109,7843,7+,next96,R_W2,R_BASE,hard_overlaps,[],"[[4, 5]]"
+169878,28109,7843,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[4, 5], [5, 10]]"
+169878,28109,7843,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[4, 5], [5, 10]]"
+169878,28109,7843,7+,next96,P_W2_MAIN,P_BASE,bad_length,[38],[]
+169878,28109,7843,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,"[[2, 6]]",[]
+169878,28109,7843,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,bad_length,[38],[]
+169878,28109,7843,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 19]]"
+169878,28109,7843,7+,next96,P_W1_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[2, 6]]",[]
+169878,28109,7843,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,bad_length,[38],[]
+169878,28109,7843,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[0, 19]]"
+169878,28109,7843,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[2, 6]]",[]
+169878,28109,7843,7+,next96,P_W2_TRIG,P_ZERO_TRIG,bad_length,[38],[]
+169878,28109,7843,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[2, 6]]",[]
+169878,28109,7843,7+,next96,P_W2_TRIG,P_W1_TRIG,bad_length,[38],[]
+169878,28109,7843,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[2, 6]]",[]
+169878,46703,7843,7+,next96,R_W1,R_BASE,nonbond_clashes,[],"[[15, 22]]"
+169878,46703,7843,7+,next96,R_W2,R_BASE,nonbond_clashes,[],"[[15, 22]]"
+169878,46703,7843,7+,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[15, 22], [16, 22]]"
+169878,46703,7843,7+,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[15, 22], [16, 22]]"
+169878,46703,7843,7+,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[2, 5], [5, 17]]"
+169878,46703,7843,7+,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[2, 5]]"
+169878,46703,7843,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,[],"[[2, 5]]"
+169878,46703,7843,7+,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,[],"[[2, 5]]"
+169878,46703,7843,7+,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,[],"[[2, 5]]"
+169878,46703,7843,7+,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,[],"[[2, 5]]"
+169878,46703,7843,7+,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,[],"[[2, 5], [5, 17]]"
+169878,46703,7843,7+,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,[],"[[2, 5]]"
+169878,46703,7843,7+,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,[],"[[2, 5], [5, 17]]"
+169878,46703,7843,7+,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,[],"[[2, 5]]"
+139204,14317,1186,4-6,next96,R_W1,R_BASE,nonbond_clashes,[],"[[16, 17]]"
+139204,14317,1186,4-6,next96,R_W2,R_BASE,nonbond_clashes,[],"[[16, 17]]"
+139204,14317,1186,4-6,next96,R_W1,R_ZERO,nonbond_clashes,[],"[[16, 17]]"
+139204,14317,1186,4-6,next96,R_W2,R_ZERO,nonbond_clashes,[],"[[16, 17]]"
+139204,14317,1186,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[16, 19]]","[[16, 17]]"
+139204,14317,1186,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[16, 19]]","[[16, 17]]"
+139204,14317,1186,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[16, 19]]","[[16, 17]]"
+139204,14317,1186,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[16, 19]]","[[16, 17]]"
+139204,28109,1186,4-6,next96,R_W1,R_BASE,nonbond_clashes,"[[16, 19]]","[[15, 17]]"
+139204,28109,1186,4-6,next96,R_W2,R_BASE,nonbond_clashes,"[[16, 19]]","[[15, 17]]"
+139204,28109,1186,4-6,next96,R_W1,R_ZERO,nonbond_clashes,"[[16, 19]]",[]
+139204,28109,1186,4-6,next96,R_W2,R_ZERO,nonbond_clashes,"[[16, 19]]",[]
+139204,28109,1186,4-6,next96,P_W2_MAIN,P_BASE,bad_direction,[20],[45]
+139204,28109,1186,4-6,next96,P_W2_MAIN,P_BASE,nonbond_clashes,[],"[[8, 18], [10, 17]]"
+139204,28109,1186,4-6,next96,P_W2_MAIN,P_BASE,hard_overlaps,[],"[[8, 20], [15, 19]]"
+139204,28109,1186,4-6,next96,P_W1_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[16, 19]]","[[15, 17], [16, 17]]"
+139204,28109,1186,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,nonbond_clashes,"[[15, 19], [16, 19]]","[[15, 17], [16, 17], [16, 20]]"
+139204,28109,1186,4-6,next96,P_W2_UNCOND,P_ZERO_UNCOND,hard_overlaps,"[[16, 19]]",[]
+139204,28109,1186,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,nonbond_clashes,"[[15, 19]]","[[16, 20]]"
+139204,28109,1186,4-6,next96,P_W2_UNCOND,P_W1_UNCOND,hard_overlaps,"[[16, 19]]",[]
+139204,28109,1186,4-6,next96,P_W1_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[16, 19]]","[[15, 17], [16, 17]]"
+139204,28109,1186,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,bad_direction,[20],[]
+139204,28109,1186,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,nonbond_clashes,"[[8, 20], [15, 19], [16, 19]]","[[15, 17], [16, 17], [16, 20]]"
+139204,28109,1186,4-6,next96,P_W2_TRIG,P_ZERO_TRIG,hard_overlaps,"[[16, 19]]",[]
+139204,28109,1186,4-6,next96,P_W2_TRIG,P_W1_TRIG,bad_direction,[20],[]
+139204,28109,1186,4-6,next96,P_W2_TRIG,P_W1_TRIG,nonbond_clashes,"[[8, 20], [15, 19]]","[[16, 20]]"
+139204,28109,1186,4-6,next96,P_W2_TRIG,P_W1_TRIG,hard_overlaps,"[[16, 19]]",[]

@@ -1,0 +1,127 @@
+{
+ "ok": true,
+ "protocol": "43f1fc4d7d586a130ad05de44f7bff80cb121ef14052c04aeef3fb69a5c2d599",
+ "choices": [
+  [
+   0.4951564073562622,
+   "REF25_REFRESH_T",
+   102227,
+   14317,
+   197,
+   9
+  ],
+  [
+   0.5827666521072388,
+   "OLD18_TREE_OPEN",
+   161467,
+   14317,
+   46,
+   8
+  ]
+ ],
+ "calibration": [
+  [
+   "REF25_REFRESH_T",
+   184916,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   171321,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   113450,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   102093,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   199144,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   196031,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   159346,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   195192,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   184916,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   171321,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   113450,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   102093,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   199144,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   196031,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   159346,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   195192,
+   14317
+  ],
+  [
+   "REF25_REFRESH_T",
+   102227,
+   14317
+  ],
+  [
+   "OLD18_TREE_OPEN",
+   161467,
+   14317
+  ]
+ ],
+ "stats": {
+  "REF25_REFRESH_T": {
+   "ok": 381,
+   "reference_capacity": 3
+  },
+  "OLD18_TREE_OPEN": {
+   "ok": 384
+  },
+  "OLD18_TREE_OPEN_RW": {
+   "ok": 360,
+   "source_disconnected": 24
+  }
+ }
+}

@@ -1,0 +1,2 @@
+[{'arm': 'R_W2_MAIN', 'panel': 'all', 'n': 381, 'same_pre': 381, 'changed_endpoint': 0}, {'arm': 'R_W2_MAIN', 'panel': 'first32', 'n': 93, 'same_pre': 93, 'changed_endpoint': 0}, {'arm': 'R_W2_MAIN', 'panel': 'next96', 'n': 288, 'same_pre': 288, 'changed_endpoint': 0}, {'arm': 'P_W2_MAIN', 'panel': 'all', 'n': 384, 'same_pre': 384, 'changed_endpoint': 65}, {'arm': 'P_W2_MAIN', 'panel': 'first32', 'n': 96, 'same_pre': 96, 'changed_endpoint': 10}, {'arm': 'P_W2_MAIN', 'panel': 'next96', 'n': 288, 'same_pre': 288, 'changed_endpoint': 55}]
+Warning flags 6

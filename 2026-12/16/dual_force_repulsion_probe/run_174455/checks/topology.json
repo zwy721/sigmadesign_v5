@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "graphs": 255,
+ "zero_overlap_chain": true,
+ "pairs": 65515,
+ "excluded": 4556,
+ "single_atom_hop2": 58,
+ "hop3": 5979,
+ "dummy": 2126,
+ "virtual": 1537
+}

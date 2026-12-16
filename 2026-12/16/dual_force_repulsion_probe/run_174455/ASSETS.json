@@ -1,0 +1,16 @@
+{
+ "assets": {
+  "experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+  "/data2/zhouwanyao/dock_artifacts_20261022/checkpoints/sigmadock_1/checkpoint/sample_checkpoint_0.ckpt": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "experiments/2026-12/12/library_label_fix/runs/bodies.pt": "3b4f6ec2351063f57f205adf5b98184ded4f50c1e860bc792618bb60fd8b9ab5",
+  "experiments/2026-12/12/library_label_fix/runs/adapted_refs.json": "d9484cd2981cb02439ab4d1cb6a5a1909f7f2c948e860782c3a0712219b53a57",
+  "experiments/2026-12/13/connection_autonomous_overnight/runs/FINAL_SELECTION.json": "a09b8b7d820f8f5870a1746bcb878e8235ff8289ad9748af00d13a11e2cb9be6",
+  "experiments/2026-12/14/independent_system_audit/shared.py": "ef18d6746a580fee06de46cf5649c7a01ffa39e46e45ddc822d031f099e0b869",
+  "experiments/2026-12/14/independent_system_audit/design.json": "849c60e1c080dce7e65172d59caf1b416bde4cee84689199fea068caf3f512db",
+  "experiments/2026-12/13/edge_score_calibration/scripts/logit_d.py": "f204c638d84d0e566c29603e5d478452187c5bc2ec92519d5609e5ae7845b035",
+  "/home/zhouwanyao/dock/sigmadesign_fragment_library/releases/r7.2-port-repaired/manifest.json": "40eb3b283d92c3046a2acd885c1639eecf6a32acca5cac0dfaf2cc92351e77e3"
+ },
+ "library": "r7.2-port-repaired",
+ "key": "3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87",
+ "model": "SigmaDock EMA + base_D decoder step_000000"
+}

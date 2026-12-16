@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "plans": 384,
+ "parents": 128,
+ "seed_list": [
+  14317,
+  28109,
+  46703
+ ],
+ "analysis_views": 13,
+ "data_rows": {
+  "SUMMARY.csv": 78,
+  "PER_TRAJECTORY_RESULTS.csv": 4992,
+  "PAIRED.csv": 1932,
+  "CONTACT_EVENTS.csv": 360,
+  "MECHANISM.csv": 72,
+  "CLASH_TRANSITIONS.csv": 168,
+  "SIDE_EFFECTS.csv": 420,
+  "PERFORMANCE.csv": 78,
+  "checks/saturation.csv": 56
+ },
+ "protocol": "43f1fc4d7d586a130ad05de44f7bff80cb121ef14052c04aeef3fb69a5c2d599",
+ "guard_files": true
+}

@@ -1,0 +1,30 @@
+{
+ "winner": "L",
+ "pooled": {
+  "L": [
+   128,
+   138,
+   152
+  ],
+  "M": [
+   125,
+   136,
+   150
+  ],
+  "H": [
+   125,
+   136,
+   149
+  ]
+ },
+ "next96": [
+  "R_ZERO",
+  "R_W1_L",
+  "R_W2_MAIN",
+  "R_W2_RW",
+  "P_W1_L",
+  "P_W2_MAIN",
+  "P_W2_RW"
+ ],
+ "protocol": "43f1fc4d7d586a130ad05de44f7bff80cb121ef14052c04aeef3fb69a5c2d599"
+}
