@@ -1,0 +1,112 @@
+index, name, uuid, pci.bus_id, memory.used [MiB], utilization.gpu [%]
+0, NVIDIA A100-SXM4-80GB, GPU-97064dc3-a6e1-49aa-a982-c64211930d9f, 00000000:27:00.0, 1 MiB, 0 %
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+verified 3084214 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+workers 4 cap 0.20345663324245644 free 84570537984
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+verified 3084301 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in ${HOME}/dock/sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+verified 3084304 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in ${HOME}/dock/sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+verified 3084303 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in ${HOME}/dock/sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+verified 3084302 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in ${HOME}/dock/sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+21:12:24 starting first32 M1_MAIN 96
+{'panel': 'first32', 'arm': 'M1_MAIN', 'n': 96, 'wall_s': 239.56099458411336, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 8432, 'steps': 1632, 'pack_limit': 4, 'clock': '2026-12-16 21:16:24 +0800'}
+21:16:24 starting first32 M1_ZERO 96
+{'panel': 'first32', 'arm': 'M1_ZERO', 'n': 96, 'wall_s': 129.27698221802711, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 2, 'peak_worker_MiB': 8670, 'steps': 846, 'pack_limit': 4, 'clock': '2026-12-16 21:18:33 +0800'}
+21:18:33 starting first32 M1_W1 96
+{'panel': 'first32', 'arm': 'M1_W1', 'n': 96, 'wall_s': 70.91513281315565, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 2, 'peak_worker_MiB': 8670, 'steps': 846, 'pack_limit': 4, 'clock': '2026-12-16 21:19:44 +0800'}
+21:19:44 starting first32 M2_MAIN 96
+{'panel': 'first32', 'arm': 'M2_MAIN', 'n': 96, 'wall_s': 120.31085861101747, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 1632, 'pack_limit': 4, 'clock': '2026-12-16 21:21:45 +0800'}
+21:21:45 starting first32 M2_ZERO 96
+{'panel': 'first32', 'arm': 'M2_ZERO', 'n': 96, 'wall_s': 66.16032313928008, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 864, 'pack_limit': 4, 'clock': '2026-12-16 21:22:51 +0800'}
+21:22:51 starting first32 M2_W1 96
+{'panel': 'first32', 'arm': 'M2_W1', 'n': 96, 'wall_s': 67.64360254257917, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 864, 'pack_limit': 4, 'clock': '2026-12-16 21:23:59 +0800'}
+21:23:59 starting first32 R_M2_MAIN 96
+{'panel': 'first32', 'arm': 'R_M2_MAIN', 'n': 96, 'wall_s': 149.96062467619777, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 3, 'peak_worker_MiB': 9614, 'steps': 2232, 'pack_limit': 4, 'clock': '2026-12-16 21:26:29 +0800'}
+21:26:29 starting first32 R_M2_W1 96
+{'panel': 'first32', 'arm': 'R_M2_W1', 'n': 96, 'wall_s': 66.21243910863996, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 3, 'peak_worker_MiB': 9614, 'steps': 837, 'pack_limit': 4, 'clock': '2026-12-16 21:27:35 +0800'}
+21:27:35 starting first32 R_M2_W2_MAIN 96
+{'panel': 'first32', 'arm': 'R_M2_W2_MAIN', 'n': 96, 'wall_s': 152.171547614038, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 3, 'peak_worker_MiB': 9614, 'steps': 2232, 'pack_limit': 4, 'clock': '2026-12-16 21:30:07 +0800'}
+21:30:07 starting first32 R_M2_W2 96
+{'panel': 'first32', 'arm': 'R_M2_W2', 'n': 96, 'wall_s': 66.11539429798722, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 3, 'peak_worker_MiB': 9614, 'steps': 837, 'pack_limit': 4, 'clock': '2026-12-16 21:31:13 +0800'}
+21:31:13 starting next96 M1_MAIN 288
+{'panel': 'next96', 'arm': 'M1_MAIN', 'n': 288, 'wall_s': 372.0954701155424, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 4896, 'pack_limit': 4, 'clock': '2026-12-16 21:37:26 +0800'}
+21:37:26 starting next96 M1_ZERO 288
+{'panel': 'next96', 'arm': 'M1_ZERO', 'n': 288, 'wall_s': 195.99276979267597, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 20, 'peak_worker_MiB': 9614, 'steps': 2412, 'pack_limit': 4, 'clock': '2026-12-16 21:40:42 +0800'}
+21:40:42 starting next96 M1_W1 288
+{'panel': 'next96', 'arm': 'M1_W1', 'n': 288, 'wall_s': 200.1189381852746, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 20, 'peak_worker_MiB': 9614, 'steps': 2412, 'pack_limit': 4, 'clock': '2026-12-16 21:44:02 +0800'}
+21:44:02 starting next96 M2_MAIN 288
+{'panel': 'next96', 'arm': 'M2_MAIN', 'n': 288, 'wall_s': 349.98260690644383, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 4896, 'pack_limit': 4, 'clock': '2026-12-16 21:49:52 +0800'}
+21:49:52 starting next96 M2_ZERO 288
+{'panel': 'next96', 'arm': 'M2_ZERO', 'n': 288, 'wall_s': 181.88507248833776, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 21, 'peak_worker_MiB': 9614, 'steps': 2403, 'pack_limit': 4, 'clock': '2026-12-16 21:52:54 +0800'}
+21:52:55 starting next96 M2_W1 288
+{'panel': 'next96', 'arm': 'M2_W1', 'n': 288, 'wall_s': 186.19229044392705, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 21, 'peak_worker_MiB': 9614, 'steps': 2403, 'pack_limit': 4, 'clock': '2026-12-16 21:56:01 +0800'}
+21:56:01 starting next96 R_M2_MAIN 288
+{'panel': 'next96', 'arm': 'R_M2_MAIN', 'n': 288, 'wall_s': 443.3070819154382, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 6912, 'pack_limit': 4, 'clock': '2026-12-16 22:03:24 +0800'}
+22:03:24 starting next96 R_M2_W1 288
+{'panel': 'next96', 'arm': 'R_M2_W1', 'n': 288, 'wall_s': 196.0400474667549, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 2592, 'pack_limit': 4, 'clock': '2026-12-16 22:06:41 +0800'}
+22:06:41 starting next96 R_M2_W2_MAIN 288
+{'panel': 'next96', 'arm': 'R_M2_W2_MAIN', 'n': 288, 'wall_s': 450.43623645603657, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 6912, 'pack_limit': 4, 'clock': '2026-12-16 22:14:11 +0800'}
+22:14:11 starting next96 R_M2_W2 288
+{'panel': 'next96', 'arm': 'R_M2_W2', 'n': 288, 'wall_s': 195.74277918413281, 'workers': [3084301, 3084302, 3084303, 3084304], 'no_output': 0, 'peak_worker_MiB': 9614, 'steps': 2592, 'pack_limit': 4, 'clock': '2026-12-16 22:17:27 +0800'}
+worker 3084304 cuda:0 128 eval, frozen
+worker 3084301 cuda:0 128 eval, frozen
+worker 3084302 cuda:0 128 eval, frozen
+worker 3084303 cuda:0 128 eval, frozen

@@ -1,0 +1,23 @@
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+INFO:matplotlib.font_manager:generated new fontManager
+Traceback (most recent call last):
+  File "${HOME}/dock/sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/code/references.py", line 85, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "${HOME}/dock/sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/code/references.py", line 65, in main
+    assert np.allclose(stored,cost,atol=1e-8)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${HOME}/anaconda3/envs/sigmadock/lib/python3.12/site-packages/numpy/_core/numeric.py", line 2376, in allclose
+    res = all(isclose(a, b, rtol=rtol, atol=atol, equal_nan=equal_nan))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${HOME}/anaconda3/envs/sigmadock/lib/python3.12/site-packages/numpy/_core/numeric.py", line 2507, in isclose
+    result = (less_equal(abs(x - y), atol + rtol * abs(y))
+                             ~~^~~
+numpy._core._exceptions._UFuncNoLoopError: ufunc 'subtract' did not contain a loop with signature matching types (dtype('S176'), dtype('float64')) -> None

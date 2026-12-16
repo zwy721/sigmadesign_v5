@@ -1,0 +1,14 @@
+{
+  "dev": 128,
+  "seeds": [
+    14317,
+    28109,
+    46703
+  ],
+  "prior_count": 384,
+  "ref_sha": "59454dfe925f550748f9c69ba3dbc032b685570b36afd7db6665c47321da5d94",
+  "assets_sha": "6cf50fd9501020d68ef230d31321b3b4a92f2865dfa15997fe8d0e5d79a288e0",
+  "baseline_protocol": "43f1fc4d7d586a130ad05de44f7bff80cb121ef14052c04aeef3fb69a5c2d599",
+  "baseline_samples": "b1a1029b778ba6a57fe7f07db6bd15452d2940f4ebb2eb545cb17f6847a9824a",
+  "baseline_csv": "08106ff2c8170d9543e21a25fd28bab67f6cd0f2265be4c9219ced8fe99e3afc"
+}

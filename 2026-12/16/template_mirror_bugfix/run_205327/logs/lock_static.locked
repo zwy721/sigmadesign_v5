@@ -1,0 +1,26 @@
+(2180, 24) 220 (3487, 24) 191
+3578 rank
+2      67
+3    3420
+dtype: int64
+body
+16/C1CCCCC1               556
+20/CC(C)C                 331
+34/CC(C)O                 207
+13/O=[PH](O)O             167
+105/C1C2CC3CC1CC(C2)C3    118
+40/O=P(O)(O)O             106
+1028/O=CN1CCCC1           102
+1027/O=CN1CCCCC1           92
+10/C1CCNCC1                84
+112/CC(C)(C)C              83
+dtype: int64
+rank
+0      148
+1     3246
+2    25283
+3    17381
+dtype: int64
+min_13_dist_mapped      1.901442
+min_13_angle_mapped    80.833085
+dtype: float64

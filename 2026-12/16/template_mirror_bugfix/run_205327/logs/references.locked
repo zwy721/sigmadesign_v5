@@ -1,0 +1,16 @@
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+103090 7 34/CC(C)O 1024/F M1 min_0 +0.02393354 A (old representative filtered or reclustered) | M1 min_joint +0.01680594 A (old representative filtered or reclustered)
+164167 1 39/Nc1cnc[nH]1 27/O[C@@H]1COC[C@@H]1O M1 min_1 +0.02956459 A (old representative filtered or reclustered) | M1 min_joint +0.020905 A (old representative filtered or reclustered) | M2 min_1 +0.02956459 A (old representative filtered or reclustered) | M2 min_joint +0.020905 A (old representative filtered or reclustered)
+164167 2 27/O[C@@H]1COC[C@@H]1O 2/CO M1 min_0 +0.0248639 A (old representative filtered or reclustered) | M1 min_joint +0.01756974 A (old representative filtered or reclustered) | M2 min_0 +0.0248639 A (old representative filtered or reclustered) | M2 min_joint +0.01756974 A (old representative filtered or reclustered)
+114949 0 185/O=C1CC(=O)NC(=O)N1 27/O[C@@H]1COC[C@@H]1O M1 min_1 +0.3164821 A (old representative filtered or reclustered) | M1 min_joint +0.2163561 A (old representative filtered or reclustered) | M2 min_1 +0.3164821 A (old representative filtered or reclustered) | M2 min_joint +0.2163561 A (old representative filtered or reclustered)
+114949 1 27/O[C@@H]1COC[C@@H]1O 2/CO M1 min_0 +0.219369 A (old representative filtered or reclustered) | M1 min_joint +0.1551111 A (old representative filtered or reclustered) | M2 min_0 +0.219369 A (old representative filtered or reclustered) | M2 min_joint +0.1551111 A (old representative filtered or reclustered)
+167991 0 2/CO 10/C1CCNCC1 M2 min_1 +0.07026497 A (old representative filtered or reclustered) | M2 min_joint +0.04952193 A (old representative filtered or reclustered)
+140324 3 189/CC(F)F 1024/F M1 min_0 +0.3288231 A (old representative filtered or reclustered) | M1 min_joint +0.2315511 A (old representative filtered or reclustered) | M2 min_0 +0.09297756 A (old representative filtered or reclustered) | M2 min_joint +0.06521934 A (old representative filtered or reclustered)
+summary 128 541 {'old_feasible': 128, 'M1_feasible': 128, 'M2_feasible': 128, 'old_legal': 541, 'M1_legal': 541, 'M2_legal': 541, 'capacity_pass': 127}

@@ -1,0 +1,10 @@
+{
+  "rule": "reject complete order if any port shifts >10 degrees and newly crosses 80 degrees or 1.75 A vs donor, or if multiple orders exist and shift >25 degrees and (delta_RMSD>0.16 A or RMSD>0.30 A)",
+  "basis": "Static only. CF3/tBu/PO3/CCCO/identity 27 C4O3 delta gap 0.15-0.18; absolute valley 0.25-0.30 before main reflection mode. Named planar controls max shift <10. CF3 >=46, tBu and C4O3 sub80 >=25.8. Absolute-only misses donor outliers and best-order opposite puckers. No forced best-order fallback. Unique mappings cannot be symmetry permutations. Use the same acute/short crossing defense there, never infer an umbrella flip solely from alternative conformer RMSD.",
+  "audit": "2e9cb4a52ca0e6181b661f390cb812ad25d1933b7f428ca723cceb2bb24edf67",
+  "suspect": 2182,
+  "affected": 221,
+  "orders": 1811,
+  "all_removed": 193,
+  "removed_ports": 3493
+}

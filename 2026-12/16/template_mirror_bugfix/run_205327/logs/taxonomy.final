@@ -1,0 +1,12 @@
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+${HOME}/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+63 last Counter({('P_W1_TRIG', 1): 21, ('R_W2', 1): 21, ('R_W2', 2): 6, ('R_W2', 3): 6, ('P_W1_TRIG', 2): 3, ('R_W2', 0): 3, ('P_W1_TRIG', 3): 2, ('P_W1_TRIG', 0): 1})
+63 output Counter({('P_W1_TRIG', 1): 21, ('R_W2', 1): 21, ('R_W2', 2): 6, ('R_W2', 3): 6, ('P_W1_TRIG', 2): 3, ('R_W2', 0): 3, ('P_W1_TRIG', 3): 2, ('P_W1_TRIG', 0): 1})
+76 last Counter({('P_W1_TRIG', 1): 26, ('R_W2', 1): 24, ('R_W2', 3): 8, ('R_W2', 2): 7, ('P_W1_TRIG', 2): 4, ('R_W2', 0): 4, ('P_W1_TRIG', 3): 2, ('P_W1_TRIG', 0): 1})
+76 output Counter({('P_W1_TRIG', 1): 26, ('R_W2', 1): 24, ('R_W2', 3): 8, ('R_W2', 2): 7, ('P_W1_TRIG', 2): 4, ('R_W2', 0): 4, ('P_W1_TRIG', 3): 2, ('P_W1_TRIG', 0): 1})

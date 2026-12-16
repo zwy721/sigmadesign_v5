@@ -1,0 +1,53 @@
+--- a/sigmadesign5/templates.py
++++ b/sigmadesign5/templates.py
+@@ -84,6 +84,37 @@
+     return [*encode(own), *encode(other), stereo / 6.]
+ 
+ 
++
++def _compatible_order(core, molecule, source, q, order, rotation, rmsd, delta, multiple):
++    """Preserve complete donor states. Do not reject an intrinsically acute donor."""
++    inverse = np.argsort(order)
++
++    def geometry(v, neighbors):
++        cosine = (neighbors @ v) / (np.linalg.norm(neighbors, axis=1) * np.linalg.norm(v))
++        angles = np.degrees(np.arccos(np.clip(cosine, -1., 1.)))
++        return angles, np.linalg.norm(neighbors - v, axis=1).min()
++
++    for port in core.ports:
++        anchor = port.anchor
++        linked = [n.GetIdx() for n in molecule.GetAtomWithIdx(anchor).GetNeighbors()]
++        if not linked:
++            continue
++        tip = np.asarray(port.dummy) - source[anchor]
++        before, dist0 = geometry(tip, source[linked] - source[anchor])
++        after, dist1 = geometry(tip @ rotation, q[inverse[linked]] - q[inverse[anchor]])
++        shift = np.abs(after - before).max()
++        if not np.isfinite(shift):
++            raise ValueError("Invalid port geometry")
++        # A unique mapping cannot be a permutation artifact. For an acute
++        # angle in another conformer, allow for one full tip merge radius.
++        acute = after.min() < 80. <= before.min() and (multiple or dist1 < 1.75 + MERGE_ANGSTROM)
++        if shift > 10. and (acute or dist1 < 1.75 <= dist0):
++            return False
++        if multiple and shift > 25. and (delta > 0.16 or rmsd > 0.30):
++            return False
++    return True
++
++
+ class TemplateBank:
+     def __init__(self, library):
+         self.library = library
+@@ -115,7 +146,11 @@
+             orders = atom_orders(self.molecules[row_id], self.reference_mol(key))
+             source = core.xyz.double().numpy()
+             rotations = alignment(source[orders], np.broadcast_to(q, source[orders].shape))
+-            for order, rotation in zip(orders, rotations):
++            errors = np.sqrt(np.square(source[orders] @ rotations - q).sum(axis=2).mean(axis=1))
++            for order, rotation, rmsd in zip(orders, rotations, errors, strict=True):
++                if not _compatible_order(core, self.molecules[row_id], source, q, order, rotation,
++                                         rmsd, rmsd - errors.min(), len(orders) > 1):
++                    continue
+                 inverse = np.argsort(order)
+                 state = len(patterns)
+                 patterns.append([])
