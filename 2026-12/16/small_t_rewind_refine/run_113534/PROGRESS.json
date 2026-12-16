@@ -1,0 +1,38 @@
+{
+ "stage": "COMPLETED",
+ "clock": "2026-12-16 12:14:24 +0800",
+ "closed_at": "2026-12-16 12:21:34 +0800",
+ "training": false,
+ "rewind_tasks": 3072,
+ "completed_refinements": 2848,
+ "failed_before_restart": 224,
+ "additional_arm": "BEST_RW_X2",
+ "winner": "OLD18_RW_T27",
+ "validation": {
+  "ok": true,
+  "plans": 3840,
+  "records": {
+   "OLD18_BASE": 384,
+   "REF25_BASE": 381,
+   "OLD18_RW_T07": 341,
+   "OLD18_RW_T15": 341,
+   "OLD18_RW_T27": 341,
+   "OLD18_RW_T15_ORIGNOISE": 341,
+   "REF25_RW_T07": 381,
+   "REF25_RW_T14": 381,
+   "REF25_SDE_T14": 381,
+   "BEST_RW_X2": 341
+  },
+  "structures": 3613,
+  "smiles": 3613,
+  "max_world_roundtrip_A": 8.578531253053954e-05,
+  "warning_steps": 0,
+  "max_ortho": 7.033348083496094e-06,
+  "motion_steps": 26314,
+  "unchanged_start_A": 0.0,
+  "time_noise_exact": true,
+  "endpoint_lock": true,
+  "original_quality_exact": true,
+  "refresh_reset_A": 0.0
+ }
+}

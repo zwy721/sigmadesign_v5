@@ -1,0 +1,3 @@
+* -text
+*.csv whitespace=cr-at-eol
+*.sdf -diff whitespace=-trailing-space
