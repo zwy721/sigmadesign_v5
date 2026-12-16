@@ -1,0 +1,6 @@
+{
+ "stage": "HALTED",
+ "clock": "2026-12-16 16:22:32 +0800",
+ "pid": 1673414,
+ "failure": "Traceback (most recent call last):\n  File \"/home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/c0_unseen_official_promotion/run_160847/code/runner.py\", line 171, in <module>\n    if not (O/'checks/engineering.json').exists():engineering(code)\n                                                  ^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/c0_unseen_official_promotion/run_160847/code/runner.py\", line 83, in engineering\n    assert arm in fixed and row['status']=='source_disconnected' and not readj(loc(origins[arm],row['id'],row['seed']))['row']['connected']\n                                                                                   ~~~~~~~^^^^^\nTypeError: list indices must be integers or slices, not str\n"
+}

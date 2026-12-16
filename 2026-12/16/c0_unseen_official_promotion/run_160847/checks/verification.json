@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "rescored": 1097,
+ "rescore_mismatches": 0,
+ "protocol": "6750d4f8d304921d6679dacf5ba405ec752e0a278a45c07e56d9ce64ef4ff092",
+ "records": {
+  "OLD18_ORIG": 231,
+  "OLD18_TREE": 231,
+  "OLD18_TREE_OPEN": 231,
+  "OLD18_TREE_UNCOND": 198,
+  "OLD18_TREE_OPEN_UNCOND": 206,
+  "OLD18_TREE_TRIG": 231,
+  "OLD18_TREE_OPEN_TRIG": 231
+ },
+ "sanitized": 1559,
+ "max_atom_error_A": 8.56896591568798e-05,
+ "topology_mismatches": 0,
+ "prior_pairs": 231
+}

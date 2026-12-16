@@ -1,0 +1,71 @@
+{
+ "ok": true,
+ "lock": {
+  "start.sh": "e70e639b74ff8df4485dba9d25b3e70c2942e12f4b02b7cd29ca2dd219e96474",
+  "execute.sh": "d939401761abef97d227256351959022481de6b1a501bc048f992140d8421f3d",
+  "PROTOCOL.json": "6750d4f8d304921d6679dacf5ba405ec752e0a278a45c07e56d9ce64ef4ff092",
+  "ENVIRONMENT.json": "3315e498d72cf8daea2c2b4253d2f60a324c66a237a9d694bdd23b255dbd70d6",
+  "ASSETS.json": "2d2d1bc2e3bb3a969f83da01ea90fc800d9d51d23ff4be049ecb6a358f9352ef",
+  "GEOMETRY_GUARDS.json": "7b260df822fc196bd718ac86ab6b04c78160a91bbe9ca109aee285c28373077a",
+  "CONFIG_FROZEN.yaml": "5269b8f8cd67e06d53cdc8d068a0b773df0d0c50af97622638207b88f5efb257",
+  "INPUT_MANIFEST.csv": "5aa092a07e5717a1406471cfff4691f2b485877868961db81c7b8fe007ba86f9",
+  "test_manifest.csv": "ed2ff2f2fe3f811ddbaf9a198afc36d56d93cbbb767748f5a3236b2eeea6ec67",
+  "checks/split_integrity.json": "6665b5f7b566e48902e52311e62ac6bf9fcf1a3dde10878d9652fec5c67cf75f",
+  "checks/unseen_audit.json": "19665ad975fa6808435a6a9df93391c454461e506a1e3d54e5134bce453a976f",
+  "code/analysis_io.py": "b48ed4db5568fa75d16670d3a3ddc02a7f53bec4b752d9d713235ad0ad4695bd",
+  "code/audit.py": "4a6c1cc322b25b013f857a31daca977c9125d05402eb7f813cda31327779c9b6",
+  "code/common_io.py": "9eb5f305ef9802732b5643b25c4d8bac8e0f9fdafbf14a45c0e53ade983ecff0",
+  "code/evaluate.py": "a2a9abfe6c8619312976fece7210541b85133040344efcadbbbb1f09761210a1",
+  "code/extras.py": "6e37af174dc20e72cd6819fd56e8a87f6fecbb432769888c25df838bbd6ec0c3",
+  "code/freeze.py": "1102932f481a89602c43c24a42cb0c349d7028d6eedb0926ada143dadccf81a9",
+  "code/infer.py": "32eed03e9ad937dc5b95210411501c7980916ffa912efb52ebfaea3a4cdaed57",
+  "code/pathway.py": "848964579b0066f8ce520cceca3ef1a9fa972805205a42fd298a287d6b6a8b4d",
+  "code/runner.py": "e7d46eb45ff083f84c362930ed24c8bb9fcce86f7f590e24a0a1e8420e1719d9",
+  "code/support.py": "23fd338cef51d50bd3955990aa40912ec8941c8d7b6530fd130af3d27080ef8b",
+  "code/tree_decode.py": "61abcda704066b311cff05b49c79c8aa83fa8138e91dcced02b885f45f9762f3",
+  "code/tree_dp.py": "774c5f0b4ac31a03bb40d6cefb350c390d6572053525d2952a7488be64a0eb05",
+  "FROZEN.json": "71be9421629b4764fb179695679c5731a8a09aefe1f4307ce6d297f9f60e275c"
+ },
+ "protocol": "6750d4f8d304921d6679dacf5ba405ec752e0a278a45c07e56d9ce64ef4ff092",
+ "counts": {
+  "ok": 28,
+  "source_disconnected": 2
+ },
+ "samples": [
+  [
+   100938,
+   15511
+  ],
+  [
+   104008,
+   15511
+  ],
+  [
+   100921,
+   15511
+  ],
+  [
+   138221,
+   15511
+  ],
+  [
+   150279,
+   37003
+  ],
+  [
+   195216,
+   37003
+  ]
+ ],
+ "steps": 396,
+ "max_origin_error_A": 1.0679050319595262e-06,
+ "max_ortho_det_error": 3.933906555175781e-06,
+ "refresh_core_reset_A": 0.0,
+ "unnoised_displacement_A": 0.0,
+ "shared_prior": true,
+ "endpoint_hash_checked": true,
+ "clock": "2026-12-16 16:24:53 +0800",
+ "t_dt_noise_exact": true,
+ "device": "cuda:0",
+ "uuid": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+}

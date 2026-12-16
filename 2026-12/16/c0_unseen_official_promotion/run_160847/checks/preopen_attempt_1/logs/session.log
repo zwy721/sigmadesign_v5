@@ -1,0 +1,34 @@
+2026-12-16T16:21:23+08:00
+pid, process_name, used_gpu_memory [MiB]
+uuid, name, memory.used [MiB], memory.total [MiB], mig.mode.current
+GPU-97064dc3-a6e1-49aa-a982-c64211930d9f, NVIDIA A100-SXM4-80GB, 1 MiB, 81920 MiB, Disabled
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/c0_unseen_official_promotion/run_160847/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+worker 1673414 cuda:0 128 eval, frozen
+OLD18_ORIG [(100938, 17, 'ok'), (104008, 17, 'ok'), (100921, 17, 'ok'), (138221, 17, 'ok')]
+OLD18_ORIG [(150279, 17, 'ok'), (195216, 17, 'ok')]
+OLD18_TREE [(100938, 17, 'ok'), (104008, 17, 'ok'), (100921, 17, 'ok'), (138221, 17, 'ok')]
+OLD18_TREE [(150279, 17, 'ok'), (195216, 17, 'ok')]
+OLD18_TREE_OPEN [(100938, 17, 'ok'), (104008, 17, 'ok'), (100921, 17, 'ok'), (138221, 17, 'ok')]
+OLD18_TREE_OPEN [(150279, 17, 'ok'), (195216, 17, 'ok')]
+OLD18_TREE_UNCOND [(100938, 9, 'ok'), (104008, 9, 'ok'), (100921, 9, 'ok'), (138221, 9, 'ok')]
+OLD18_TREE_UNCOND [(150279, 9, 'ok'), (195216, 0, 'source_disconnected')]
+Traceback (most recent call last):
+  File "/home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/c0_unseen_official_promotion/run_160847/code/runner.py", line 171, in <module>
+    if not (O/'checks/engineering.json').exists():engineering(code)
+                                                  ^^^^^^^^^^^^^^^^^
+  File "/home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/c0_unseen_official_promotion/run_160847/code/runner.py", line 83, in engineering
+    assert arm in fixed and row['status']=='source_disconnected' and not readj(loc(origins[arm],row['id'],row['seed']))['row']['connected']
+                                                                                   ~~~~~~~^^^^^
+TypeError: list indices must be integers or slices, not str

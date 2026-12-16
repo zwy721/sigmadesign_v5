@@ -1,0 +1,49 @@
+{
+ "winner": null,
+ "votes": {
+  "OLD18_TREE_TRIG": {
+   "passed": false,
+   "checks": {
+    "time": true,
+    "safe": true,
+    "OLD18_TREE_UNCONDsuccess_strict": true,
+    "OLD18_TREE_UNCONDsuccess_all": true,
+    "OLD18_TREE_UNCONDsuccess_seeds": true,
+    "OLD18_TREE_UNCONDphysical_strict": true,
+    "OLD18_TREE_UNCONDphysical_all": true,
+    "OLD18_TREE_UNCONDphysical_seeds": true,
+    "OLD18_TREE_UNCOND_region": false,
+    "OLD18_TREE_TRIGsuccess_strict": true,
+    "OLD18_TREE_TRIGsuccess_all": true,
+    "OLD18_TREE_TRIGsuccess_seeds": true,
+    "OLD18_TREE_TRIGphysical_strict": true,
+    "OLD18_TREE_TRIGphysical_all": true,
+    "OLD18_TREE_TRIGphysical_seeds": true,
+    "OLD18_TREE_TRIG_region": true
+   },
+   "ratio": 1.1413958780273061
+  },
+  "OLD18_TREE_OPEN_TRIG": {
+   "passed": false,
+   "checks": {
+    "time": false,
+    "safe": true,
+    "OLD18_TREE_OPEN_UNCONDsuccess_strict": true,
+    "OLD18_TREE_OPEN_UNCONDsuccess_all": true,
+    "OLD18_TREE_OPEN_UNCONDsuccess_seeds": true,
+    "OLD18_TREE_OPEN_UNCONDphysical_strict": true,
+    "OLD18_TREE_OPEN_UNCONDphysical_all": true,
+    "OLD18_TREE_OPEN_UNCONDphysical_seeds": true,
+    "OLD18_TREE_OPEN_UNCOND_region": false,
+    "OLD18_TREE_OPEN_TRIGsuccess_strict": true,
+    "OLD18_TREE_OPEN_TRIGsuccess_all": true,
+    "OLD18_TREE_OPEN_TRIGsuccess_seeds": true,
+    "OLD18_TREE_OPEN_TRIGphysical_strict": true,
+    "OLD18_TREE_OPEN_TRIGphysical_all": true,
+    "OLD18_TREE_OPEN_TRIGphysical_seeds": true,
+    "OLD18_TREE_OPEN_TRIG_region": true
+   },
+   "ratio": 1.1609131329977125
+  }
+ }
+}
