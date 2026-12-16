@@ -1,0 +1,70 @@
+{
+ "ok": true,
+ "lock": {
+  "FROZEN.json": "8c3483adb93381f04c710027ac975d90f0c0ad3809649c2b0d02022fade1c063",
+  "checks/zero_pass.json": "936488cce9cb3a0169110f2055d0a7b8a01238addc9f6575c9bfa90adcce4683",
+  "checks/tree_dp.json": "adab066fe2a66d3c8e396fea0bee52b5cf01e66f0a4f8a28c855596f722d17b7",
+  "OFFLINE_DIRECTION_DIAG.csv": "8872cdbba1c31717b0adc432a594f9eb5b36b7f714bf1e9d0769f8ca2669140d",
+  "code/common_io.py": "9eb5f305ef9802732b5643b25c4d8bac8e0f9fdafbf14a45c0e53ade983ecff0",
+  "code/freeze.py": "0556b8d8d87eca1c2549d95ce14c3e54c33be9431dfa9900e0ea07d5e42de967",
+  "code/pathway.py": "ca1446c24e82710aa5ac98248467d78350189285b1680c64d96003a2a133dba6",
+  "code/postzero.py": "0b0774d91d7ef2d09453203b93f808dabbc4cb03d366aff1ddbf4d984369e310",
+  "code/results.py": "44dfe9485decb0823193df337e1b4d77378855a36f8ecce749eb2ea26e340bea",
+  "code/runner.py": "73038dd91c0b66f7e4f169af98001d3004a415ace026f66138794b1492cfb433",
+  "code/runpath.py": "ff8db36b7661ccb8fb7e8dc5e673eed54218a4d05c00a760c9bce81a0b8d3391",
+  "code/tree_decode.py": "9418de823faa8cef2b500a3d5d9423cca360a5540c8577e2df14dca5d019fa34",
+  "code/tree_dp.py": "774c5f0b4ac31a03bb40d6cefb350c390d6572053525d2952a7488be64a0eb05",
+  "code/zero.py": "87c9de65e0d96e19c79950ea06ea4a4b4af47df161794a26c0a81e783ee8759d"
+ },
+ "protocol": "4a9bb8efaa884b07fa196c465e8ac61b242725c96193a2c4b0351390e9e12b0d",
+ "counts": {
+  "ok": 23,
+  "source_disconnected": 1
+ },
+ "samples": [
+  [
+   100938,
+   15511
+  ],
+  [
+   104008,
+   15511
+  ],
+  [
+   100921,
+   15511
+  ],
+  [
+   138221,
+   15511
+  ],
+  [
+   150279,
+   37003
+  ],
+  [
+   195216,
+   37003
+  ]
+ ],
+ "mono_ids": [
+  195216
+ ],
+ "complete": 23,
+ "steps": 510,
+ "max_origin_error_A": 1.3500156228474225e-06,
+ "core_reset_A": 0.0,
+ "builds_checked": 207,
+ "max_dummy": 28,
+ "max_virtual": 17,
+ "triangles": 11344,
+ "mass": "unmasked nonvirtual, exact match to native per move",
+ "archived_edm": 6,
+ "zero_cycles": true,
+ "clock": "2026-12-15 23:54:01 +0800",
+ "t_dt_noise_exact": true,
+ "translation_reconstructed": true,
+ "prior_serialized": true,
+ "device": "cuda:0",
+ "seed_key": "id REAL_START seed step stream"
+}

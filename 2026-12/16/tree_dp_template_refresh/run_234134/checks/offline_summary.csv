@@ -1,0 +1,13 @@
+scope,arm,mode,n,physical_fail_direction,ok_direction,success,direction_ceiling,physical
+all,LOCK25,a,305,26,218,160,241,189
+all,LOCK25,b,305,13,237,171,241,189
+all,LOCK25,c,305,13,241,173,241,189
+all,REF25,a,354,69,229,185,297,261
+all,REF25,b,354,27,294,226,297,261
+all,REF25,c,354,27,297,229,297,261
+shared,LOCK25,a,280,24,203,151,221,178
+shared,LOCK25,b,280,13,218,160,221,178
+shared,LOCK25,c,280,13,221,162,221,178
+shared,REF25,a,280,47,203,166,249,220
+shared,REF25,b,280,17,246,195,249,220
+shared,REF25,c,280,17,249,198,249,220

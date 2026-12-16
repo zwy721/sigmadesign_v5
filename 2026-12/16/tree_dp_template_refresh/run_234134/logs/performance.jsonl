@@ -1,0 +1,10 @@
+{"panel": "first32", "arm": "EDM25_TREE", "n": 96, "wall_s": 153.08875132724643, "no_output": 0, "peak_worker_MiB": 8404, "steps": 2304, "pack_limit": 4, "clock": "2026-12-15 23:57:03 +0800", "worker_count": 4}
+{"panel": "first32", "arm": "OLD18_TREE", "n": 96, "wall_s": 120.3983054868877, "no_output": 0, "peak_worker_MiB": 9586, "steps": 1632, "pack_limit": 4, "clock": "2026-12-15 23:59:04 +0800", "worker_count": 4}
+{"panel": "first32", "arm": "LOCK_E_REFRESH_T", "n": 96, "wall_s": 148.0187366232276, "no_output": 5, "peak_worker_MiB": 9586, "steps": 2184, "pack_limit": 4, "clock": "2026-12-16 00:01:32 +0800", "worker_count": 4}
+{"panel": "first32", "arm": "REF25_REFRESH_T", "n": 96, "wall_s": 150.10187498480082, "no_output": 3, "peak_worker_MiB": 9586, "steps": 2232, "pack_limit": 4, "clock": "2026-12-16 00:04:02 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "EDM25_TREE", "n": 288, "wall_s": 443.2416039817035, "no_output": 0, "peak_worker_MiB": 9586, "steps": 6912, "pack_limit": 4, "clock": "2026-12-16 00:11:25 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "OLD18_TREE", "n": 288, "wall_s": 349.75400998070836, "no_output": 0, "peak_worker_MiB": 9586, "steps": 4896, "pack_limit": 4, "clock": "2026-12-16 00:17:15 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "LOCK_E_REFRESH_T", "n": 288, "wall_s": 412.4535419009626, "no_output": 32, "peak_worker_MiB": 9586, "steps": 6144, "pack_limit": 4, "clock": "2026-12-16 00:24:08 +0800", "worker_count": 4}
+{"panel": "next96", "arm": "REF25_REFRESH_T", "n": 288, "wall_s": 442.9098681099713, "no_output": 0, "peak_worker_MiB": 9586, "steps": 6912, "pack_limit": 4, "clock": "2026-12-16 00:31:31 +0800", "worker_count": 4}
+{"panel": "high", "arm": "REF_EDM25_N01", "n": 102, "wall_s": 182.13762173429132, "no_output": 0, "peak_worker_MiB": 6640, "steps": 2448, "pack_limit": 4, "clock": "2026-12-16 00:34:45 +0800", "worker_count": 4}
+{"panel": "high", "arm": "REF_EDM50_N01", "n": 102, "wall_s": 322.23601791635156, "no_output": 0, "peak_worker_MiB": 6640, "steps": 4998, "pack_limit": 4, "clock": "2026-12-16 00:40:07 +0800", "worker_count": 4}

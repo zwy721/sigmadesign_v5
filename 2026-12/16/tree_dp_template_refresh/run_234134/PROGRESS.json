@@ -1,0 +1,19 @@
+{
+ "stage": "COMPLETED",
+ "clock": "2026-12-16 00:44:31 +0800",
+ "training_steps": 0,
+ "stage1_new_plans": 1536,
+ "stage2_triggered": true,
+ "stage2_new_plans": 204,
+ "new_motions_completed": 1700,
+ "source_disconnected": 37,
+ "reference_capacity": 3,
+ "hard_failure": false,
+ "new_movement_steps": 40662,
+ "exports": 3895,
+ "inference": {
+  "stage": "INFERENCE_COMPLETE",
+  "clock": "2026-12-16 00:40:09 +0800"
+ },
+ "next": "Freeze OLD18_TREE T1 for new holdout replication. No holdout opened."
+}

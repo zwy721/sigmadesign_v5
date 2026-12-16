@@ -1,0 +1,13 @@
+{
+ "passed": true,
+ "random_tree": 64,
+ "cycles": 20,
+ "real": 20,
+ "matched": 104,
+ "counts": {
+  "('ok', 'exact')": 354,
+  "('reference_incompatible', 'exact')": 27,
+  "('reference_capacity', 'capacity')": 3
+ },
+ "history": 1548
+}

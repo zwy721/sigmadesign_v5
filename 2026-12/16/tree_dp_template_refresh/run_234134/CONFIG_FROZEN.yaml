@@ -1,0 +1,75 @@
+{
+ "sampler": "Grids and per-arm refresh in PROTOCOL.json, SCALE 2.7 A/native unit",
+ "final": {
+  "threshold": 0.5,
+  "per_conflict_nodes": 4096,
+  "per_input_nodes": 32768,
+  "single_only": true
+ },
+ "metrics_v1": {
+  "chemistry": "RDKit SanitizeMol on all capped bodies joined by output single bonds after consuming replaceable H. No repair.",
+  "connected": "all bodies in single component, no dropped atoms",
+  "geometry": "proper rigid transforms, all predicted single endpoints 1.1..2.0 A, |d-target|<=0.35 A, direction cosine >=0.35 at rank>=2 endpoints",
+  "collision": "min cross nonbonded >=1.6 A, min heavy pocket >=1.5 A, min all cross >=1.1 A",
+  "region": "each COM within R+1 A and each fragment within 5 A of some pocket atom",
+  "primary": "all five conditions on raw terminal; failures count zero",
+  "CI": "paired bootstrap over canonical parent clusters, 10000 draws, seed 81271; one cluster includes all seeds and duplicate complexes"
+ },
+ "init_mode": "REAL_START",
+ "refresh_steps": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16
+ ],
+ "provisional": {
+  "join_logit_floor": -4.59511985,
+  "within_component_floor": 0.0,
+  "policy": "decreasing Pair-NoBond. Intercomponent prior log(99). No edge quota. Capacity from capped internal chemistry. Decoder D joint repair uses adjusted margin.",
+  "per_conflict_nodes": 4096,
+  "per_input_nodes": 32768
+ },
+ "precision": "FP32, no autocast, TF32 disabled",
+ "targets": "mean of two local port radii, anchor-dummy zero, triangles via neighbor-local template dummy",
+ "sampling": "sample_ref once per job. Old 17 Euler moves, EDM 24. No extra forces or repair.",
+ "arms": [
+  "OLD18",
+  "EDM25",
+  "LOCK25",
+  "UPDATE25"
+ ],
+ "bench": {
+  "workers": 4,
+  "batch": 4,
+  "max_nodes": 3600,
+  "max_edges": 30000
+ },
+ "edm_refresh": [
+  0,
+  3,
+  7,
+  10,
+  14,
+  17,
+  20,
+  22,
+  23
+ ],
+ "official_diffusion": {
+  "num_steps": 25,
+  "t_min": 0.005,
+  "rho": 3.0,
+  "noise_scale": 0.0,
+  "noise_decay": 2.0,
+  "discretization": "edm",
+  "solver": "euler",
+  "use_true_scores": false,
+  "verbose": false,
+  "t_max": 1.0
+ }
+}

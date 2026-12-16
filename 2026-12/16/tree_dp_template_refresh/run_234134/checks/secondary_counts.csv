@@ -1,0 +1,45 @@
+arm,stratum,n,active_templates_changed,total_replacements,fail_to_pass,pass_to_fail,physical_no_direction,nonbond_only_blocker,physical_fail_with_nonbond,physical_failed,same_endpoint_ref,status
+EDM25_ORIG,all,384,,,1,0,14,20,137,205,65,{'ok': 384}
+EDM25_ORIG,2-3,99,,,0,0,7,0,3,7,52,{'ok': 99}
+EDM25_ORIG,4-6,183,,,1,0,5,13,62,103,13,{'ok': 183}
+EDM25_ORIG,7+,102,,,0,0,2,7,72,95,0,{'ok': 102}
+OLD18_ORIG,all,384,,,0,0,13,25,136,199,66,{'ok': 384}
+OLD18_ORIG,2-3,99,,,0,0,6,2,4,4,51,{'ok': 99}
+OLD18_ORIG,4-6,183,,,0,0,4,16,62,102,15,{'ok': 183}
+OLD18_ORIG,7+,102,,,0,0,3,7,70,93,0,{'ok': 102}
+REF25_ORIG,all,384,,,0,0,69,28,68,123,354,"{'ok': 354, 'reference_incompatible': 27, 'reference_capacity': 3}"
+REF25_ORIG,2-3,99,,,0,0,12,0,0,2,99,{'ok': 99}
+REF25_ORIG,4-6,183,,,0,0,30,19,27,57,168,"{'ok': 168, 'reference_capacity': 3, 'reference_incompatible': 12}"
+REF25_ORIG,7+,102,,,0,0,27,9,41,64,87,"{'ok': 87, 'reference_incompatible': 15}"
+LOCK25_ORIG,all,384,,,0,0,26,25,79,195,65,"{'ok': 305, 'source_disconnected': 79}"
+LOCK25_ORIG,2-3,99,,,0,0,8,1,2,5,52,"{'ok': 97, 'source_disconnected': 2}"
+LOCK25_ORIG,4-6,183,,,0,0,12,16,41,101,13,"{'ok': 143, 'source_disconnected': 40}"
+LOCK25_ORIG,7+,102,,,0,0,6,8,36,89,0,"{'ok': 65, 'source_disconnected': 37}"
+EDM25_TREE,all,384,340,2106,0,0,19,39,109,149,70,{'ok': 384}
+EDM25_TREE,2-3,99,69,235,0,0,5,0,0,3,51,{'ok': 99}
+EDM25_TREE,4-6,183,169,912,0,0,8,22,48,69,19,{'ok': 183}
+EDM25_TREE,7+,102,102,959,0,0,6,17,61,77,0,{'ok': 102}
+OLD18_TREE,all,384,348,2122,0,0,14,37,95,149,64,{'ok': 384}
+OLD18_TREE,2-3,99,73,218,0,0,3,2,2,2,50,{'ok': 99}
+OLD18_TREE,4-6,183,173,884,0,0,7,20,44,77,14,{'ok': 183}
+OLD18_TREE,7+,102,102,1020,0,0,4,15,49,70,0,{'ok': 102}
+LOCK_E_REFRESH_T,all,384,308,2203,0,1,16,34,79,149,70,"{'ok': 347, 'source_disconnected': 37}"
+LOCK_E_REFRESH_T,2-3,99,69,274,0,0,4,1,1,3,51,{'ok': 99}
+LOCK_E_REFRESH_T,4-6,183,159,974,0,1,9,20,37,68,19,"{'ok': 167, 'source_disconnected': 16}"
+LOCK_E_REFRESH_T,7+,102,80,955,0,0,3,13,41,78,0,"{'ok': 81, 'source_disconnected': 21}"
+REF25_REFRESH_T,all,384,350,2681,0,0,14,34,75,114,381,"{'ok': 381, 'reference_capacity': 3}"
+REF25_REFRESH_T,2-3,99,71,296,0,0,2,0,0,4,99,{'ok': 99}
+REF25_REFRESH_T,4-6,183,177,1083,0,0,5,16,27,52,180,"{'ok': 180, 'reference_capacity': 3}"
+REF25_REFRESH_T,7+,102,102,1302,0,0,7,18,48,58,102,{'ok': 102}
+OLD18_TREE_T2,all,384,,,0,0,14,37,95,149,64,{'ok': 384}
+OLD18_TREE_T2,2-3,99,,,0,0,3,2,2,2,50,{'ok': 99}
+OLD18_TREE_T2,4-6,183,,,0,0,7,20,44,77,14,{'ok': 183}
+OLD18_TREE_T2,7+,102,,,0,0,4,15,49,70,0,{'ok': 102}
+EDM25_TREE_T2,all,384,,,0,0,19,39,109,149,70,{'ok': 384}
+EDM25_TREE_T2,2-3,99,,,0,0,5,0,0,3,51,{'ok': 99}
+EDM25_TREE_T2,4-6,183,,,0,0,8,22,48,69,19,{'ok': 183}
+EDM25_TREE_T2,7+,102,,,0,0,6,17,61,77,0,{'ok': 102}
+REF_EDM25_N01,all,102,102,1318,0,0,10,21,45,58,102,{'ok': 102}
+REF_EDM25_N01,7+,102,102,1318,0,0,10,21,45,58,102,{'ok': 102}
+REF_EDM50_N01,all,102,102,1353,0,0,11,20,46,58,102,{'ok': 102}
+REF_EDM50_N01,7+,102,102,1353,0,0,11,20,46,58,102,{'ok': 102}

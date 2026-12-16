@@ -1,0 +1,4 @@
+arm,id,seed,step,warning
+OLD18_TREE,129190,14317,6,['centroid_step_A']
+OLD18_TREE,131714,46703,0,"['centroid_step_A', 'atom_step_A']"
+OLD18_TREE,161809,28109,0,"['centroid_step_A', 'atom_step_A']"
