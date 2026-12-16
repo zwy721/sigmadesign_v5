@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "rescored": 1469,
+ "rescore_mismatches": 0,
+ "protocol": "450cf2e5588daeeac0b321214cd380d88048cf736006897ab9f106b6632c5754",
+ "records": {
+  "OLD18_TREE": 384,
+  "OLD18_TREE_OPEN": 384,
+  "OLD18_TREE_RW_UNCOND": 341,
+  "OLD18_TREE_OPEN_RW_UNCOND": 360,
+  "OLD18_TREE_RW_TRIG": 341,
+  "OLD18_TREE_OPEN_RW_TRIG": 360
+ },
+ "sanitized": 2170,
+ "max_atom_error_A": 8.578531253053954e-05,
+ "topology_mismatches": 0,
+ "prior_pairs": 384
+}

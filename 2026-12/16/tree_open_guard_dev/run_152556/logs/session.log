@@ -1,0 +1,94 @@
+2026-12-16T15:36:39+08:00
+uuid, name, memory.used [MiB], memory.total [MiB], mig.mode.current
+GPU-97064dc3-a6e1-49aa-a982-c64211930d9f, NVIDIA A100-SXM4-80GB, 1 MiB, 81920 MiB, Disabled
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/tree_open_guard_dev/run_152556/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+worker 1353620 cuda:0 128 eval, frozen
+OLD18_TREE_OPEN [(100938, 17, 'ok'), (104008, 17, 'ok'), (100921, 17, 'ok'), (138221, 17, 'ok')]
+OLD18_TREE_OPEN [(150279, 17, 'ok'), (195216, 17, 'ok')]
+OLD18_TREE_OPEN_RW [(100938, 9, 'ok'), (104008, 9, 'ok'), (100921, 9, 'ok'), (138221, 9, 'ok')]
+OLD18_TREE_OPEN_RW [(150279, 9, 'ok'), (195216, 0, 'source_disconnected')]
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+workers 4 cap 0.20345663324245644 free 84570537984
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/tree_open_guard_dev/run_152556/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/tree_open_guard_dev/run_152556/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+runtime cuda:0 space rms False 2.7
+worker 1358777 cuda:0 128 eval, frozen
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+worker 1358774 cuda:0 128 eval, frozen
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/tree_open_guard_dev/run_152556/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+worker 1358775 cuda:0 128 eval, frozen
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/tree_open_guard_dev/run_152556/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+worker 1358776 cuda:0 128 eval, frozen
+15:37:25 starting first32 OLD18_TREE_OPEN 96
+{'panel': 'first32', 'arm': 'OLD18_TREE_OPEN', 'n': 96, 'wall_s': 120.76570029184222, 'workers': [1358774, 1358775, 1358776, 1358777], 'no_output': 0, 'peak_worker_MiB': 8834, 'steps': 1632, 'pack_limit': 4, 'clock': '2026-12-16 15:39:25 +0800'}
+15:39:26 starting first32 OLD18_TREE_OPEN_RW 96
+{'panel': 'first32', 'arm': 'OLD18_TREE_OPEN_RW', 'n': 96, 'wall_s': 64.4924748800695, 'workers': [1358774, 1358775, 1358776, 1358777], 'no_output': 4, 'peak_worker_MiB': 9610, 'steps': 828, 'pack_limit': 4, 'clock': '2026-12-16 15:40:30 +0800'}
+15:40:30 starting next96 OLD18_TREE_OPEN 288
+{'panel': 'next96', 'arm': 'OLD18_TREE_OPEN', 'n': 288, 'wall_s': 350.44643184170127, 'workers': [1358774, 1358775, 1358776, 1358777], 'no_output': 0, 'peak_worker_MiB': 9610, 'steps': 4896, 'pack_limit': 4, 'clock': '2026-12-16 15:46:21 +0800'}
+15:46:21 starting next96 OLD18_TREE_OPEN_RW 288
+{'panel': 'next96', 'arm': 'OLD18_TREE_OPEN_RW', 'n': 288, 'wall_s': 184.00367738306522, 'workers': [1358774, 1358775, 1358776, 1358777], 'no_output': 20, 'peak_worker_MiB': 9610, 'steps': 2412, 'pack_limit': 4, 'clock': '2026-12-16 15:49:25 +0800'}

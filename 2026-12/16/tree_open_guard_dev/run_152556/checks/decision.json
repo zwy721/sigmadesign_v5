@@ -1,0 +1,11 @@
+{
+ "factors": {
+  "significant_connectivity": true,
+  "all_physical_and_success_positive": true,
+  "collision_noninferior_counts": true,
+  "no_serious_guard": true,
+  "single_pass_wall_no_increase": false,
+  "deployment_wall_no_increase": false
+ },
+ "chosen": "OLD18_TREE + T15_ORIGNOISE(TRIG)"
+}

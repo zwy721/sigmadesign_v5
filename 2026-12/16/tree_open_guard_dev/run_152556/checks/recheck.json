@@ -1,0 +1,9 @@
+{
+ "verified_vetoes": 291,
+ "paired_metrics": 42,
+ "no_veto": 337,
+ "no_veto_identical": {
+  "output": 337,
+  "terminal": 323
+ }
+}

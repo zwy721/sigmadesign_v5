@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "protocol": "450cf2e5588daeeac0b321214cd380d88048cf736006897ab9f106b6632c5754",
+ "refs": 381,
+ "merges": 1611,
+ "rejected": 0,
+ "synthetic": 55,
+ "other_component": true,
+ "below_floor_witness": true,
+ "rematch": true,
+ "exclusion": true,
+ "timing_ms": {
+  "forest": [
+   11.843055486679077,
+   55.3101738914847
+  ],
+  "forest_open": [
+   17.815478146076202,
+   145.44902630150318
+  ]
+ },
+ "timed_calls_per_method": 768,
+ "archived": [
+  219,
+  235,
+  341,
+  238,
+  261,
+  246,
+  264
+ ]
+}

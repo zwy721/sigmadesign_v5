@@ -1,0 +1,9 @@
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+291 42 337 Counter({'output': 337, 'terminal': 323}) [{'id': 129190, 'seed': 14317, 'k': 6, 'warnings': ['centroid_step_A'], 'centroid_step_A': 4.301944255828857}, {'id': 193831, 'seed': 46703, 'k': 4, 'warnings': ['centroid_step_A'], 'centroid_step_A': 4.668063640594482}, {'id': 131714, 'seed': 46703, 'k': 0, 'warnings': ['centroid_step_A', 'atom_step_A'], 'centroid_step_A': 20.246458053588867, 'atom_step_A': 20.423664093017578}, {'id': 161809, 'seed': 28109, 'k': 0, 'warnings': ['centroid_step_A', 'atom_step_A'], 'centroid_step_A': 18.49403953552246, 'atom_step_A': 18.505565643310547}]

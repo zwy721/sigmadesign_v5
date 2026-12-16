@@ -1,0 +1,12 @@
+{
+  "stage": "COMPLETED",
+  "clock": "2026-12-16 15:55:56 +0800",
+  "pid": 320,
+  "chosen": "OLD18_TREE + T15_ORIGNOISE(TRIG)",
+  "planned_per_arm": 384,
+  "new_single_runs": 384,
+  "new_suffix_runs": 360,
+  "disconnected_omitted_from_suffix_only": 24,
+  "report": "REPORT_ZH.md",
+  "official_test_opened": false
+}

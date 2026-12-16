@@ -1,0 +1,5 @@
+id,seed,k,warnings,centroid_step_A,atom_step_A
+129190,14317,6,['centroid_step_A'],4.301944255828857,
+193831,46703,4,['centroid_step_A'],4.668063640594482,
+131714,46703,0,"['centroid_step_A', 'atom_step_A']",20.246458053588867,20.423664093017578
+161809,28109,0,"['centroid_step_A', 'atom_step_A']",18.49403953552246,18.505565643310547
