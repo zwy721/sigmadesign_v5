@@ -1,0 +1,23 @@
+dataset,panel,arm,kind,wall_s,estimate_s,relative_pct,new_suffix_s,refined
+official,test,OLD18_ORIG,historical measured,255.50972114875913,,100.0,,
+official,test,OLD18_TREE,historical measured,249.38283205404878,,97.60209158885847,,
+official,test,OLD18_TREE_OPEN,historical measured,249.15275820717216,,97.51204654249302,,
+official,test,OLD18_TREE_OPEN_UNCOND,historical measured,378.5546428002417,,148.1566498128833,,
+official,test,OLD18_TREE_OPEN_TRIG,historical estimate,,296.62459089017784,,,
+official,test,M2_OPEN_BASE,measured,249.80531615391374,,97.7674411097947,0,0
+official,test,M2_OPEN_ZERO_UNCOND,measured,377.5082702636719,,147.7471262409952,127.70295410975814,193
+official,test,M2_OPEN_ZERO_TRIG,derived only,,,,,
+official,test,M2_OPEN_W1_UNCOND,measured,380.2446394748986,,148.81807148680582,130.43932332098484,193
+official,test,M2_OPEN_W1_TRIG,measured sparse,286.1967537328601,,112.01012331199516,36.39143757894635,51
+official,test,M2_OPEN_W1_TRIG_DENSE,derived only,,,,,
+official,singles,OLD18_ORIG,historical measured,11.216406390070915,,100.0,,
+official,singles,OLD18_TREE,historical measured,11.163290869444609,,99.52644796578228,,
+official,singles,OLD18_TREE_OPEN,historical measured,11.169811937958002,,99.58458662701308,,
+official,singles,OLD18_TREE_OPEN_UNCOND,historical measured,17.323400866240263,,154.44697939596264,,
+official,singles,OLD18_TREE_OPEN_TRIG,historical estimate,,11.169811937958002,,,
+official,singles,M2_OPEN_BASE,measured,11.092395219951868,,98.89437698843699,0,0
+official,singles,M2_OPEN_ZERO_UNCOND,measured,17.21664747968316,,153.4952183519655,6.124252259731293,12
+official,singles,M2_OPEN_ZERO_TRIG,derived only,,,,,
+official,singles,M2_OPEN_W1_UNCOND,measured,17.179380044341087,,153.16296010412717,6.086984824389219,12
+official,singles,M2_OPEN_W1_TRIG,measured sparse,11.109291955828667,,99.04502003121901,0.01689673587679863,0
+official,singles,M2_OPEN_W1_TRIG_DENSE,derived only,,,,,

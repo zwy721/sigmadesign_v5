@@ -1,0 +1,18 @@
+{
+ "warnings": [
+  {
+   "arm": "M2_OPEN_BASE",
+   "id": "81",
+   "seed": "14317",
+   "k": 6,
+   "warning": {
+    "centroid_step_A": 4.041571617126465
+   }
+  }
+ ],
+ "events": 88,
+ "region_contrasts": 440,
+ "failure_rows": 880,
+ "timed_waves": 8,
+ "source_closed_checked": true
+}

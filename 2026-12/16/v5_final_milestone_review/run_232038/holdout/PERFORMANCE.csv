@@ -1,0 +1,8 @@
+dataset,panel,arm,kind,wall_s,estimate_s,relative_pct,new_suffix_s,refined
+holdout,test,OLD18_ORIG,historical measured,1240.5864838659763,,100.0,,
+holdout,test,OLD18_TREE,historical measured,968.2548034600914,,78.04815029442916,,
+holdout,test,OLD18_TREE_RW_TRIG,historical estimate,,1206.4552679584542,,,
+holdout,test,M2_OPEN_BASE,measured,966.3093150928617,,77.89133024258021,0,0
+holdout,test,M2_OPEN_W1_UNCOND,measured,1494.0843840874732,,120.4337144986083,527.7750689946115,734
+holdout,test,M2_OPEN_W1_TRIG,measured sparse,1211.5439410246909,,97.6589666888211,245.2346259318292,328
+holdout,test,M2_OPEN_W1_TRIG_DENSE,derived only,,,,,

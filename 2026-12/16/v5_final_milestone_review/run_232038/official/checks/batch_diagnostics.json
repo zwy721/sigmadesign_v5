@@ -1,0 +1,20 @@
+{
+ "panel": "official",
+ "n": 51,
+ "identical_init_edges_rng": true,
+ "first_post": {
+  "8": 24,
+  "": 21,
+  "14": 3,
+  "10": 3
+ },
+ "max_A": 0.003984503913670778,
+ "median_A": 0.00023009681899566203,
+ "p95_A": 0.002050069160759449,
+ "over_001A": 0,
+ "over_05A": 0,
+ "template_steps_changed": 0,
+ "final_templates_changed": 0,
+ "adopt_changes": 0,
+ "flag_changes": {}
+}

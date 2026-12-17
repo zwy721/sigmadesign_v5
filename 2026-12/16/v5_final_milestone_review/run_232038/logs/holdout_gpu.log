@@ -1,0 +1,82 @@
+index, name, uuid, pci.bus_id, memory.used [MiB], utilization.gpu [%]
+0, NVIDIA A100-SXM4-80GB, GPU-97064dc3-a6e1-49aa-a982-c64211930d9f, 00000000:27:00.0, 1 MiB, 100 %
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+verified 3282148 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+workers 4 cap 0.20345663324245644 free 84570537984
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+verified 3282261 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in experiments/2026-12/16/v5_final_milestone_review/run_232038/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+verified 3282259 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in experiments/2026-12/16/v5_final_milestone_review/run_232038/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+verified 3282260 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in experiments/2026-12/16/v5_final_milestone_review/run_232038/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+verified 3282258 NVIDIA A100-SXM4-80GB 97064dc3-a6e1-49aa-a982-c64211930d9f cuda:0
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in experiments/2026-12/16/v5_final_milestone_review/run_232038/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+sigmadesign-v5/1 0 0 3f639ccc08077e5a6dbe0d3b398c4b68060711dfae397e110114932388556c87 3801156 14979441
+runtime cuda:0 space rms False 2.7
+fp32 tf32 off 3282261
+fp32 tf32 off 3282259
+fp32 tf32 off 3282260
+fp32 tf32 off 3282258
+23:50:20 starting test M2_OPEN_BASE 768
+{'panel': 'test', 'arm': 'M2_OPEN_BASE', 'n': 768, 'wall_s': 966.3093150928617, 'workers': [3282258, 3282259, 3282260, 3282261], 'no_output': 0, 'peak_worker_MiB': 14338, 'steps': 13056, 'pack_limit': 4, 'clock': '2026-12-17 00:06:26 +0800'}
+00:06:27 starting test M2_OPEN_W1_UNCOND 768
+{'panel': 'test', 'arm': 'M2_OPEN_W1_UNCOND', 'n': 768, 'wall_s': 527.7750689946115, 'workers': [3282258, 3282259, 3282260, 3282261], 'no_output': 34, 'peak_worker_MiB': 14338, 'steps': 6606, 'pack_limit': 4, 'clock': '2026-12-17 00:15:15 +0800'}
+00:15:15 starting test M2_OPEN_W1_SPARSE 328
+{'panel': 'test', 'arm': 'M2_OPEN_W1_SPARSE', 'n': 328, 'wall_s': 245.2346259318292, 'workers': [3282258, 3282259, 3282260, 3282261], 'no_output': 0, 'peak_worker_MiB': 14338, 'steps': 2952, 'pack_limit': 4, 'clock': '2026-12-17 00:19:20 +0800'}
+worker 3282261 cuda:0 128 eval, frozen
+worker 3282260 cuda:0 128 eval, frozen
+worker 3282259 cuda:0 128 eval, frozen
+worker 3282258 cuda:0 128 eval, frozen

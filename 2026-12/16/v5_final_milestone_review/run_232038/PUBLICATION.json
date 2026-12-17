@@ -1,0 +1,148 @@
+{
+  "run": "run_232038",
+  "parent": "d6c52c0cd972ff74841821a26d8af1df139e8cbbaf0a6d43015f1f59a4c62ac8",
+  "original_manifest": "53b221c88b3377367d33028b5c2b31108335dad18c7d1eacde757aa08208aa79",
+  "original_files": 6375,
+  "unchanged": 204,
+  "omitted_files": 6145,
+  "omitted": [
+    "*/samples/",
+    "*/prior/",
+    "*.pt",
+    "igso_cache/",
+    "presentation/cases/*/pocket.pdb",
+    "presentation/cases/*/reference.sdf"
+  ],
+  "public_edits": [
+    {
+      "file": "checks/dev_sources.json",
+      "original": "9f80129e083d9abc820510dcb887075ceea526a65cc98128b2479ab86a0ac89a",
+      "published": "401dc150151101e02c02b838fc2fd24eb8088e809016fdf64a8e6737d81d3d86"
+    },
+    {
+      "file": "holdout/ASSETS.json",
+      "original": "2d2d1bc2e3bb3a969f83da01ea90fc800d9d51d23ff4be049ecb6a358f9352ef",
+      "published": "dec759d7c9797c2d81a32a3e4145eab95920e8c503c40ecef2f986e1c9bcabe4"
+    },
+    {
+      "file": "logs/closure_holdout.log",
+      "original": "aa82595a6a202ca71109e9f317f08dadd4bff6f71895784dd1192e525a33ff1b",
+      "published": "85aceab7714f0501c95d6001b76f8920ecd748f670f2322f25615ddf42599439"
+    },
+    {
+      "file": "logs/closure_official.log",
+      "original": "b02101ecb859dc9ccafe26e89f7aecf3d999beb12099d93afabbc5be136162ba",
+      "published": "3f8d7015f276baa65622c9d22cb4d709b7ec632070c13a0f1d5f8e163eb430d1"
+    },
+    {
+      "file": "logs/closure_official2.log",
+      "original": "aa82595a6a202ca71109e9f317f08dadd4bff6f71895784dd1192e525a33ff1b",
+      "published": "85aceab7714f0501c95d6001b76f8920ecd748f670f2322f25615ddf42599439"
+    },
+    {
+      "file": "logs/closure_official3.log",
+      "original": "aa82595a6a202ca71109e9f317f08dadd4bff6f71895784dd1192e525a33ff1b",
+      "published": "85aceab7714f0501c95d6001b76f8920ecd748f670f2322f25615ddf42599439"
+    },
+    {
+      "file": "logs/coverage_holdout.log",
+      "original": "d7ba688ddaf0721633deae765a2fd2117a5cd5c17dced7f47cb37f6715c39a6b",
+      "published": "a117e33614a2916e35330d9a62059f2e64ae59a2cc7ba72367cea7adb869bcf6"
+    },
+    {
+      "file": "logs/coverage_official.log",
+      "original": "094f647872322086de82fd42933e9f20320028d8fa2d1bcca973912bc8427143",
+      "published": "1c5911c9bb5102d2a0816c01eee0aa2ea776b98fec0a81d3af7f756fdc7c471f"
+    },
+    {
+      "file": "logs/exact.log",
+      "original": "247ba5c73195fca716a7a42f93034a62360b9c243beaef9b64244afe62c57966",
+      "published": "7b2856ca5314a3e2c4240b35c615c799495018c6ebcbf6fb19634d677ad4a7e2"
+    },
+    {
+      "file": "logs/holdout_gpu.log",
+      "original": "265d126ab46fe91a1da34e377cb40ef954457d6bad90d0a3e847242c03bf2fb6",
+      "published": "a95d81554749c0658c8b025b1982df516bd81c7c57d377ad93ec13c4ed9376e7"
+    },
+    {
+      "file": "logs/new_holdout.log",
+      "original": "521be909f44ef627772d1daee6093abbeba89e413d579ce0eff4a41d9f425c2d",
+      "published": "78351da4620e50e5f9afd8e837d55118766b6b7aa87f657f6a7a092dc0241a99"
+    },
+    {
+      "file": "logs/new_official.log",
+      "original": "e3f782f14beaa6478a13ff7e35b584e005b57a2db0d1aadcc5736b05a43a968b",
+      "published": "c78b0bf059d67b6aaeffe5c34c21c40ffab4a1e254d6dcf91d6bad3d29c21ef7"
+    },
+    {
+      "file": "logs/official_gpu.log",
+      "original": "9180de720406d74003e3a0492b1dfa43802d4786a41d8fda30024a032b424c3e",
+      "published": "a7f7ea60867cdea5b74fcf917beba35412cc8d7eb6d1a72fe93b93b04884a384"
+    },
+    {
+      "file": "logs/old_holdout.log",
+      "original": "08f4b2bd42a61ff41895e99d8fa2781f305dd44d4bb2ada374efc401cfa8eaa5",
+      "published": "2d646e586e38b22e1692899929eb70f21e66cd89f281d4aea572c85b720d6ad0"
+    },
+    {
+      "file": "logs/old_official.log",
+      "original": "829e8a739e6fc3cc91b268fcb045301f82ecb567499d19f6272bf1a66a1a873e",
+      "published": "4071d090eaba433b4b58a1a27506be7cdc24b7d2691452d591a1e907cfda7609"
+    },
+    {
+      "file": "logs/old_official2.log",
+      "original": "76a39dada815fe7980eadac1606002fa2e9e493288fc40cd3e821a339c409877",
+      "published": "72d71e8d3c3c4a89bc76a0e97bdfef35d183238b1475872666858cc9248d9c79"
+    },
+    {
+      "file": "official/ASSETS.json",
+      "original": "2d2d1bc2e3bb3a969f83da01ea90fc800d9d51d23ff4be049ecb6a358f9352ef",
+      "published": "dec759d7c9797c2d81a32a3e4145eab95920e8c503c40ecef2f986e1c9bcabe4"
+    },
+    {
+      "file": "presentation/CASES_ZH.md",
+      "original": "6f7aa4da8aa7689efada0713d21942bc981c60dffa74cd8e9d5f658a213f8ace",
+      "published": "aec6ae174a18d7590fb582a7be6d36ccb33a230dd312a3d8bb1dd0255ebc3669"
+    },
+    {
+      "file": "presentation/cases/01_id37_s46703/view.pml",
+      "original": "173650a31630aedabdc9fb101b3862acdc9380b81108398029c0e72b56b2bb34",
+      "published": "256986f11732275bc26c4091fcdb351590feb27682463dd4c909639ad4e654be"
+    },
+    {
+      "file": "presentation/cases/02_id17_s46703/view.pml",
+      "original": "7e279955ecca0bc7adf7fba727548f42a219ca8f92d62d0189aed3cd205c9e7d",
+      "published": "574a1f3f31db309afa069cbd73b98a5a0ed4cd1618e173c8aac5ce9fd1f7c9db"
+    },
+    {
+      "file": "presentation/cases/03_id19_s28109/view.pml",
+      "original": "e5e800d8520e1cb7b426cc3362732135cf80abf2f2b844f5531c63b19159d445",
+      "published": "af34e483c7f5adde2377245fcbdc8a07478f43ab4af992c75396872ab3b5cd65"
+    },
+    {
+      "file": "presentation/cases/04_id76_s46703/view.pml",
+      "original": "7823777025d86ba2254c5f564c8de086978dc2a8073f3633f058277fd5e1cbf0",
+      "published": "10fa691814a9896b0ffd809bdfbe0432db749bba86d89d8bad8b0f4d17910c45"
+    },
+    {
+      "file": "presentation/cases/05_id22_s46703/view.pml",
+      "original": "8072dce4d90513cd53234ebabe591ae0e6bc46ffa3da230a9d1f8a9d892c070d",
+      "published": "638f95d5eb431e3f5740e3fafed53084b29be337b08d07886b44190ed664f969"
+    },
+    {
+      "file": "presentation/cases/06_id1_s46703/view.pml",
+      "original": "ebed43590c370dd4ab0adca3f02985988d2487171a59155fd9022ef21c2cf006",
+      "published": "c08cd4b5c30744fbda4287e77b112c2079407aad451681fbe1e0412cb3d8503d"
+    },
+    {
+      "file": "start.sh",
+      "original": "8ed4d92c1680db7878b96635bf04a11ad9936f7099c658d9355f935b1c2f0039",
+      "published": "a9966b3e0090513cdb3d80496c7067db2d3e0360e52d06a368330ad02ca23e3b"
+    },
+    {
+      "file": "presentation.zip",
+      "original": "33068045b6df76e1226873b2f2462ddfd575820750100069b0e4843c85bb4639",
+      "published": "57273ed5ac9ef150b22e005fee51e29831b8370e9773ce1dba0c9e1894b0e391"
+    }
+  ]
+}

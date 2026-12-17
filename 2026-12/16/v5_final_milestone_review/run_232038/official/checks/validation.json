@@ -1,0 +1,21 @@
+{
+ "panel": "official",
+ "pass_all": true,
+ "metrics_and_contrasts": 5280,
+ "rows": 2541,
+ "updates": 8076,
+ "max_so3": 1.6689300537109375e-05,
+ "max_local_A": 6.538855086546391e-05,
+ "max_extra_A": 0.1311963498592376,
+ "max_extra_rad": 0.1190229132771492,
+ "warning_count": 1,
+ "no_numerical_abort": true,
+ "sdf_records": 2515,
+ "new_sdf": 1385,
+ "max_roundtrip_A": 8.56896591568798e-05,
+ "graph_errors": 0,
+ "sparse_runs": 51,
+ "bit_equal": 21,
+ "sparse_vs_dense_success_diff": 0,
+ "sparse_vs_dense_max_A": 0.0039845039136707
+}

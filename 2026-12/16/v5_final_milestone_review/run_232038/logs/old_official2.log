@@ -1,0 +1,9 @@
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+historical 1155 [{'arm': 'OLD18_ORIG', 'records': 231, 'max_A': np.float64(8.519943128612556e-05), 'graph_errors': 0}, {'arm': 'OLD18_TREE', 'records': 231, 'max_A': np.float64(8.56896591568798e-05), 'graph_errors': 0}, {'arm': 'OLD18_TREE_OPEN', 'records': 231, 'max_A': np.float64(8.56896591568798e-05), 'graph_errors': 0}, {'arm': 'OLD18_TREE_OPEN_UNCOND', 'records': 206, 'max_A': np.float64(8.378307412078168e-05), 'graph_errors': 0}, {'arm': 'OLD18_TREE_OPEN_TRIG', 'records': 231, 'max_A': np.float64(8.56896591568798e-05), 'graph_errors': 0}]

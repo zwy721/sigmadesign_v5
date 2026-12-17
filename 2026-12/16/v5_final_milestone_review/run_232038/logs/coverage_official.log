@@ -1,0 +1,10 @@
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+INFO:matplotlib.font_manager:generated new fontManager
+{'unreachable': 19, 'body_support': 77, 'old_pairs': 3991, 'old_options': 1097612, 'old_legal_pairs': 3984, 'old_connected_domain': 74, 'old_tree_witness': 74, 'old_reference_joint': 59, 'old_sites': 938, 'old_active_bodies': 77, 'M2_pairs': 3958, 'M2_options': 1054308, 'M2_legal_pairs': 3951, 'M2_connected_domain': 74, 'M2_tree_witness': 74, 'M2_reference_joint': 58, 'M2_sites': 938, 'M2_active_bodies': 77, 'lost_edges': 33, 'added_edges': 0, 'n': 77, 'prior_count': 231, 'lost_domain': [4, 18, 25, 38, 40, 51, 60, 70, 76, 85], 'joint_lost': [70], 'no_witness': [53, 54, 57]}

@@ -1,0 +1,22 @@
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+Traceback (most recent call last):
+  File "experiments/2026-12/16/v5_final_milestone_review/run_232038/code/closure.py", line 35, in <module>
+    pieces=dead(sample(int(r['id'])),sel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/2026-12/16/v5_final_milestone_review/run_232038/code/closure.py", line 22, in dead
+    if assign(s,proposed,z)!=None:feasible.update([i,j])
+       ^^^^^^^^^^^^^^^^^^^^
+  File "experiments/2026-12/16/v5_final_milestone_review/run_232038/code/tree_decode.py", line 27, in assign
+    sel,_=solve(domain(s),edges,z,cycles)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/2026-12/16/v5_final_milestone_review/run_232038/code/tree_dp.py", line 52, in solve
+    if extra and not cycles:raise ValueError('forest required')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: forest required

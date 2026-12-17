@@ -1,0 +1,9 @@
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+new 1437 [{'arm': 'M2_OPEN_BASE', 'records': 231, 'max_A': np.float64(8.56896591568798e-05), 'graph_errors': 0}, {'arm': 'M2_OPEN_ZERO_UNCOND', 'records': 205, 'max_A': np.float64(8.519717136320968e-05), 'graph_errors': 0}, {'arm': 'M2_OPEN_ZERO_TRIG', 'records': 231, 'max_A': np.float64(8.56896591568798e-05), 'graph_errors': 0}, {'arm': 'M2_OPEN_W1_UNCOND', 'records': 205, 'max_A': np.float64(8.519717136320968e-05), 'graph_errors': 0}, {'arm': 'M2_OPEN_W1_TRIG', 'records': 231, 'max_A': np.float64(8.56896591568798e-05), 'graph_errors': 0}, {'arm': 'M2_OPEN_W1_TRIG_DENSE', 'records': 231, 'max_A': np.float64(8.56896591568798e-05), 'graph_errors': 0}, {'arm': 'M2_OPEN_W1_SPARSE', 'records': 51, 'max_A': np.float64(8.074571025622855e-05), 'graph_errors': 0}]

@@ -1,0 +1,28 @@
+{
+ "panel": "holdout",
+ "n": 328,
+ "identical_init_edges_rng": true,
+ "first_post": {
+  "8": 129,
+  "": 182,
+  "9": 9,
+  "10": 6,
+  "16": 1,
+  "11": 1
+ },
+ "max_A": 0.7808539867401123,
+ "median_A": 0.0,
+ "p95_A": 0.004605261725373555,
+ "over_001A": 12,
+ "over_05A": 3,
+ "template_steps_changed": 2,
+ "final_templates_changed": 2,
+ "adopt_changes": 1,
+ "flag_changes": {
+  "ok_overlap": 3,
+  "ok_target": 2,
+  "ok_nonbond": 1,
+  "physical": 1,
+  "ok_protein": 1
+ }
+}

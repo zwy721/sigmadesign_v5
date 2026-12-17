@@ -1,0 +1,18 @@
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$WORKSPACE/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+Traceback (most recent call last):
+  File "experiments/2026-12/16/v5_final_milestone_review/run_232038/code/rescore.py", line 180, in <module>
+    if __name__=='__main__':main(sys.argv[1]=='old')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/2026-12/16/v5_final_milestone_review/run_232038/code/rescore.py", line 146, in main
+    independently(s,v,sel,ob,mol,q)
+  File "experiments/2026-12/16/v5_final_milestone_review/run_232038/code/rescore.py", line 89, in independently
+    for k,val in result.items():assert int(val)==q[k],(s.i,k,val,q[k])
+                                       ^^^^^^^^^^^^^^
+AssertionError: (53, 'ok_direction', True, 0)

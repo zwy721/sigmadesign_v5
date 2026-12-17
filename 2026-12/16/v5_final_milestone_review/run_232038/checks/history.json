@@ -1,0 +1,47 @@
+[
+ {
+  "panel": "official",
+  "seals": {
+   "ARCHIVE.sha256": "d3c6b70982c9a7ff4f7c36caae9895c8dbcb80064a64f727348dbb9cb5fa866f"
+  },
+  "files_verified": 2849,
+  "hashes": {
+   "INPUT_MANIFEST.csv": "5aa092a07e5717a1406471cfff4691f2b485877868961db81c7b8fe007ba86f9",
+   "test_manifest.csv": "ed2ff2f2fe3f811ddbaf9a198afc36d56d93cbbb767748f5a3236b2eeea6ec67",
+   "PER_TRAJECTORY_RESULTS.csv": "22c63f152b7dd1100ce265b62a187782451db68d0e6ac5d9fc062a95433e2bed",
+   "PROTOCOL.json": "6750d4f8d304921d6679dacf5ba405ec752e0a278a45c07e56d9ce64ef4ff092",
+   "PERFORMANCE.csv": "3fe0f797d545af7646ed22f857ba2edac7eb000a787f9fbe4e555bb275eab642"
+  },
+  "seeds": [
+   14317,
+   28109,
+   46703
+  ],
+  "priors": 231,
+  "exposed": 30,
+  "blacklist": "71ca27687d1e44839b8726d4c49d54f2c469f18f5ba83d8ec26f740d5868b051"
+ },
+ {
+  "panel": "holdout",
+  "seals": {
+   "DELIVERABLES.sha256": "3fa8c90953cab65360b56c8a8207f2a04af2d0e3de1603de24d2d56768cc8f96",
+   "SAMPLES.sha256": "9072ada773fc199dd81f50d2b76ddf7089f8d44fb6263a66b9b66a1c9a7be8e7"
+  },
+  "files_verified": 5925,
+  "hashes": {
+   "INPUT_MANIFEST.csv": "bcea7f264024853aa367fc331ec69ef35f5032da9455d144cff2efb14cd5d6c4",
+   "test_manifest.csv": "d6a1e0c6677564bbcd104d37da6ecfaaf22b4feed25cf99be0207df6b60b5d78",
+   "PER_TRAJECTORY_RESULTS.csv": "83e6ab6bf36d7b9d0e0ffe1b879e429fe064a1c0deb817bc015de33c6355436a",
+   "PROTOCOL.json": "9515846de9e4782b82b145554c15cae662b993da4d482740856c018f15370b44",
+   "PERFORMANCE.csv": "faa36823d40cdc4d6628a88c78820d3a166a91f3c8647d74ea748bea797669d7"
+  },
+  "seeds": [
+   14317,
+   28109,
+   46703
+  ],
+  "priors": 768,
+  "exposed": 256,
+  "blacklist": "71ca27687d1e44839b8726d4c49d54f2c469f18f5ba83d8ec26f740d5868b051"
+ }
+]
